@@ -82,7 +82,24 @@ stays binary at 4,000 DM). Details in
 - Benchmarks (Problems 2-3): `problem_2_3_algorithms/run_benchmarks_parallel.py` runs one process per (rule, value)
   (same workers and outputs as run_all_benchmarks.py, checked by replaying the ACS results). Open questions for
   Brit: SO uses `problem_2_3_algorithms/Chosen10Treatments.json` (an older SO list, as in the original code), not
-  the paper's SO rules; ACS Problem 2 uses ε 5k-20k (the old ablation values).
+  the paper's SO rules; ACS Problem 2 uses ε 5k-20k (the old ablation values). SO Problem 3 is very slow: each of
+  its ~20 search steps reruns the full brute-force check (no reuse between steps), so a task took 15-19 h at
+  δ = 3,000 and may take about two weeks at δ = 500 (estimated from the ablation brute-force times).
+- Frozen + adapt full rerun (28 Nov 2026, with the cache; outputs `results_adapt_rw/`, comparison
+  `calibration_results/rw_old_frozen_adapt_full_runs.csv`): same verdicts as the frozen rerun (never worse than the
+  old RW, 0 false alarms, SO main 8 of 12 non-H found) and about as fast as the old RW (ACS ablation 24x faster than
+  brute force, old RW 13x). Same-load test (`rw_speed_<ds>.csv`, all rules x 5 seeds, every variant with the cache):
+  the full suggestion (prefilter + revisit + depth 10) is the fastest version on every dataset, faster than the old
+  RW (German 49 -> 36 s, ACS 41 -> 29 s, SO 248 -> 200 s): with revisit, fewer new subgroups need an estimate.
+- Learning setup check (`rw_weights_{big,testrules}_<ds>.csv`, weight sets in `calibration_results/rw_weight_sets/`):
+  4x the budget (20 other rules x 1,000 walks) or learning on the 10 test rules finds no more violations (German and
+  ACS 100%, SO 18-25 of 40 against 19 / 25, within the noise); rank correlation with the current weights 0.80-1.00.
+  Suggested: keep 10 other rules x 500 walks.
+- Revisit costs accuracy on SO (29 Nov 2026, `rw_speed_so.csv` seeds 0-4 + `rw_speed_so_seeds5to9.csv`, 4 non-H SO
+  rules x 10 seeds, frozen + adapt weights + prefilter): no revisit 30 of 40 found (depth 5) / 29 (depth 10), with
+  revisit 22. The difference is SO rule 3 (5-7 of 10 without revisit, 0 with it). Without revisit an SO check takes
+  330-350 s instead of 200 s (old RW 248 s); German/ACS stay 100% and about as fast as the old RW. Suggested to Brit:
+  drop revisit (needs one more full rerun, about a day).
 
 ## Working rules
 - Run heavy experiments (exact SO, runtimes) on the lab machine in a tmux session, not locally.

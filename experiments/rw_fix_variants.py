@@ -96,6 +96,7 @@ def main():
     ap.add_argument("--dataset", required=True, choices=["so", "acs", "german"])
     ap.add_argument("--variants", default=",".join(VARIANTS))
     ap.add_argument("--seeds", type=int, default=3)
+    ap.add_argument("--seed-start", type=int, default=0, help="first seed (to add seeds to an earlier run)")
     ap.add_argument("--rules", default="all", help="comma separated rule numbers or all")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--out", default=None)
@@ -114,7 +115,8 @@ def main():
     unknown = [v for v in variants if v not in VARIANTS]
     if unknown:
         raise SystemExit(f"unknown variants: {unknown}")
-    jobs = [(args.dataset, r, s, v, weights_file) for v in variants for s in range(args.seeds) for r in rules]
+    jobs = [(args.dataset, r, s, v, weights_file) for v in variants for s in range(args.seed_start, args.seed_start + args.seeds)
+            for r in rules]
     out = Path(args.out or REPO / "calibration_results" / f"rw_fix_{args.dataset}.csv")
     rows = []
     with Pool(args.workers) as pool:

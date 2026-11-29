@@ -1,0 +1,271 @@
+date,algorithm,chosen_treatment,chosen_condition,num_subgroups,delta,epsilon,status,num_attributes,run_time_seconds
+2026-11-28 15:46:00,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.7500392496585846
+2026-11-28 15:46:00,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4071049764752388
+2026-11-28 15:46:00,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4123654440045357
+2026-11-28 15:46:09,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8061269074678421
+2026-11-28 15:46:10,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6265176683664322
+2026-11-28 15:46:11,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6365502625703812
+2026-11-28 15:46:09,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.5749621242284775
+2026-11-28 15:46:10,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.401545837521553
+2026-11-28 15:46:10,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.399765245616436
+2026-11-28 15:46:09,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.5793361738324165
+2026-11-28 15:46:10,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.4161201044917106
+2026-11-28 15:46:10,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.4152211993932724
+2026-11-28 15:46:14,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.7239015623927116
+2026-11-28 15:46:15,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.4822511449456215
+2026-11-28 15:46:15,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.4775492697954178
+2026-11-28 15:46:19,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8054110258817673
+2026-11-28 15:46:20,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6362355425953865
+2026-11-28 15:46:21,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6252803280949593
+2026-11-28 15:46:19,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.7916997000575066
+2026-11-28 15:46:20,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6202048882842064
+2026-11-28 15:46:21,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.624905489385128
+2026-11-28 15:46:19,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.5973066985607147
+2026-11-28 15:46:20,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.4123397022485733
+2026-11-28 15:46:20,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.4167295470833778
+2026-11-28 15:46:24,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.7922643795609474
+2026-11-28 15:46:25,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6387714743614197
+2026-11-28 15:46:26,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6186435744166374
+2026-11-28 15:46:24,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.5633369982242584
+2026-11-28 15:46:25,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.3934544771909714
+2026-11-28 15:46:25,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.4354811608791351
+2026-11-28 15:46:29,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.5683471709489822
+2026-11-28 15:46:30,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.3960786312818527
+2026-11-28 15:46:30,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.3937227353453636
+2026-11-28 15:46:30,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.9672637656331062
+2026-11-28 15:46:30,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6358359158039093
+2026-11-28 15:46:31,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6288697049021721
+2026-11-28 15:46:29,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.5642205253243446
+2026-11-28 15:46:30,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4018438383936882
+2026-11-28 15:46:30,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4056093618273735
+2026-11-28 15:46:27,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.410073734819889
+2026-11-28 15:46:27,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.2896651178598404
+2026-11-28 15:46:27,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.304732508957386
+2026-11-28 15:46:35,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.8192538991570473
+2026-11-28 15:46:35,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.6540439575910568
+2026-11-28 15:46:36,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.6683737486600876
+2026-11-28 15:46:35,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8354161828756332
+2026-11-28 15:46:35,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6502425596117973
+2026-11-28 15:46:36,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6409165039658546
+2026-11-28 15:46:35,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8421119973063469
+2026-11-28 15:46:35,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.643366664648056
+2026-11-28 15:46:36,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6314398944377899
+2026-11-28 15:46:39,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.5750766173005104
+2026-11-28 15:46:40,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.4042872563004493
+2026-11-28 15:46:40,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.4032744765281677
+2026-11-28 15:46:39,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.7779527828097343
+2026-11-28 15:46:40,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6284007206559181
+2026-11-28 15:46:41,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6173888295888901
+2026-11-28 15:46:39,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.5719981864094734
+2026-11-28 15:46:40,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.4009466245770454
+2026-11-28 15:46:40,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.4022602885961532
+2026-11-28 15:46:45,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.5883025601506233
+2026-11-28 15:46:45,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4236902669072151
+2026-11-28 15:46:45,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4178089126944542
+2026-11-28 15:46:45,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8836098983883858
+2026-11-28 15:46:45,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6161030158400536
+2026-11-28 15:46:46,RW,{'Educational attainment': 21},{'With a disability': 2},0,100,66000,Homogeneous,0,0.624503068625927
+2026-11-28 15:46:44,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.5711008235812187
+2026-11-28 15:46:45,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.4029597491025924
+2026-11-28 15:46:45,RW,{'Private health insurance coverage': 1},{'Sex': 2},0,100,66000,Homogeneous,0,0.3985002115368843
+2026-11-28 15:46:49,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.5522094890475273
+2026-11-28 15:46:50,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.3133349195122719
+2026-11-28 15:46:50,RW,{'Educational attainment': 21},{'Sex': 2},0,100,66000,Homogeneous,0,0.3085506036877632
+2026-11-28 15:46:49,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.789678230881691
+2026-11-28 15:46:50,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.6184452399611473
+2026-11-28 15:46:50,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},0,100,66000,Homogeneous,0,0.6780261173844337
+2026-11-28 15:46:49,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.7972470968961716
+2026-11-28 15:46:50,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.648066870868206
+2026-11-28 15:46:51,RW,{'Public health coverage': 2},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6394213289022446
+2026-11-28 15:46:49,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.8005125448107719
+2026-11-28 15:46:50,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6203949600458145
+2026-11-28 15:46:51,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6153001487255096
+2026-11-28 15:46:49,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.5768870189785957
+2026-11-28 15:46:50,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.40679532289505
+2026-11-28 15:46:50,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},0,100,66000,Homogeneous,0,0.418262705206871
+2026-11-28 15:46:55,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.7918744534254074
+2026-11-28 15:46:55,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6216996982693672
+2026-11-28 15:46:56,RW,{'Private health insurance coverage': 1},{'With a disability': 2},0,100,66000,Homogeneous,0,0.6727291122078896
+2026-11-28 15:46:54,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.7539895102381706
+2026-11-28 15:46:54,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.4100570976734161
+2026-11-28 15:46:54,RW,{'Public health coverage': 2},{'Sex': 2},0,100,66000,Homogeneous,0,0.4140620604157448
+2026-11-28 15:46:57,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,3.200290217995644
+2026-11-28 15:47:00,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,3.090126372873783
+2026-11-28 15:47:03,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,3.141381599009037
+2026-11-28 15:47:05,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,6.041189931333065
+2026-11-28 15:47:11,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,5.936934180557728
+2026-11-28 15:47:17,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,5.97134917229414
+2026-11-28 15:47:05,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,6.372297927737236
+2026-11-28 15:47:11,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,6.031527787446976
+2026-11-28 15:47:17,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,6.052691161632538
+2026-11-28 15:47:05,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,6.243187874555588
+2026-11-28 15:47:11,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,6.142383828759193
+2026-11-28 15:47:17,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,6.172609783709049
+2026-11-28 15:47:08,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},8,100,66000,Homogeneous,2,9.628828972578049
+2026-11-28 15:47:18,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},8,100,66000,Homogeneous,2,9.586051642894745
+2026-11-28 15:47:28,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},8,100,66000,Homogeneous,2,9.521516144275664
+2026-11-28 15:47:07,RW,{'Public health coverage': 2},{'With a disability': 2},49,100,66000,Homogeneous,2,8.367859952151775
+2026-11-28 15:47:15,RW,{'Public health coverage': 2},{'With a disability': 2},49,100,66000,Homogeneous,2,8.093252383172512
+2026-11-28 15:47:23,RW,{'Public health coverage': 2},{'With a disability': 2},49,100,66000,Homogeneous,2,7.913968063890934
+2026-11-28 15:47:04,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,5.1568949818611145
+2026-11-28 15:47:09,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,4.717670105397701
+2026-11-28 15:47:14,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,5.070016726851463
+2026-11-28 15:47:06,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},70,100,66000,Homogeneous,2,7.027376711368561
+2026-11-28 15:47:13,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},69,100,66000,Homogeneous,2,6.748812861740589
+2026-11-28 15:47:19,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},70,100,66000,Homogeneous,2,6.839532732963562
+2026-11-28 15:47:11,RW,{'Private health insurance coverage': 1},{'With a disability': 2},46,100,66000,NOT Homogeneous,2,7.113837033510208
+2026-11-28 15:47:16,RW,{'Private health insurance coverage': 1},{'With a disability': 2},15,100,66000,NOT Homogeneous,2,5.181859984993935
+2026-11-28 15:47:22,RW,{'Private health insurance coverage': 1},{'With a disability': 2},23,100,66000,NOT Homogeneous,2,5.389341585338116
+2026-11-28 15:47:16,RW,{'Public health coverage': 2},{'Sex': 2},70,100,66000,Homogeneous,2,7.032892741262913
+2026-11-28 15:47:23,RW,{'Public health coverage': 2},{'Sex': 2},70,100,66000,Homogeneous,2,6.521654278039932
+2026-11-28 15:47:28,RW,{'Public health coverage': 2},{'Sex': 2},70,100,66000,Homogeneous,2,5.280085384845734
+2026-11-28 15:47:11,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,2.08352417498827
+2026-11-28 15:47:14,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,3.1321917474269867
+2026-11-28 15:47:17,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,3.0007814094424248
+2026-11-28 15:47:20,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,5.867242947220802
+2026-11-28 15:47:26,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,5.689331404864788
+2026-11-28 15:47:30,RW,{'Educational attainment': 21},{'With a disability': 2},8,100,66000,Homogeneous,2,4.687826901674271
+2026-11-28 15:47:30,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,5.9363957941532135
+2026-11-28 15:47:35,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,5.157967306673527
+2026-11-28 15:47:41,RW,{'Private health insurance coverage': 1},{'Sex': 2},8,100,66000,Homogeneous,2,5.720311515033245
+2026-11-28 15:47:32,RW,{'Educational attainment': 21},{'Sex': 2},7,100,66000,Homogeneous,2,3.6600557193160057
+2026-11-28 15:47:35,RW,{'Educational attainment': 21},{'Sex': 2},7,100,66000,Homogeneous,2,2.643750347197056
+2026-11-28 15:47:39,RW,{'Educational attainment': 21},{'Sex': 2},7,100,66000,Homogeneous,2,3.759860225021839
+2026-11-28 15:47:39,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},72,100,66000,Homogeneous,2,9.855617389082909
+2026-11-28 15:47:48,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},72,100,66000,Homogeneous,2,8.690275385975838
+2026-11-28 15:47:56,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},72,100,66000,Homogeneous,2,8.9219443872571
+2026-11-28 15:47:33,RW,{'Public health coverage': 2},{'With a disability': 2},5,100,66000,Homogeneous,2,4.603374749422073
+2026-11-28 15:47:38,RW,{'Public health coverage': 2},{'With a disability': 2},5,100,66000,Homogeneous,2,4.282682485878468
+2026-11-28 15:47:43,RW,{'Public health coverage': 2},{'With a disability': 2},5,100,66000,Homogeneous,2,5.027089357376099
+2026-11-28 15:47:39,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,9.772179462015629
+2026-11-28 15:47:48,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,9.687814004719256
+2026-11-28 15:47:58,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,9.587323613464832
+2026-11-28 15:47:33,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},5,100,66000,Homogeneous,2,4.342877544462681
+2026-11-28 15:47:38,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},5,100,66000,Homogeneous,2,4.47114734351635
+2026-11-28 15:47:42,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},5,100,66000,Homogeneous,2,3.9337744265794754
+2026-11-28 15:47:44,RW,{'Private health insurance coverage': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,10.141924008727074
+2026-11-28 15:47:52,RW,{'Private health insurance coverage': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,8.65477655082941
+2026-11-28 15:48:01,RW,{'Private health insurance coverage': 1},{'With a disability': 2},8,100,66000,Homogeneous,2,8.821006193757057
+2026-11-28 15:47:40,RW,{'Public health coverage': 2},{'Sex': 2},48,100,66000,Homogeneous,2,5.439219444990158
+2026-11-28 15:47:45,RW,{'Public health coverage': 2},{'Sex': 2},48,100,66000,Homogeneous,2,5.410749539732933
+2026-11-28 15:47:51,RW,{'Public health coverage': 2},{'Sex': 2},48,100,66000,Homogeneous,2,5.479535363614559
+2026-11-28 15:47:43,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,4.062138125300407
+2026-11-28 15:47:48,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,5.265301629900932
+2026-11-28 15:47:53,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},5,100,66000,Homogeneous,2,4.4561576545238495
+2026-11-28 15:47:45,RW,{'Educational attainment': 21},{'With a disability': 2},7,100,66000,Homogeneous,2,6.017526812851429
+2026-11-28 15:47:51,RW,{'Educational attainment': 21},{'With a disability': 2},7,100,66000,Homogeneous,2,5.93389604985714
+2026-11-28 15:47:56,RW,{'Educational attainment': 21},{'With a disability': 2},7,100,66000,Homogeneous,2,5.421422392129898
+2026-11-28 15:47:41,RW,{'Private health insurance coverage': 1},{'Sex': 2},5,100,66000,Homogeneous,2,2.322354830801487
+2026-11-28 15:47:43,RW,{'Private health insurance coverage': 1},{'Sex': 2},5,100,66000,Homogeneous,2,2.143715426325798
+2026-11-28 15:47:46,RW,{'Private health insurance coverage': 1},{'Sex': 2},5,100,66000,Homogeneous,2,2.7177674621343613
+2026-11-28 15:47:42,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,5.371494323015213
+2026-11-28 15:47:48,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,6.0466832891106606
+2026-11-28 15:47:54,RW,{'Educational attainment': 21},{'Sex': 2},8,100,66000,Homogeneous,2,5.851660177111626
+2026-11-28 15:47:54,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},7,100,66000,Homogeneous,2,5.236367620527744
+2026-11-28 15:47:59,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},7,100,66000,Homogeneous,2,4.77392340451479
+2026-11-28 15:48:04,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},7,100,66000,Homogeneous,2,5.437793172895908
+2026-11-28 15:47:56,RW,{'Public health coverage': 2},{'With a disability': 2},8,100,66000,Homogeneous,2,9.434907861053944
+2026-11-28 15:48:06,RW,{'Public health coverage': 2},{'With a disability': 2},8,100,66000,Homogeneous,2,9.563350811600683
+2026-11-28 15:48:15,RW,{'Public health coverage': 2},{'With a disability': 2},8,100,66000,Homogeneous,2,9.466966077685356
+2026-11-28 15:47:59,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},49,100,66000,Homogeneous,2,6.259295277297497
+2026-11-28 15:48:07,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},49,100,66000,Homogeneous,2,7.290927425026894
+2026-11-28 15:48:14,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},49,100,66000,Homogeneous,2,7.905947409570217
+2026-11-28 15:48:01,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},70,100,66000,Homogeneous,2,6.918448381125927
+2026-11-28 15:48:08,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},70,100,66000,Homogeneous,2,6.570793941617012
+2026-11-28 15:48:15,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},70,100,66000,Homogeneous,2,7.031889863312244
+2026-11-28 15:47:58,RW,{'Private health insurance coverage': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,4.0761702954769135
+2026-11-28 15:48:01,RW,{'Private health insurance coverage': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,3.338524743914604
+2026-11-28 15:48:06,RW,{'Private health insurance coverage': 1},{'With a disability': 2},5,100,66000,Homogeneous,2,4.768661305308342
+2026-11-28 15:48:09,RW,{'Public health coverage': 2},{'Sex': 2},71,100,66000,Homogeneous,2,9.564469456672668
+2026-11-28 15:48:18,RW,{'Public health coverage': 2},{'Sex': 2},70,100,66000,Homogeneous,2,8.86650912463665
+2026-11-28 15:48:27,RW,{'Public health coverage': 2},{'Sex': 2},71,100,66000,Homogeneous,2,9.382100336253645
+2026-11-28 15:48:19,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},132,100,66000,Homogeneous,4,15.149740606546402
+2026-11-28 15:48:39,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},130,100,66000,Homogeneous,4,19.961482897400856
+2026-11-28 15:48:56,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},130,100,66000,Homogeneous,4,16.70300155878067
+2026-11-28 15:48:41,RW,{'Educational attainment': 21},{'With a disability': 2},154,100,66000,Homogeneous,4,37.52947694063187
+2026-11-28 15:49:17,RW,{'Educational attainment': 21},{'With a disability': 2},163,100,66000,Homogeneous,4,35.928507789969444
+2026-11-28 15:49:54,RW,{'Educational attainment': 21},{'With a disability': 2},160,100,66000,Homogeneous,4,36.25344730913639
+2026-11-28 15:48:16,RW,{'Private health insurance coverage': 1},{'Sex': 2},209,100,66000,NOT Homogeneous,4,12.691425658762457
+2026-11-28 15:48:32,RW,{'Private health insurance coverage': 1},{'Sex': 2},179,100,66000,NOT Homogeneous,4,15.617033541202543
+2026-11-28 15:48:44,RW,{'Private health insurance coverage': 1},{'Sex': 2},103,100,66000,NOT Homogeneous,4,12.07307168096304
+2026-11-28 15:48:22,RW,{'Educational attainment': 21},{'Sex': 2},173,100,66000,Homogeneous,4,17.836263246834278
+2026-11-28 15:48:42,RW,{'Educational attainment': 21},{'Sex': 2},171,100,66000,Homogeneous,4,20.508080787956715
+2026-11-28 15:49:04,RW,{'Educational attainment': 21},{'Sex': 2},167,100,66000,Homogeneous,4,21.75430616736412
+2026-11-28 15:48:38,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},150,100,66000,Homogeneous,4,30.838116891682148
+2026-11-28 15:49:08,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},145,100,66000,Homogeneous,4,29.15768404304981
+2026-11-28 15:49:37,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},147,100,66000,Homogeneous,4,29.53580993413925
+2026-11-28 15:48:21,RW,{'Public health coverage': 2},{'With a disability': 2},71,100,66000,NOT Homogeneous,4,11.99883046001196
+2026-11-28 15:48:31,RW,{'Public health coverage': 2},{'With a disability': 2},17,100,66000,NOT Homogeneous,4,9.47554676234722
+2026-11-28 15:48:43,RW,{'Public health coverage': 2},{'With a disability': 2},59,100,66000,NOT Homogeneous,4,11.987174592912195
+2026-11-28 15:48:38,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},248,100,66000,Homogeneous,4,28.886900529265404
+2026-11-28 15:49:04,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},253,100,66000,Homogeneous,4,25.933881156146526
+2026-11-28 15:49:30,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},253,100,66000,Homogeneous,4,26.79629845172167
+2026-11-28 15:48:29,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},267,100,66000,Homogeneous,4,19.461870782077312
+2026-11-28 15:48:49,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},262,100,66000,Homogeneous,4,20.012500762939453
+2026-11-28 15:49:08,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},265,100,66000,Homogeneous,4,19.87428154051304
+2026-11-28 15:48:36,RW,{'Private health insurance coverage': 1},{'With a disability': 2},128,100,66000,Homogeneous,4,26.88002250343561
+2026-11-28 15:49:01,RW,{'Private health insurance coverage': 1},{'With a disability': 2},123,100,66000,Homogeneous,4,25.35794867575169
+2026-11-28 15:49:28,RW,{'Private health insurance coverage': 1},{'With a disability': 2},128,100,66000,Homogeneous,4,26.22928048670292
+2026-11-28 15:48:36,RW,{'Public health coverage': 2},{'Sex': 2},295,100,66000,Homogeneous,4,22.17288708686829
+2026-11-28 15:49:00,RW,{'Public health coverage': 2},{'Sex': 2},298,100,66000,Homogeneous,4,24.060287475585938
+2026-11-28 15:49:19,RW,{'Public health coverage': 2},{'Sex': 2},304,100,66000,Homogeneous,4,18.57168274372816
+2026-11-28 15:48:30,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},130,100,66000,Homogeneous,4,16.132441110908985
+2026-11-28 15:48:46,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},130,100,66000,Homogeneous,4,16.280003368854523
+2026-11-28 15:49:03,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},129,100,66000,Homogeneous,4,16.552643060684204
+2026-11-28 15:48:54,RW,{'Educational attainment': 21},{'With a disability': 2},176,100,66000,Homogeneous,4,29.663126684725285
+2026-11-28 15:49:24,RW,{'Educational attainment': 21},{'With a disability': 2},179,100,66000,Homogeneous,4,29.851279072463512
+2026-11-28 15:49:55,RW,{'Educational attainment': 21},{'With a disability': 2},181,100,66000,Homogeneous,4,31.335915707051758
+2026-11-28 15:48:41,RW,{'Private health insurance coverage': 1},{'Sex': 2},156,100,66000,Homogeneous,4,17.029035590589046
+2026-11-28 15:49:00,RW,{'Private health insurance coverage': 1},{'Sex': 2},160,100,66000,Homogeneous,4,19.02484705299139
+2026-11-28 15:49:17,RW,{'Private health insurance coverage': 1},{'Sex': 2},156,100,66000,Homogeneous,4,17.24569796770811
+2026-11-28 15:48:47,RW,{'Educational attainment': 21},{'Sex': 2},162,100,66000,Homogeneous,4,22.922882698476315
+2026-11-28 15:49:10,RW,{'Educational attainment': 21},{'Sex': 2},161,100,66000,Homogeneous,4,22.78924383968115
+2026-11-28 15:49:32,RW,{'Educational attainment': 21},{'Sex': 2},162,100,66000,Homogeneous,4,22.27116723358631
+2026-11-28 15:48:51,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},28,100,66000,NOT Homogeneous,4,10.511340260505676
+2026-11-28 15:49:02,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},43,100,66000,NOT Homogeneous,4,11.15000271052122
+2026-11-28 15:49:14,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},58,100,66000,NOT Homogeneous,4,11.750324167311192
+2026-11-28 15:49:19,RW,{'Public health coverage': 2},{'With a disability': 2},259,100,66000,Homogeneous,4,29.20302578806877
+2026-11-28 15:49:48,RW,{'Public health coverage': 2},{'With a disability': 2},259,100,66000,Homogeneous,4,29.023271061480045
+2026-11-28 15:50:13,RW,{'Public health coverage': 2},{'With a disability': 2},262,100,66000,Homogeneous,4,25.327938109636307
+2026-11-28 15:49:23,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},39,100,66000,Homogeneous,4,27.85049733519554
+2026-11-28 15:49:46,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},39,100,66000,Homogeneous,4,23.564611963927742
+2026-11-28 15:50:11,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},39,100,66000,Homogeneous,4,24.892395935952663
+2026-11-28 15:49:27,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},442,100,66000,Homogeneous,4,32.2415326833725
+2026-11-28 15:49:58,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},463,100,66000,Homogeneous,4,31.380254305899143
+2026-11-28 15:50:30,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},440,100,66000,Homogeneous,4,31.45125013589859
+2026-11-28 15:49:19,RW,{'Private health insurance coverage': 1},{'With a disability': 2},34,100,66000,NOT Homogeneous,4,13.725950479507446
+2026-11-28 15:49:29,RW,{'Private health insurance coverage': 1},{'With a disability': 2},18,100,66000,NOT Homogeneous,4,9.693746961653233
+2026-11-28 15:49:44,RW,{'Private health insurance coverage': 1},{'With a disability': 2},140,100,66000,NOT Homogeneous,4,15.519557870924473
+2026-11-28 15:49:26,RW,{'Public health coverage': 2},{'Sex': 2},40,100,66000,Homogeneous,4,13.783928379416466
+2026-11-28 15:49:45,RW,{'Public health coverage': 2},{'Sex': 2},40,100,66000,Homogeneous,4,19.114611953496933
+2026-11-28 15:50:04,RW,{'Public health coverage': 2},{'Sex': 2},40,100,66000,Homogeneous,4,19.042269125580788
+2026-11-28 15:49:55,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},577,100,66000,Homogeneous,4,40.08908423036337
+2026-11-28 15:50:27,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},580,100,66000,Homogeneous,4,31.71094339340925
+2026-11-28 15:51:00,RW,{'Insurance through a current or former employer or union': 1},{'Sex': 2},585,100,66000,Homogeneous,4,33.13804189860821
+2026-11-28 15:49:57,RW,{'Educational attainment': 21},{'With a disability': 2},163,100,66000,Homogeneous,4,37.120687521994114
+2026-11-28 15:50:28,RW,{'Educational attainment': 21},{'With a disability': 2},157,100,66000,Homogeneous,4,31.492463380098343
+2026-11-28 15:50:56,RW,{'Educational attainment': 21},{'With a disability': 2},164,100,66000,Homogeneous,4,27.649547532200813
+2026-11-28 15:49:44,RW,{'Private health insurance coverage': 1},{'Sex': 2},131,100,66000,Homogeneous,4,19.74380208551884
+2026-11-28 15:50:02,RW,{'Private health insurance coverage': 1},{'Sex': 2},125,100,66000,Homogeneous,4,18.516298808157444
+2026-11-28 15:50:20,RW,{'Private health insurance coverage': 1},{'Sex': 2},129,100,66000,Homogeneous,4,18.22607592493296
+2026-11-28 15:49:45,RW,{'Educational attainment': 21},{'Sex': 2},173,100,66000,Homogeneous,4,19.87175054848194
+2026-11-28 15:50:06,RW,{'Educational attainment': 21},{'Sex': 2},185,100,66000,Homogeneous,4,21.5663577914238
+2026-11-28 15:50:25,RW,{'Educational attainment': 21},{'Sex': 2},173,100,66000,Homogeneous,4,18.91923413425684
+2026-11-28 15:49:45,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},271,100,66000,Homogeneous,4,20.828353703022003
+2026-11-28 15:50:11,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},276,100,66000,Homogeneous,4,25.635182924568653
+2026-11-28 15:50:35,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'With a disability': 2},276,100,66000,Homogeneous,4,24.082645423710343
+2026-11-28 15:49:55,RW,{'Public health coverage': 2},{'With a disability': 2},40,100,66000,Homogeneous,4,25.128948338329792
+2026-11-28 15:50:19,RW,{'Public health coverage': 2},{'With a disability': 2},40,100,66000,Homogeneous,4,24.024930864572525
+2026-11-28 15:50:44,RW,{'Public health coverage': 2},{'With a disability': 2},40,100,66000,Homogeneous,4,25.343550622463223
+2026-11-28 15:49:58,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},115,100,66000,Homogeneous,4,28.76945286989212
+2026-11-28 15:50:26,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},117,100,66000,Homogeneous,4,28.00174682587385
+2026-11-28 15:50:53,RW,{'Insurance through a current or former employer or union': 1},{'With a disability': 2},115,100,66000,Homogeneous,4,27.034854263067245
+2026-11-28 15:49:58,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},286,100,66000,Homogeneous,4,28.27055124938488
+2026-11-28 15:50:25,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},284,100,66000,Homogeneous,4,26.248540148139
+2026-11-28 15:50:45,RW,"{'Medicare, for people 65 and older, or people with certain disabilities': 2}",{'Sex': 2},282,100,66000,Homogeneous,4,20.62504512071609
+2026-11-28 15:49:40,RW,{'Private health insurance coverage': 1},{'With a disability': 2},67,100,66000,NOT Homogeneous,4,11.895774833858011
+2026-11-28 15:49:50,RW,{'Private health insurance coverage': 1},{'With a disability': 2},6,100,66000,NOT Homogeneous,4,9.810204915702345
+2026-11-28 15:50:01,RW,{'Private health insurance coverage': 1},{'With a disability': 2},17,100,66000,NOT Homogeneous,4,10.946462646126747
+2026-11-28 15:49:40,RW,{'Public health coverage': 2},{'Sex': 2},113,100,66000,Homogeneous,4,11.071354679763315
+2026-11-28 15:49:54,RW,{'Public health coverage': 2},{'Sex': 2},113,100,66000,Homogeneous,4,13.701369509100914
+2026-11-28 15:50:08,RW,{'Public health coverage': 2},{'Sex': 2},115,100,66000,Homogeneous,4,14.513387322425842

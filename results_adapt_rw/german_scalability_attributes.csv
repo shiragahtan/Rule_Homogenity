@@ -1,0 +1,811 @@
+date,algorithm,chosen_treatment,chosen_condition,num_subgroups,delta,epsilon,status,num_attributes,run_time_seconds
+2026-11-28 16:01:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0746407583355903
+2026-11-28 16:01:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0672495663166046
+2026-11-28 16:01:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.068094290792942
+2026-11-28 16:01:07,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.1219717115163803
+2026-11-28 16:01:08,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0916138440370559
+2026-11-28 16:01:08,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0856512188911438
+2026-11-28 16:01:09,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0861982181668281
+2026-11-28 16:01:09,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0821167081594467
+2026-11-28 16:01:09,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.084362618625164
+2026-11-28 16:01:14,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0718171671032905
+2026-11-28 16:01:15,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0664024055004119
+2026-11-28 16:01:15,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0690550059080123
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0759563148021698
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0690366402268409
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0733561366796493
+2026-11-28 16:01:18,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0781509205698967
+2026-11-28 16:01:19,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0680073425173759
+2026-11-28 16:01:19,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0698577538132667
+2026-11-28 16:01:19,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.079927310347557
+2026-11-28 16:01:19,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0762597993016243
+2026-11-28 16:01:19,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0854248628020286
+2026-11-28 16:01:18,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0710105299949646
+2026-11-28 16:01:18,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0663073807954788
+2026-11-28 16:01:18,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0689210072159767
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0849088728427887
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0692107677459716
+2026-11-28 16:01:19,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0770002976059913
+2026-11-28 16:01:24,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0816691219806671
+2026-11-28 16:01:24,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0711396560072898
+2026-11-28 16:01:24,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0811650604009628
+2026-11-28 16:01:23,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0723259076476097
+2026-11-28 16:01:23,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0671666711568832
+2026-11-28 16:01:23,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0677425041794776
+2026-11-28 16:01:24,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0795849412679672
+2026-11-28 16:01:24,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0778664872050285
+2026-11-28 16:01:24,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0822931304574012
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0834430456161499
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0806439295411109
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0858897790312767
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0903599262237548
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0829509124159812
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0910772904753685
+2026-11-28 16:01:28,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0792003348469734
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0701707452535629
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0681498050689697
+2026-11-28 16:01:28,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0787140950560569
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.069302774965763
+2026-11-28 16:01:29,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0684815794229507
+2026-11-28 16:01:28,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0743819773197174
+2026-11-28 16:01:28,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0654826238751411
+2026-11-28 16:01:28,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0835454910993576
+2026-11-28 16:01:28,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0730375722050666
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.069321185350418
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0681284368038177
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0987602993845939
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0821565240621566
+2026-11-28 16:01:29,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0794790983200073
+2026-11-28 16:01:34,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0896770432591438
+2026-11-28 16:01:34,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0873478651046752
+2026-11-28 16:01:34,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0811448991298675
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0825464129447937
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0823718160390853
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0778673738241195
+2026-11-28 16:01:33,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0791564658284187
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0727531760931015
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'people_liable': 1},0,50,0.5,Homogeneous,0,0.0759291425347328
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0875348299741745
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0835942775011062
+2026-11-28 16:01:34,RW,{'status': 'no checking account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0845790952444076
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0531629845499992
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0438822209835052
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0546289607882499
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0612217336893081
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0638870894908905
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},0,50,0.5,Homogeneous,0,0.0668845772743225
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0707340016961097
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.067402958869934
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0519665256142616
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0482805520296096
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0483931899070739
+2026-11-28 16:01:38,RW,{'status': 'no checking account'},{'amount': 0},0,50,0.5,Homogeneous,0,0.0471362099051475
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0660633519291877
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0639540627598762
+2026-11-28 16:01:38,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},0,50,0.5,Homogeneous,0,0.0780929550528526
+2026-11-28 16:01:39,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0847601518034935
+2026-11-28 16:01:39,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0761035680770874
+2026-11-28 16:01:39,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},0,50,0.5,Homogeneous,0,0.0756389424204826
+2026-11-28 16:01:37,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0630147531628608
+2026-11-28 16:01:37,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.0617332383990287
+2026-11-28 16:01:37,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},0,50,0.5,Homogeneous,0,0.058443859219551
+2026-11-28 16:01:40,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,1.3953647390007973
+2026-11-28 16:01:41,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,1.102544903755188
+2026-11-28 16:01:42,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,1.0845765098929403
+2026-11-28 16:01:45,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,1.108502931892872
+2026-11-28 16:01:46,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,1.166214399039745
+2026-11-28 16:01:47,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,0.826277419924736
+2026-11-28 16:01:44,RW,{'status': 'no checking account'},{'gender': 'male'},7,50,0.5,Homogeneous,2,0.7865753471851349
+2026-11-28 16:01:45,RW,{'status': 'no checking account'},{'gender': 'male'},7,50,0.5,Homogeneous,2,0.6579514816403389
+2026-11-28 16:01:45,RW,{'status': 'no checking account'},{'gender': 'male'},7,50,0.5,Homogeneous,2,0.5143087580800056
+2026-11-28 16:01:45,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.8753412291407585
+2026-11-28 16:01:46,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.8021852597594261
+2026-11-28 16:01:46,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.7472615540027618
+2026-11-28 16:01:44,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.8977371156215668
+2026-11-28 16:01:45,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.7731308788061142
+2026-11-28 16:01:46,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.9057355299592018
+2026-11-28 16:01:43,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.537860669195652
+2026-11-28 16:01:43,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.4120369106531143
+2026-11-28 16:01:44,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.513061061501503
+2026-11-28 16:01:44,RW,{'status': 'no checking account'},{'amount': 0},7,50,0.5,Homogeneous,2,0.8221119567751884
+2026-11-28 16:01:45,RW,{'status': 'no checking account'},{'amount': 0},7,50,0.5,Homogeneous,2,0.7423072010278702
+2026-11-28 16:01:46,RW,{'status': 'no checking account'},{'amount': 0},7,50,0.5,Homogeneous,2,0.8377535119652748
+2026-11-28 16:01:44,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},11,50,0.5,Homogeneous,2,1.0187774449586868
+2026-11-28 16:01:45,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},11,50,0.5,Homogeneous,2,0.8310422152280807
+2026-11-28 16:01:46,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},11,50,0.5,Homogeneous,2,0.797727569937706
+2026-11-28 16:01:48,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},9,50,0.5,Homogeneous,2,0.5665957853198051
+2026-11-28 16:01:49,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},9,50,0.5,Homogeneous,2,0.6531392559409142
+2026-11-28 16:01:50,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},9,50,0.5,Homogeneous,2,0.6775479540228844
+2026-11-28 16:01:49,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.9133945554494858
+2026-11-28 16:01:50,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.7405742481350899
+2026-11-28 16:01:50,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},9,50,0.5,Homogeneous,2,0.6058513224124908
+2026-11-28 16:01:49,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},13,50,0.5,Homogeneous,2,0.9974214658141136
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},13,50,0.5,Homogeneous,2,0.918785385787487
+2026-11-28 16:01:51,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},13,50,0.5,Homogeneous,2,0.8782571330666542
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,1.043141134083271
+2026-11-28 16:01:51,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,1.0534607619047165
+2026-11-28 16:01:52,RW,{'status': 'no checking account'},{'people_liable': 1},12,50,0.5,Homogeneous,2,0.8901289626955986
+2026-11-28 16:01:49,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.9736226052045822
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.90263432264328
+2026-11-28 16:01:51,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.8873102962970734
+2026-11-28 16:01:49,RW,{'status': 'no checking account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.725908525288105
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.8036494851112366
+2026-11-28 16:01:51,RW,{'status': 'no checking account'},{'personal_status': 'single'},9,50,0.5,Homogeneous,2,0.766741156578064
+2026-11-28 16:01:50,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},11,50,0.5,Homogeneous,2,1.0227376371622086
+2026-11-28 16:01:50,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},11,50,0.5,Homogeneous,2,0.8164725378155708
+2026-11-28 16:01:51,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},11,50,0.5,Homogeneous,2,0.7633809521794319
+2026-11-28 16:01:49,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.667672224342823
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.4800147041678428
+2026-11-28 16:01:50,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.5071642100811005
+2026-11-28 16:01:53,RW,{'status': 'no checking account'},{'amount': 0},14,50,0.5,Homogeneous,2,0.7454509437084198
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'amount': 0},14,50,0.5,Homogeneous,2,1.167493358254433
+2026-11-28 16:01:56,RW,{'status': 'no checking account'},{'amount': 0},14,50,0.5,Homogeneous,2,1.262366220355034
+2026-11-28 16:01:54,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},8,50,0.5,Homogeneous,2,0.8091307133436203
+2026-11-28 16:01:55,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},8,50,0.5,Homogeneous,2,0.6500243470072746
+2026-11-28 16:01:55,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},8,50,0.5,Homogeneous,2,0.6579133048653603
+2026-11-28 16:01:53,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,0.6698700785636902
+2026-11-28 16:01:54,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,0.8506902679800987
+2026-11-28 16:01:55,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,1.0962944403290749
+2026-11-28 16:01:54,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.5804871916770935
+2026-11-28 16:01:54,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.4775092378258705
+2026-11-28 16:01:55,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},5,50,0.5,Homogeneous,2,0.3503740206360817
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,1.184130072593689
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,0.6342312172055244
+2026-11-28 16:01:56,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},15,50,0.5,Homogeneous,2,0.6378692984580994
+2026-11-28 16:01:54,RW,{'status': 'no checking account'},{'people_liable': 1},9,50,0.5,Homogeneous,2,0.8853626996278763
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'people_liable': 1},9,50,0.5,Homogeneous,2,0.9095119461417198
+2026-11-28 16:01:56,RW,{'status': 'no checking account'},{'people_liable': 1},9,50,0.5,Homogeneous,2,0.9176179319620132
+2026-11-28 16:01:54,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.7987195402383804
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.8490454331040382
+2026-11-28 16:01:56,RW,{'status': 'no checking account'},{'gender': 'male'},9,50,0.5,Homogeneous,2,0.9057226926088332
+2026-11-28 16:01:54,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.8058985844254494
+2026-11-28 16:01:54,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.5840711519122124
+2026-11-28 16:01:55,RW,{'status': 'no checking account'},{'personal_status': 'single'},8,50,0.5,Homogeneous,2,0.6782633513212204
+2026-11-28 16:01:59,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},7,50,0.5,Homogeneous,2,0.864666074514389
+2026-11-28 16:02:00,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},7,50,0.5,Homogeneous,2,0.8523960709571838
+2026-11-28 16:02:01,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},7,50,0.5,Homogeneous,2,0.9004106819629669
+2026-11-28 16:01:59,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},8,50,0.5,Homogeneous,2,0.7680014073848724
+2026-11-28 16:02:00,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},8,50,0.5,Homogeneous,2,0.5850734785199165
+2026-11-28 16:02:00,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},8,50,0.5,Homogeneous,2,0.604380339384079
+2026-11-28 16:01:59,RW,{'status': 'no checking account'},{'amount': 0},9,50,0.5,Homogeneous,2,0.971422292292118
+2026-11-28 16:02:00,RW,{'status': 'no checking account'},{'amount': 0},9,50,0.5,Homogeneous,2,0.8917264267802238
+2026-11-28 16:02:01,RW,{'status': 'no checking account'},{'amount': 0},9,50,0.5,Homogeneous,2,0.763896256685257
+2026-11-28 16:02:00,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},12,50,0.5,Homogeneous,2,1.2290731891989708
+2026-11-28 16:02:01,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},12,50,0.5,Homogeneous,2,1.2116898521780968
+2026-11-28 16:02:02,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},12,50,0.5,Homogeneous,2,1.2112226262688637
+2026-11-28 16:01:59,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,0.9792091250419616
+2026-11-28 16:02:00,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,1.1032730340957642
+2026-11-28 16:02:02,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},12,50,0.5,Homogeneous,2,1.0873833820223808
+2026-11-28 16:01:58,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},10,50,0.5,Homogeneous,2,0.7342109754681587
+2026-11-28 16:01:59,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},10,50,0.5,Homogeneous,2,0.7799439951777458
+2026-11-28 16:02:00,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},10,50,0.5,Homogeneous,2,0.757315993309021
+2026-11-28 16:02:01,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,2.7048519402742386
+2026-11-28 16:02:02,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,1.6212705373764038
+2026-11-28 16:02:05,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,2.5324341878294945
+2026-11-28 16:02:01,RW,{'status': 'no checking account'},{'people_liable': 1},51,50,0.5,Homogeneous,4,2.5113593116402626
+2026-11-28 16:02:03,RW,{'status': 'no checking account'},{'people_liable': 1},51,50,0.5,Homogeneous,4,2.1963623613119125
+2026-11-28 16:02:06,RW,{'status': 'no checking account'},{'people_liable': 1},51,50,0.5,Homogeneous,4,2.6780667155981064
+2026-11-28 16:02:01,RW,{'status': 'no checking account'},{'gender': 'male'},47,50,0.5,Homogeneous,4,2.548093467950821
+2026-11-28 16:02:03,RW,{'status': 'no checking account'},{'gender': 'male'},47,50,0.5,Homogeneous,4,2.138228327035904
+2026-11-28 16:02:05,RW,{'status': 'no checking account'},{'gender': 'male'},47,50,0.5,Homogeneous,4,2.284097604453564
+2026-11-28 16:01:59,RW,{'status': 'no checking account'},{'personal_status': 'single'},31,50,0.5,Homogeneous,4,1.8892494812607763
+2026-11-28 16:02:00,RW,{'status': 'no checking account'},{'personal_status': 'single'},31,50,0.5,Homogeneous,4,1.3755292296409607
+2026-11-28 16:02:02,RW,{'status': 'no checking account'},{'personal_status': 'single'},31,50,0.5,Homogeneous,4,1.3164265975356102
+2026-11-28 16:02:04,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,1.4180579334497452
+2026-11-28 16:02:06,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,1.9409701153635976
+2026-11-28 16:02:07,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,1.6206606477499008
+2026-11-28 16:02:06,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},38,50,0.5,Homogeneous,4,2.405488669872284
+2026-11-28 16:02:07,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},38,50,0.5,Homogeneous,4,1.7626029625535011
+2026-11-28 16:02:09,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},38,50,0.5,Homogeneous,4,1.971722133457661
+2026-11-28 16:02:06,RW,{'status': 'no checking account'},{'amount': 0},42,50,0.5,Homogeneous,4,2.3912411481142044
+2026-11-28 16:02:08,RW,{'status': 'no checking account'},{'amount': 0},42,50,0.5,Homogeneous,4,2.369920827448368
+2026-11-28 16:02:10,RW,{'status': 'no checking account'},{'amount': 0},42,50,0.5,Homogeneous,4,1.9894636198878288
+2026-11-28 16:02:06,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.622616447508335
+2026-11-28 16:02:08,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.384375862777233
+2026-11-28 16:02:11,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.632339656352997
+2026-11-28 16:02:06,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},57,50,0.5,Homogeneous,4,3.048810951411724
+2026-11-28 16:02:10,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},59,50,0.5,Homogeneous,4,3.034979820251465
+2026-11-28 16:02:13,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},59,50,0.5,Homogeneous,4,3.00387529283762
+2026-11-28 16:02:04,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},40,50,0.5,Homogeneous,4,1.4205189049243927
+2026-11-28 16:02:06,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},41,50,0.5,Homogeneous,4,2.0897186845541
+2026-11-28 16:02:08,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},41,50,0.5,Homogeneous,4,2.1180275306105614
+2026-11-28 16:02:06,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},58,50,0.5,Homogeneous,4,2.9962812438607216
+2026-11-28 16:02:08,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},60,50,0.5,Homogeneous,4,2.611321248114109
+2026-11-28 16:02:11,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},58,50,0.5,Homogeneous,4,2.788566626608372
+2026-11-28 16:02:05,RW,{'status': 'no checking account'},{'people_liable': 1},51,50,0.5,Homogeneous,4,2.3375310599803925
+2026-11-28 16:02:07,RW,{'status': 'no checking account'},{'people_liable': 1},49,50,0.5,Homogeneous,4,1.7672646939754486
+2026-11-28 16:02:09,RW,{'status': 'no checking account'},{'people_liable': 1},51,50,0.5,Homogeneous,4,1.6545792743563652
+2026-11-28 16:02:09,RW,{'status': 'no checking account'},{'gender': 'male'},38,50,0.5,Homogeneous,4,2.392887316644192
+2026-11-28 16:02:11,RW,{'status': 'no checking account'},{'gender': 'male'},38,50,0.5,Homogeneous,4,1.8131310492753985
+2026-11-28 16:02:13,RW,{'status': 'no checking account'},{'gender': 'male'},38,50,0.5,Homogeneous,4,1.3983486965298653
+2026-11-28 16:02:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,1.6193603947758677
+2026-11-28 16:02:12,RW,{'status': 'no checking account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,2.1723795384168625
+2026-11-28 16:02:14,RW,{'status': 'no checking account'},{'personal_status': 'single'},37,50,0.5,Homogeneous,4,2.2427771538496017
+2026-11-28 16:02:09,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},39,50,0.5,Homogeneous,4,2.04730910807848
+2026-11-28 16:02:11,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},39,50,0.5,Homogeneous,4,1.6793828457593918
+2026-11-28 16:02:13,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},39,50,0.5,Homogeneous,4,1.9609578847885127
+2026-11-28 16:02:10,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},37,50,0.5,Homogeneous,4,1.9171491488814356
+2026-11-28 16:02:12,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},37,50,0.5,Homogeneous,4,1.9212721064686773
+2026-11-28 16:02:14,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},37,50,0.5,Homogeneous,4,1.8765935972332957
+2026-11-28 16:02:11,RW,{'status': 'no checking account'},{'amount': 0},51,50,0.5,Homogeneous,4,2.751309119164944
+2026-11-28 16:02:13,RW,{'status': 'no checking account'},{'amount': 0},51,50,0.5,Homogeneous,4,1.6263764426112175
+2026-11-28 16:02:15,RW,{'status': 'no checking account'},{'amount': 0},50,50,0.5,Homogeneous,4,1.9637321904301643
+2026-11-28 16:02:11,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.278801769018173
+2026-11-28 16:02:13,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.2895672544837
+2026-11-28 16:02:15,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},45,50,0.5,Homogeneous,4,2.218432180583477
+2026-11-28 16:02:11,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,2.756815001368522
+2026-11-28 16:02:14,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,2.951613619923592
+2026-11-28 16:02:17,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},55,50,0.5,Homogeneous,4,2.9083895832300186
+2026-11-28 16:02:11,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},41,50,0.5,Homogeneous,4,2.2903008088469505
+2026-11-28 16:02:13,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},41,50,0.5,Homogeneous,4,2.2542965561151505
+2026-11-28 16:02:15,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},41,50,0.5,Homogeneous,4,2.0168864652514458
+2026-11-28 16:02:10,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},56,50,0.5,Homogeneous,4,2.348634958267212
+2026-11-28 16:02:13,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},56,50,0.5,Homogeneous,4,2.371857769787312
+2026-11-28 16:02:15,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},56,50,0.5,Homogeneous,4,2.681590735912323
+2026-11-28 16:02:15,RW,{'status': 'no checking account'},{'people_liable': 1},48,50,0.5,Homogeneous,4,2.4848683550953865
+2026-11-28 16:02:17,RW,{'status': 'no checking account'},{'people_liable': 1},47,50,0.5,Homogeneous,4,1.5357329696416857
+2026-11-28 16:02:19,RW,{'status': 'no checking account'},{'people_liable': 1},47,50,0.5,Homogeneous,4,2.570784352719784
+2026-11-28 16:02:13,RW,{'status': 'no checking account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,1.345044307410717
+2026-11-28 16:02:16,RW,{'status': 'no checking account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,2.355042412877083
+2026-11-28 16:02:17,RW,{'status': 'no checking account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,1.8032033070921896
+2026-11-28 16:02:16,RW,{'status': 'no checking account'},{'personal_status': 'single'},40,50,0.5,Homogeneous,4,2.3183813765645027
+2026-11-28 16:02:18,RW,{'status': 'no checking account'},{'personal_status': 'single'},40,50,0.5,Homogeneous,4,1.9128870889544487
+2026-11-28 16:02:20,RW,{'status': 'no checking account'},{'personal_status': 'single'},40,50,0.5,Homogeneous,4,1.899216406047344
+2026-11-28 16:02:14,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},33,50,0.5,Homogeneous,4,1.2053764835000038
+2026-11-28 16:02:15,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},33,50,0.5,Homogeneous,4,1.2422393336892128
+2026-11-28 16:02:17,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},33,50,0.5,Homogeneous,4,1.9872896522283556
+2026-11-28 16:02:20,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},50,50,0.5,Homogeneous,4,2.335623823106289
+2026-11-28 16:02:23,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},50,50,0.5,Homogeneous,4,3.177292950451374
+2026-11-28 16:02:26,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},50,50,0.5,Homogeneous,4,2.792629018425941
+2026-11-28 16:02:20,RW,{'status': 'no checking account'},{'amount': 0},46,50,0.5,Homogeneous,4,1.473856382071972
+2026-11-28 16:02:22,RW,{'status': 'no checking account'},{'amount': 0},46,50,0.5,Homogeneous,4,1.960334599018097
+2026-11-28 16:02:24,RW,{'status': 'no checking account'},{'amount': 0},46,50,0.5,Homogeneous,4,1.9222511053085327
+2026-11-28 16:02:18,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,1.4018147513270378
+2026-11-28 16:02:20,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,2.1089606136083603
+2026-11-28 16:02:23,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},42,50,0.5,Homogeneous,4,2.216387093067169
+2026-11-28 16:02:21,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},52,50,0.5,Homogeneous,4,2.9283966049551964
+2026-11-28 16:02:24,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},52,50,0.5,Homogeneous,4,2.739500656723976
+2026-11-28 16:02:26,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},52,50,0.5,Homogeneous,4,2.520072750747204
+2026-11-28 16:02:18,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},35,50,0.5,Homogeneous,4,1.180858977138996
+2026-11-28 16:02:20,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},35,50,0.5,Homogeneous,4,1.5737546905875206
+2026-11-28 16:02:21,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},35,50,0.5,Homogeneous,4,1.2855417728424072
+2026-11-28 16:02:25,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},170,50,0.5,Homogeneous,6,6.22988023608923
+2026-11-28 16:02:30,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},165,50,0.5,Homogeneous,6,5.76294070482254
+2026-11-28 16:02:38,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},173,50,0.5,Homogeneous,6,7.295001953840256
+2026-11-28 16:02:28,RW,{'status': 'no checking account'},{'people_liable': 1},112,50,0.5,Homogeneous,6,5.501697227358818
+2026-11-28 16:02:32,RW,{'status': 'no checking account'},{'people_liable': 1},119,50,0.5,Homogeneous,6,4.002902671694756
+2026-11-28 16:02:36,RW,{'status': 'no checking account'},{'people_liable': 1},113,50,0.5,Homogeneous,6,3.625587150454521
+2026-11-28 16:02:28,RW,{'status': 'no checking account'},{'gender': 'male'},113,50,0.5,Homogeneous,6,4.268028661608696
+2026-11-28 16:02:33,RW,{'status': 'no checking account'},{'gender': 'male'},121,50,0.5,Homogeneous,6,5.427584744989872
+2026-11-28 16:02:38,RW,{'status': 'no checking account'},{'gender': 'male'},120,50,0.5,Homogeneous,6,4.587460063397884
+2026-11-28 16:02:26,RW,{'status': 'no checking account'},{'personal_status': 'single'},79,50,0.5,Homogeneous,6,3.624406777322292
+2026-11-28 16:02:30,RW,{'status': 'no checking account'},{'personal_status': 'single'},79,50,0.5,Homogeneous,6,3.779139161109924
+2026-11-28 16:02:33,RW,{'status': 'no checking account'},{'personal_status': 'single'},79,50,0.5,Homogeneous,6,3.509225010871887
+2026-11-28 16:02:26,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},80,50,0.5,Homogeneous,6,3.613340899348259
+2026-11-28 16:02:30,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},84,50,0.5,Homogeneous,6,3.5658785104751587
+2026-11-28 16:02:33,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},85,50,0.5,Homogeneous,6,3.804877623915672
+2026-11-28 16:02:27,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},125,50,0.5,Homogeneous,6,4.289249040186405
+2026-11-28 16:02:30,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},130,50,0.5,Homogeneous,6,3.730973958969116
+2026-11-28 16:02:35,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},133,50,0.5,Homogeneous,6,4.954635202884674
+2026-11-28 16:02:28,RW,{'status': 'no checking account'},{'amount': 0},118,50,0.5,Homogeneous,6,4.986616224050522
+2026-11-28 16:02:33,RW,{'status': 'no checking account'},{'amount': 0},114,50,0.5,Homogeneous,6,5.161292038857937
+2026-11-28 16:02:38,RW,{'status': 'no checking account'},{'amount': 0},116,50,0.5,Homogeneous,6,5.17892374843359
+2026-11-28 16:02:27,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},97,50,0.5,Homogeneous,6,4.414758965373039
+2026-11-28 16:02:32,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},97,50,0.5,Homogeneous,6,4.084306977689266
+2026-11-28 16:02:36,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},102,50,0.5,Homogeneous,6,4.826624557375908
+2026-11-28 16:02:31,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},195,50,0.5,Homogeneous,6,7.007503643631935
+2026-11-28 16:02:37,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},188,50,0.5,Homogeneous,6,6.329942300915718
+2026-11-28 16:02:42,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},183,50,0.5,Homogeneous,6,4.726584672927856
+2026-11-28 16:02:27,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},85,50,0.5,Homogeneous,6,3.517726719379425
+2026-11-28 16:02:30,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},85,50,0.5,Homogeneous,6,3.488554984331131
+2026-11-28 16:02:34,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},85,50,0.5,Homogeneous,6,4.084774471819401
+2026-11-28 16:02:29,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},133,50,0.5,Homogeneous,6,5.669430889189243
+2026-11-28 16:02:35,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},136,50,0.5,Homogeneous,6,5.785988390445709
+2026-11-28 16:02:41,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},133,50,0.5,Homogeneous,6,6.343362472951412
+2026-11-28 16:02:29,RW,{'status': 'no checking account'},{'people_liable': 1},135,50,0.5,Homogeneous,6,5.40254570543766
+2026-11-28 16:02:34,RW,{'status': 'no checking account'},{'people_liable': 1},133,50,0.5,Homogeneous,6,5.147833198308945
+2026-11-28 16:02:38,RW,{'status': 'no checking account'},{'people_liable': 1},129,50,0.5,Homogeneous,6,4.263466522097588
+2026-11-28 16:02:28,RW,{'status': 'no checking account'},{'gender': 'male'},86,50,0.5,Homogeneous,6,4.395484782755375
+2026-11-28 16:02:32,RW,{'status': 'no checking account'},{'gender': 'male'},86,50,0.5,Homogeneous,6,4.04088394343853
+2026-11-28 16:02:35,RW,{'status': 'no checking account'},{'gender': 'male'},86,50,0.5,Homogeneous,6,3.3255826830863957
+2026-11-28 16:02:30,RW,{'status': 'no checking account'},{'personal_status': 'single'},85,50,0.5,Homogeneous,6,2.901718445122242
+2026-11-28 16:02:33,RW,{'status': 'no checking account'},{'personal_status': 'single'},87,50,0.5,Homogeneous,6,2.736358545720577
+2026-11-28 16:02:37,RW,{'status': 'no checking account'},{'personal_status': 'single'},84,50,0.5,Homogeneous,6,3.5635244995355606
+2026-11-28 16:02:32,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},92,50,0.5,Homogeneous,6,4.136222116649151
+2026-11-28 16:02:36,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},90,50,0.5,Homogeneous,6,3.2142870277166367
+2026-11-28 16:02:40,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},93,50,0.5,Homogeneous,6,4.023626811802387
+2026-11-28 16:02:29,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},100,50,0.5,Homogeneous,6,3.0080253183841705
+2026-11-28 16:02:33,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},103,50,0.5,Homogeneous,6,4.0263253673911095
+2026-11-28 16:02:37,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},100,50,0.5,Homogeneous,6,3.2763783633708954
+2026-11-28 16:02:34,RW,{'status': 'no checking account'},{'amount': 0},116,50,0.5,Homogeneous,6,5.259650722146034
+2026-11-28 16:02:39,RW,{'status': 'no checking account'},{'amount': 0},114,50,0.5,Homogeneous,6,4.921367861330509
+2026-11-28 16:02:43,RW,{'status': 'no checking account'},{'amount': 0},119,50,0.5,Homogeneous,6,4.657056711614132
+2026-11-28 16:02:38,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},138,50,0.5,Homogeneous,6,4.83702327311039
+2026-11-28 16:02:44,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},130,50,0.5,Homogeneous,6,5.14766950160265
+2026-11-28 16:02:49,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},133,50,0.5,Homogeneous,6,5.193008840084076
+2026-11-28 16:02:37,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},128,50,0.5,Homogeneous,6,5.4298999682068825
+2026-11-28 16:02:43,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},131,50,0.5,Homogeneous,6,5.468412794172764
+2026-11-28 16:02:47,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},129,50,0.5,Homogeneous,6,4.5365985333919525
+2026-11-28 16:02:37,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},98,50,0.5,Homogeneous,6,4.052888371050358
+2026-11-28 16:02:40,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},93,50,0.5,Homogeneous,6,3.0190007239580154
+2026-11-28 16:02:45,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},99,50,0.5,Homogeneous,6,4.415728822350502
+2026-11-28 16:02:40,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},169,50,0.5,Homogeneous,6,7.197620093822479
+2026-11-28 16:02:46,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},164,50,0.5,Homogeneous,6,5.931539759039879
+2026-11-28 16:02:53,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},173,50,0.5,Homogeneous,6,6.685071103274822
+2026-11-28 16:02:39,RW,{'status': 'no checking account'},{'people_liable': 1},123,50,0.5,Homogeneous,6,5.099211782217026
+2026-11-28 16:02:43,RW,{'status': 'no checking account'},{'people_liable': 1},125,50,0.5,Homogeneous,6,4.507767125964165
+2026-11-28 16:02:49,RW,{'status': 'no checking account'},{'people_liable': 1},127,50,0.5,Homogeneous,6,5.745329186320305
+2026-11-28 16:02:48,RW,{'status': 'no checking account'},{'gender': 'male'},102,50,0.5,Homogeneous,6,4.426270440220833
+2026-11-28 16:02:52,RW,{'status': 'no checking account'},{'gender': 'male'},102,50,0.5,Homogeneous,6,4.338192738592625
+2026-11-28 16:02:57,RW,{'status': 'no checking account'},{'gender': 'male'},102,50,0.5,Homogeneous,6,4.392650984227657
+2026-11-28 16:02:46,RW,{'status': 'no checking account'},{'personal_status': 'single'},85,50,0.5,Homogeneous,6,3.421640984714031
+2026-11-28 16:02:50,RW,{'status': 'no checking account'},{'personal_status': 'single'},86,50,0.5,Homogeneous,6,3.767953857779503
+2026-11-28 16:02:53,RW,{'status': 'no checking account'},{'personal_status': 'single'},82,50,0.5,Homogeneous,6,3.272098556160927
+2026-11-28 16:02:47,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},86,50,0.5,Homogeneous,6,3.5042949095368385
+2026-11-28 16:02:51,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},86,50,0.5,Homogeneous,6,3.7341477125883102
+2026-11-28 16:02:54,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},85,50,0.5,Homogeneous,6,3.675746627151966
+2026-11-28 16:02:47,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},93,50,0.5,Homogeneous,6,3.316527783870697
+2026-11-28 16:02:50,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},93,50,0.5,Homogeneous,6,3.949336141347885
+2026-11-28 16:02:54,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},93,50,0.5,Homogeneous,6,3.988360784947872
+2026-11-28 16:02:47,RW,{'status': 'no checking account'},{'amount': 0},128,50,0.5,Homogeneous,6,3.668709971010685
+2026-11-28 16:02:52,RW,{'status': 'no checking account'},{'amount': 0},130,50,0.5,Homogeneous,6,4.799465931952
+2026-11-28 16:02:56,RW,{'status': 'no checking account'},{'amount': 0},131,50,0.5,Homogeneous,6,4.003761678934097
+2026-11-28 16:02:47,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},120,50,0.5,Homogeneous,6,4.65047824382782
+2026-11-28 16:02:53,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},120,50,0.5,Homogeneous,6,5.138805575668812
+2026-11-28 16:02:56,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},115,50,0.5,Homogeneous,6,3.842908166348934
+2026-11-28 16:02:49,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},158,50,0.5,Homogeneous,6,5.7517199665308
+2026-11-28 16:02:55,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},158,50,0.5,Homogeneous,6,5.899519190192223
+2026-11-28 16:03:01,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},163,50,0.5,Homogeneous,6,5.982170790433884
+2026-11-28 16:02:45,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},20,50,0.5,NOT Homogeneous,6,1.3822574242949486
+2026-11-28 16:02:46,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},35,50,0.5,NOT Homogeneous,6,1.6572216898202896
+2026-11-28 16:02:48,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},36,50,0.5,NOT Homogeneous,6,1.530234433710575
+2026-11-28 16:02:57,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},366,50,0.5,Homogeneous,8,13.311839044094086
+2026-11-28 16:03:09,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},366,50,0.5,Homogeneous,8,12.35496474057436
+2026-11-28 16:03:21,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},405,50,0.5,Homogeneous,8,12.231038942933084
+2026-11-28 16:02:58,RW,{'status': 'no checking account'},{'people_liable': 1},244,50,0.5,Homogeneous,8,10.135243460536003
+2026-11-28 16:03:08,RW,{'status': 'no checking account'},{'people_liable': 1},245,50,0.5,Homogeneous,8,9.162441357970238
+2026-11-28 16:03:16,RW,{'status': 'no checking account'},{'people_liable': 1},251,50,0.5,Homogeneous,8,8.242464073002338
+2026-11-28 16:02:55,RW,{'status': 'no checking account'},{'gender': 'male'},192,50,0.5,Homogeneous,8,7.111523859202862
+2026-11-28 16:03:02,RW,{'status': 'no checking account'},{'gender': 'male'},194,50,0.5,Homogeneous,8,7.816963039338589
+2026-11-28 16:03:09,RW,{'status': 'no checking account'},{'gender': 'male'},181,50,0.5,Homogeneous,8,6.526374965906143
+2026-11-28 16:02:53,RW,{'status': 'no checking account'},{'personal_status': 'single'},185,50,0.5,Homogeneous,8,5.57866171002388
+2026-11-28 16:02:59,RW,{'status': 'no checking account'},{'personal_status': 'single'},182,50,0.5,Homogeneous,8,5.84344432502985
+2026-11-28 16:03:06,RW,{'status': 'no checking account'},{'personal_status': 'single'},192,50,0.5,Homogeneous,8,6.788789547979832
+2026-11-28 16:02:53,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},129,50,0.5,Homogeneous,8,4.746050380170345
+2026-11-28 16:02:59,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},141,50,0.5,Homogeneous,8,6.027607813477516
+2026-11-28 16:03:05,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},135,50,0.5,Homogeneous,8,5.959518939256668
+2026-11-28 16:02:57,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},227,50,0.5,Homogeneous,8,8.923542395234108
+2026-11-28 16:03:06,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},226,50,0.5,Homogeneous,8,9.100291952490808
+2026-11-28 16:03:13,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},248,50,0.5,Homogeneous,8,7.202149853110313
+2026-11-28 16:02:59,RW,{'status': 'no checking account'},{'amount': 0},288,50,0.5,Homogeneous,8,10.87506966292858
+2026-11-28 16:03:10,RW,{'status': 'no checking account'},{'amount': 0},317,50,0.5,Homogeneous,8,10.589529015123844
+2026-11-28 16:03:20,RW,{'status': 'no checking account'},{'amount': 0},282,50,0.5,Homogeneous,8,10.09233932197094
+2026-11-28 16:02:57,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},237,50,0.5,Homogeneous,8,9.230053655803204
+2026-11-28 16:03:07,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},269,50,0.5,Homogeneous,8,9.583869583904743
+2026-11-28 16:03:14,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},247,50,0.5,Homogeneous,8,6.9779248014092445
+2026-11-28 16:03:03,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},340,50,0.5,Homogeneous,8,9.938899844884872
+2026-11-28 16:03:15,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},359,50,0.5,Homogeneous,8,11.392734102904797
+2026-11-28 16:03:25,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},322,50,0.5,Homogeneous,8,10.593848258256912
+2026-11-28 16:02:58,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},200,50,0.5,Homogeneous,8,5.382753133773804
+2026-11-28 16:03:05,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},192,50,0.5,Homogeneous,8,6.428004950284958
+2026-11-28 16:03:12,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},217,50,0.5,Homogeneous,8,6.934214390814304
+2026-11-28 16:03:05,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},326,50,0.5,Homogeneous,8,12.182152785360811
+2026-11-28 16:03:18,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},352,50,0.5,Homogeneous,8,13.546433188021185
+2026-11-28 16:03:29,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},325,50,0.5,Homogeneous,8,10.427219666540624
+2026-11-28 16:03:02,RW,{'status': 'no checking account'},{'people_liable': 1},266,50,0.5,Homogeneous,8,9.204735018312933
+2026-11-28 16:03:10,RW,{'status': 'no checking account'},{'people_liable': 1},262,50,0.5,Homogeneous,8,8.620068565011024
+2026-11-28 16:03:22,RW,{'status': 'no checking account'},{'people_liable': 1},312,50,0.5,Homogeneous,8,11.421150617301464
+2026-11-28 16:02:59,RW,{'status': 'no checking account'},{'gender': 'male'},269,50,0.5,Homogeneous,8,7.212509408593178
+2026-11-28 16:03:09,RW,{'status': 'no checking account'},{'gender': 'male'},252,50,0.5,Homogeneous,8,9.545173279941082
+2026-11-28 16:03:18,RW,{'status': 'no checking account'},{'gender': 'male'},245,50,0.5,Homogeneous,8,9.34074390679598
+2026-11-28 16:03:04,RW,{'status': 'no checking account'},{'personal_status': 'single'},149,50,0.5,Homogeneous,8,6.658962666988373
+2026-11-28 16:03:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},138,50,0.5,Homogeneous,8,5.812469758093357
+2026-11-28 16:03:16,RW,{'status': 'no checking account'},{'personal_status': 'single'},154,50,0.5,Homogeneous,8,6.568932369351387
+2026-11-28 16:03:05,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},179,50,0.5,Homogeneous,8,6.976503953337669
+2026-11-28 16:03:13,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},162,50,0.5,Homogeneous,8,7.288961969316006
+2026-11-28 16:03:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},168,50,0.5,Homogeneous,8,6.814541265368462
+2026-11-28 16:03:06,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},199,50,0.5,Homogeneous,8,7.939282529056072
+2026-11-28 16:03:14,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},195,50,0.5,Homogeneous,8,7.972742602229118
+2026-11-28 16:03:20,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},193,50,0.5,Homogeneous,8,6.057822927832604
+2026-11-28 16:03:08,RW,{'status': 'no checking account'},{'amount': 0},282,50,0.5,Homogeneous,8,10.25590680539608
+2026-11-28 16:03:20,RW,{'status': 'no checking account'},{'amount': 0},305,50,0.5,Homogeneous,8,11.938312344253063
+2026-11-28 16:03:30,RW,{'status': 'no checking account'},{'amount': 0},277,50,0.5,Homogeneous,8,10.084287740290163
+2026-11-28 16:03:11,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},271,50,0.5,Homogeneous,8,8.74625513702631
+2026-11-28 16:03:21,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},256,50,0.5,Homogeneous,8,9.593822956085203
+2026-11-28 16:03:30,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},266,50,0.5,Homogeneous,8,8.917924739420414
+2026-11-28 16:03:18,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},378,50,0.5,Homogeneous,8,14.641106098890305
+2026-11-28 16:03:28,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},353,50,0.5,Homogeneous,8,10.21611564606428
+2026-11-28 16:03:42,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},375,50,0.5,Homogeneous,8,13.718772627413273
+2026-11-28 16:03:09,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},218,50,0.5,Homogeneous,8,6.400251038372517
+2026-11-28 16:03:15,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},215,50,0.5,Homogeneous,8,6.035856328904629
+2026-11-28 16:03:22,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},223,50,0.5,Homogeneous,8,7.762648023664951
+2026-11-28 16:03:14,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},288,50,0.5,Homogeneous,8,11.146782577037811
+2026-11-28 16:03:26,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},315,50,0.5,Homogeneous,8,11.249127373099329
+2026-11-28 16:03:35,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},276,50,0.5,Homogeneous,8,8.872105903923512
+2026-11-28 16:03:14,RW,{'status': 'no checking account'},{'people_liable': 1},340,50,0.5,Homogeneous,8,11.922433786094189
+2026-11-28 16:03:23,RW,{'status': 'no checking account'},{'people_liable': 1},296,50,0.5,Homogeneous,8,8.677224211394787
+2026-11-28 16:03:33,RW,{'status': 'no checking account'},{'people_liable': 1},318,50,0.5,Homogeneous,8,10.332599639892578
+2026-11-28 16:03:10,RW,{'status': 'no checking account'},{'gender': 'male'},173,50,0.5,Homogeneous,8,6.969828635454178
+2026-11-28 16:03:17,RW,{'status': 'no checking account'},{'gender': 'male'},169,50,0.5,Homogeneous,8,6.779686652123928
+2026-11-28 16:03:24,RW,{'status': 'no checking account'},{'gender': 'male'},171,50,0.5,Homogeneous,8,7.242458552122116
+2026-11-28 16:03:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},161,50,0.5,Homogeneous,8,6.286820754408836
+2026-11-28 16:03:15,RW,{'status': 'no checking account'},{'personal_status': 'single'},153,50,0.5,Homogeneous,8,5.772093676030636
+2026-11-28 16:03:21,RW,{'status': 'no checking account'},{'personal_status': 'single'},154,50,0.5,Homogeneous,8,6.054614335298538
+2026-11-28 16:03:09,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},194,50,0.5,Homogeneous,8,6.008042305707932
+2026-11-28 16:03:16,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},185,50,0.5,Homogeneous,8,7.293554678559303
+2026-11-28 16:03:23,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},197,50,0.5,Homogeneous,8,7.432160787284374
+2026-11-28 16:03:16,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},185,50,0.5,Homogeneous,8,7.180087514221668
+2026-11-28 16:03:22,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},163,50,0.5,Homogeneous,8,6.614061400294304
+2026-11-28 16:03:29,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},187,50,0.5,Homogeneous,8,6.631374761462212
+2026-11-28 16:03:19,RW,{'status': 'no checking account'},{'amount': 0},331,50,0.5,Homogeneous,8,10.936276867985724
+2026-11-28 16:03:31,RW,{'status': 'no checking account'},{'amount': 0},317,50,0.5,Homogeneous,8,11.44457683712244
+2026-11-28 16:03:42,RW,{'status': 'no checking account'},{'amount': 0},335,50,0.5,Homogeneous,8,10.981238335371016
+2026-11-28 16:03:21,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},199,50,0.5,Homogeneous,8,8.045224383473396
+2026-11-28 16:03:28,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},201,50,0.5,Homogeneous,8,7.081470690667629
+2026-11-28 16:03:37,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},197,50,0.5,Homogeneous,8,8.355236485600471
+2026-11-28 16:03:18,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},116,50,0.5,NOT Homogeneous,8,5.090121313929558
+2026-11-28 16:03:23,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},122,50,0.5,NOT Homogeneous,8,4.73637443035841
+2026-11-28 16:03:27,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},91,50,0.5,NOT Homogeneous,8,4.03555316478014
+2026-11-28 16:03:18,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},169,50,0.5,Homogeneous,8,5.239979296922684
+2026-11-28 16:03:23,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},170,50,0.5,Homogeneous,8,5.006031848490238
+2026-11-28 16:03:30,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},173,50,0.5,Homogeneous,8,6.872124679386616
+2026-11-28 16:03:37,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},548,50,0.5,Homogeneous,10,18.80626129359007
+2026-11-28 16:03:55,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},530,50,0.5,Homogeneous,10,17.566528379917145
+2026-11-28 16:04:08,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},507,50,0.5,Homogeneous,10,12.989315412938597
+2026-11-28 16:03:38,RW,{'status': 'no checking account'},{'people_liable': 1},639,50,0.5,Homogeneous,10,20.219746299088
+2026-11-28 16:03:58,RW,{'status': 'no checking account'},{'people_liable': 1},606,50,0.5,Homogeneous,10,19.65490861982107
+2026-11-28 16:04:18,RW,{'status': 'no checking account'},{'people_liable': 1},628,50,0.5,Homogeneous,10,20.042808450758457
+2026-11-28 16:03:37,RW,{'status': 'no checking account'},{'gender': 'male'},351,50,0.5,Homogeneous,10,13.910493403673172
+2026-11-28 16:03:51,RW,{'status': 'no checking account'},{'gender': 'male'},349,50,0.5,Homogeneous,10,13.432454064488413
+2026-11-28 16:04:01,RW,{'status': 'no checking account'},{'gender': 'male'},340,50,0.5,Homogeneous,10,10.868097953498363
+2026-11-28 16:03:34,RW,{'status': 'no checking account'},{'personal_status': 'single'},274,50,0.5,Homogeneous,10,10.969474747776983
+2026-11-28 16:03:44,RW,{'status': 'no checking account'},{'personal_status': 'single'},266,50,0.5,Homogeneous,10,9.449370257556438
+2026-11-28 16:03:52,RW,{'status': 'no checking account'},{'personal_status': 'single'},257,50,0.5,Homogeneous,10,8.449635311961174
+2026-11-28 16:03:35,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},333,50,0.5,Homogeneous,10,11.980518229305744
+2026-11-28 16:03:48,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},353,50,0.5,Homogeneous,10,12.637383453547956
+2026-11-28 16:03:59,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},336,50,0.5,Homogeneous,10,11.69566836208105
+2026-11-28 16:03:35,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},366,50,0.5,Homogeneous,10,12.278026685118675
+2026-11-28 16:03:46,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},343,50,0.5,Homogeneous,10,10.37922065705061
+2026-11-28 16:03:57,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},377,50,0.5,Homogeneous,10,10.901201829314232
+2026-11-28 16:03:47,RW,{'status': 'no checking account'},{'amount': 0},526,50,0.5,Homogeneous,10,19.00088632106781
+2026-11-28 16:04:05,RW,{'status': 'no checking account'},{'amount': 0},569,50,0.5,Homogeneous,10,18.034059680998325
+2026-11-28 16:04:24,RW,{'status': 'no checking account'},{'amount': 0},572,50,0.5,Homogeneous,10,18.549713149666783
+2026-11-28 16:03:40,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},388,50,0.5,Homogeneous,10,11.632907882332802
+2026-11-28 16:03:51,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},372,50,0.5,Homogeneous,10,11.653749391436577
+2026-11-28 16:04:03,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},392,50,0.5,Homogeneous,10,11.402995318174362
+2026-11-28 16:03:33,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},85,50,0.5,NOT Homogeneous,10,4.341415226459503
+2026-11-28 16:03:35,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},17,50,0.5,NOT Homogeneous,10,2.0158984512090683
+2026-11-28 16:03:37,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},33,50,0.5,NOT Homogeneous,10,2.489290341734886
+2026-11-28 16:03:41,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},357,50,0.5,Homogeneous,10,12.967202857136726
+2026-11-28 16:03:54,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},358,50,0.5,Homogeneous,10,12.979242339730265
+2026-11-28 16:04:06,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},350,50,0.5,Homogeneous,10,12.158499166369438
+2026-11-28 16:03:54,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},782,50,0.5,Homogeneous,10,25.96102125942707
+2026-11-28 16:04:20,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},778,50,0.5,Homogeneous,10,26.25355893373489
+2026-11-28 16:04:47,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},796,50,0.5,Homogeneous,10,27.199182972311974
+2026-11-28 16:03:44,RW,{'status': 'no checking account'},{'people_liable': 1},429,50,0.5,Homogeneous,10,16.329393461346626
+2026-11-28 16:04:00,RW,{'status': 'no checking account'},{'people_liable': 1},432,50,0.5,Homogeneous,10,16.39589662104845
+2026-11-28 16:04:18,RW,{'status': 'no checking account'},{'people_liable': 1},478,50,0.5,Homogeneous,10,17.895680889487267
+2026-11-28 16:03:36,RW,{'status': 'no checking account'},{'gender': 'male'},303,50,0.5,Homogeneous,10,8.178328774869442
+2026-11-28 16:03:47,RW,{'status': 'no checking account'},{'gender': 'male'},354,50,0.5,Homogeneous,10,10.170120373368263
+2026-11-28 16:03:56,RW,{'status': 'no checking account'},{'gender': 'male'},270,50,0.5,Homogeneous,10,9.519094564020634
+2026-11-28 16:03:37,RW,{'status': 'no checking account'},{'personal_status': 'single'},297,50,0.5,Homogeneous,10,9.24215143173933
+2026-11-28 16:03:49,RW,{'status': 'no checking account'},{'personal_status': 'single'},295,50,0.5,Homogeneous,10,11.212769620120524
+2026-11-28 16:03:59,RW,{'status': 'no checking account'},{'personal_status': 'single'},286,50,0.5,Homogeneous,10,10.652174420654774
+2026-11-28 16:03:43,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},401,50,0.5,Homogeneous,10,14.440296471118929
+2026-11-28 16:03:57,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},424,50,0.5,Homogeneous,10,14.588433183729649
+2026-11-28 16:04:12,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},412,50,0.5,Homogeneous,10,14.381478659808636
+2026-11-28 16:03:38,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},326,50,0.5,Homogeneous,10,9.784177891910076
+2026-11-28 16:03:48,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},304,50,0.5,Homogeneous,10,10.186004810035229
+2026-11-28 16:03:59,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},315,50,0.5,Homogeneous,10,10.798488274216652
+2026-11-28 16:03:46,RW,{'status': 'no checking account'},{'amount': 0},448,50,0.5,Homogeneous,10,12.87318155914545
+2026-11-28 16:04:02,RW,{'status': 'no checking account'},{'amount': 0},481,50,0.5,Homogeneous,10,15.998307168483734
+2026-11-28 16:04:16,RW,{'status': 'no checking account'},{'amount': 0},466,50,0.5,Homogeneous,10,14.296028025448322
+2026-11-28 16:03:52,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},543,50,0.5,Homogeneous,10,18.582010962069035
+2026-11-28 16:04:09,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},527,50,0.5,Homogeneous,10,17.45191879570484
+2026-11-28 16:04:27,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},513,50,0.5,Homogeneous,10,17.317799627780914
+2026-11-28 16:03:36,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},93,50,0.5,NOT Homogeneous,10,3.5090956017374992
+2026-11-28 16:03:44,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},239,50,0.5,NOT Homogeneous,10,8.88138234615326
+2026-11-28 16:03:54,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},232,50,0.5,NOT Homogeneous,10,9.389864280819893
+2026-11-28 16:03:49,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},451,50,0.5,Homogeneous,10,15.921544715762138
+2026-11-28 16:04:04,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},467,50,0.5,Homogeneous,10,15.204881325364113
+2026-11-28 16:04:18,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},455,50,0.5,Homogeneous,10,14.233531326055529
+2026-11-28 16:03:52,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},482,50,0.5,Homogeneous,10,13.958995185792446
+2026-11-28 16:04:09,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},475,50,0.5,Homogeneous,10,16.616238556802273
+2026-11-28 16:04:25,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},564,50,0.5,Homogeneous,10,15.78822885453701
+2026-11-28 16:03:52,RW,{'status': 'no checking account'},{'people_liable': 1},439,50,0.5,Homogeneous,10,14.20449710637331
+2026-11-28 16:04:07,RW,{'status': 'no checking account'},{'people_liable': 1},458,50,0.5,Homogeneous,10,14.197058223187923
+2026-11-28 16:04:22,RW,{'status': 'no checking account'},{'people_liable': 1},435,50,0.5,Homogeneous,10,15.409927748143671
+2026-11-28 16:03:51,RW,{'status': 'no checking account'},{'gender': 'male'},340,50,0.5,Homogeneous,10,13.056222602725027
+2026-11-28 16:04:04,RW,{'status': 'no checking account'},{'gender': 'male'},347,50,0.5,Homogeneous,10,13.323744863271711
+2026-11-28 16:04:15,RW,{'status': 'no checking account'},{'gender': 'male'},337,50,0.5,Homogeneous,10,10.96829991042614
+2026-11-28 16:03:49,RW,{'status': 'no checking account'},{'personal_status': 'single'},317,50,0.5,Homogeneous,10,11.9668358117342
+2026-11-28 16:04:01,RW,{'status': 'no checking account'},{'personal_status': 'single'},335,50,0.5,Homogeneous,10,11.812514275312424
+2026-11-28 16:04:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},334,50,0.5,Homogeneous,10,9.623374715447426
+2026-11-28 16:03:51,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},424,50,0.5,Homogeneous,10,14.234794594347475
+2026-11-28 16:04:04,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},399,50,0.5,Homogeneous,10,13.011930033564568
+2026-11-28 16:04:17,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},393,50,0.5,Homogeneous,10,12.30680215358734
+2026-11-28 16:03:56,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},370,50,0.5,Homogeneous,10,12.60519663989544
+2026-11-28 16:04:08,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},367,50,0.5,Homogeneous,10,12.65249279886484
+2026-11-28 16:04:23,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},390,50,0.5,Homogeneous,10,14.788793973624706
+2026-11-28 16:04:03,RW,{'status': 'no checking account'},{'amount': 0},653,50,0.5,Homogeneous,10,20.067142955958843
+2026-11-28 16:04:26,RW,{'status': 'no checking account'},{'amount': 0},647,50,0.5,Homogeneous,10,22.452404014766216
+2026-11-28 16:04:47,RW,{'status': 'no checking account'},{'amount': 0},640,50,0.5,Homogeneous,10,21.35419175773859
+2026-11-28 16:03:59,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},435,50,0.5,Homogeneous,10,16.031850211322308
+2026-11-28 16:04:13,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},453,50,0.5,Homogeneous,10,13.734199531376362
+2026-11-28 16:04:31,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},468,50,0.5,Homogeneous,10,17.700897075235844
+2026-11-28 16:04:07,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},681,50,0.5,Homogeneous,10,23.713399976491928
+2026-11-28 16:04:28,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},630,50,0.5,Homogeneous,10,20.59577573090792
+2026-11-28 16:04:48,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},620,50,0.5,Homogeneous,10,20.8121437728405
+2026-11-28 16:03:58,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},488,50,0.5,Homogeneous,10,14.455757528543472
+2026-11-28 16:04:14,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},468,50,0.5,Homogeneous,10,15.92789800465107
+2026-11-28 16:04:29,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},444,50,0.5,Homogeneous,10,15.438132457435133
+2026-11-28 16:04:20,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},950,50,0.5,Homogeneous,12,31.542871057987213
+2026-11-28 16:04:49,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},825,50,0.5,Homogeneous,12,29.144115760922432
+2026-11-28 16:05:14,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},818,50,0.5,Homogeneous,12,24.654085151851177
+2026-11-28 16:04:11,RW,{'status': 'no checking account'},{'people_liable': 1},715,50,0.5,Homogeneous,12,22.517812244594097
+2026-11-28 16:04:33,RW,{'status': 'no checking account'},{'people_liable': 1},736,50,0.5,Homogeneous,12,22.392388001084328
+2026-11-28 16:04:59,RW,{'status': 'no checking account'},{'people_liable': 1},778,50,0.5,Homogeneous,12,25.7354881092906
+2026-11-28 16:04:16,RW,{'status': 'no checking account'},{'gender': 'male'},647,50,0.5,Homogeneous,12,23.71799281984568
+2026-11-28 16:04:39,RW,{'status': 'no checking account'},{'gender': 'male'},624,50,0.5,Homogeneous,12,22.79869531840086
+2026-11-28 16:04:58,RW,{'status': 'no checking account'},{'gender': 'male'},574,50,0.5,Homogeneous,12,19.04353560507297
+2026-11-28 16:04:13,RW,{'status': 'no checking account'},{'personal_status': 'single'},490,50,0.5,Homogeneous,12,15.199696473777294
+2026-11-28 16:04:28,RW,{'status': 'no checking account'},{'personal_status': 'single'},498,50,0.5,Homogeneous,12,14.431900531053545
+2026-11-28 16:04:46,RW,{'status': 'no checking account'},{'personal_status': 'single'},476,50,0.5,Homogeneous,12,18.50163926184177
+2026-11-28 16:04:25,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},800,50,0.5,Homogeneous,12,22.921832755208012
+2026-11-28 16:04:52,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},774,50,0.5,Homogeneous,12,26.97059392929077
+2026-11-28 16:05:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},749,50,0.5,Homogeneous,12,26.995334804058075
+2026-11-28 16:04:22,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},530,50,0.5,Homogeneous,12,18.882114306092262
+2026-11-28 16:04:46,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},657,50,0.5,Homogeneous,12,24.271985739469528
+2026-11-28 16:05:06,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},557,50,0.5,Homogeneous,12,19.669488787651066
+2026-11-28 16:04:30,RW,{'status': 'no checking account'},{'amount': 0},906,50,0.5,Homogeneous,12,26.411042593419552
+2026-11-28 16:04:57,RW,{'status': 'no checking account'},{'amount': 0},1020,50,0.5,Homogeneous,12,26.70548101514578
+2026-11-28 16:05:31,RW,{'status': 'no checking account'},{'amount': 0},963,50,0.5,Homogeneous,12,34.76632051169872
+2026-11-28 16:04:30,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},741,50,0.5,Homogeneous,12,26.607451923191547
+2026-11-28 16:04:54,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},780,50,0.5,Homogeneous,12,24.13527178019285
+2026-11-28 16:05:16,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},782,50,0.5,Homogeneous,12,22.04627141356468
+2026-11-28 16:04:42,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1054,50,0.5,Homogeneous,12,34.95853769034147
+2026-11-28 16:05:19,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1151,50,0.5,Homogeneous,12,37.15256249159575
+2026-11-28 16:05:53,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},954,50,0.5,Homogeneous,12,33.55131582915783
+2026-11-28 16:04:30,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},750,50,0.5,Homogeneous,12,21.739783070981503
+2026-11-28 16:04:52,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},779,50,0.5,Homogeneous,12,21.797716312110424
+2026-11-28 16:05:16,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},729,50,0.5,Homogeneous,12,23.801685765385628
+2026-11-28 16:04:33,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},835,50,0.5,Homogeneous,12,24.48635718971491
+2026-11-28 16:05:02,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},854,50,0.5,Homogeneous,12,29.371661856770515
+2026-11-28 16:05:27,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},859,50,0.5,Homogeneous,12,24.677687533199787
+2026-11-28 16:04:36,RW,{'status': 'no checking account'},{'people_liable': 1},760,50,0.5,Homogeneous,12,27.57490222901106
+2026-11-28 16:05:03,RW,{'status': 'no checking account'},{'people_liable': 1},771,50,0.5,Homogeneous,12,27.46901536732912
+2026-11-28 16:05:25,RW,{'status': 'no checking account'},{'people_liable': 1},768,50,0.5,Homogeneous,12,21.70542547106743
+2026-11-28 16:04:25,RW,{'status': 'no checking account'},{'gender': 'male'},578,50,0.5,Homogeneous,12,16.605157881975174
+2026-11-28 16:04:47,RW,{'status': 'no checking account'},{'gender': 'male'},582,50,0.5,Homogeneous,12,21.78200945258141
+2026-11-28 16:05:08,RW,{'status': 'no checking account'},{'gender': 'male'},567,50,0.5,Homogeneous,12,21.75586639344692
+2026-11-28 16:04:38,RW,{'status': 'no checking account'},{'personal_status': 'single'},842,50,0.5,Homogeneous,12,24.60529290884733
+2026-11-28 16:05:11,RW,{'status': 'no checking account'},{'personal_status': 'single'},920,50,0.5,Homogeneous,12,33.61832881718874
+2026-11-28 16:05:42,RW,{'status': 'no checking account'},{'personal_status': 'single'},876,50,0.5,Homogeneous,12,30.908879198133945
+2026-11-28 16:04:33,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},532,50,0.5,Homogeneous,12,20.21287533640861
+2026-11-28 16:04:50,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},538,50,0.5,Homogeneous,12,16.934432491660118
+2026-11-28 16:05:13,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},589,50,0.5,Homogeneous,12,22.62530156970024
+2026-11-28 16:04:34,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},564,50,0.5,Homogeneous,12,16.047449178993702
+2026-11-28 16:04:51,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},545,50,0.5,Homogeneous,12,17.93558429926634
+2026-11-28 16:05:12,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},575,50,0.5,Homogeneous,12,20.132223047316074
+2026-11-28 16:04:58,RW,{'status': 'no checking account'},{'amount': 0},1158,50,0.5,Homogeneous,12,40.33480457216501
+2026-11-28 16:05:34,RW,{'status': 'no checking account'},{'amount': 0},999,50,0.5,Homogeneous,12,35.75465824455023
+2026-11-28 16:06:05,RW,{'status': 'no checking account'},{'amount': 0},962,50,0.5,Homogeneous,12,30.852546393871307
+2026-11-28 16:04:31,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},192,50,0.5,NOT Homogeneous,12,7.94877528399229
+2026-11-28 16:04:35,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},62,50,0.5,NOT Homogeneous,12,3.590716384351253
+2026-11-28 16:04:48,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},434,50,0.5,NOT Homogeneous,12,13.524376556277277
+2026-11-28 16:04:58,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1161,50,0.5,Homogeneous,12,34.81490736454725
+2026-11-28 16:05:33,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1192,50,0.5,Homogeneous,12,34.852482326328754
+2026-11-28 16:06:07,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1135,50,0.5,Homogeneous,12,33.60056629776955
+2026-11-28 16:04:40,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},517,50,0.5,Homogeneous,12,17.3457847610116
+2026-11-28 16:05:00,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},518,50,0.5,Homogeneous,12,19.891158133745197
+2026-11-28 16:05:17,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},497,50,0.5,Homogeneous,12,16.91539128124714
+2026-11-28 16:04:54,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},752,50,0.5,Homogeneous,12,25.63390803337097
+2026-11-28 16:05:14,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},746,50,0.5,Homogeneous,12,20.35922542959452
+2026-11-28 16:05:42,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},833,50,0.5,Homogeneous,12,28.2701253592968
+2026-11-28 16:04:56,RW,{'status': 'no checking account'},{'people_liable': 1},874,50,0.5,Homogeneous,12,28.167640767991543
+2026-11-28 16:05:24,RW,{'status': 'no checking account'},{'people_liable': 1},834,50,0.5,Homogeneous,12,28.18745252490044
+2026-11-28 16:05:52,RW,{'status': 'no checking account'},{'people_liable': 1},830,50,0.5,Homogeneous,12,28.219797506928444
+2026-11-28 16:04:59,RW,{'status': 'no checking account'},{'gender': 'male'},955,50,0.5,Homogeneous,12,30.638852208852768
+2026-11-28 16:05:31,RW,{'status': 'no checking account'},{'gender': 'male'},1009,50,0.5,Homogeneous,12,32.19675236195326
+2026-11-28 16:06:09,RW,{'status': 'no checking account'},{'gender': 'male'},1064,50,0.5,Homogeneous,12,37.79837027192116
+2026-11-28 16:04:49,RW,{'status': 'no checking account'},{'personal_status': 'single'},581,50,0.5,Homogeneous,12,21.51951817423105
+2026-11-28 16:05:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},572,50,0.5,Homogeneous,12,21.64547998458147
+2026-11-28 16:05:30,RW,{'status': 'no checking account'},{'personal_status': 'single'},575,50,0.5,Homogeneous,12,19.70336222648621
+2026-11-28 16:04:53,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},792,50,0.5,Homogeneous,12,24.867959700524807
+2026-11-28 16:05:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},687,50,0.5,Homogeneous,12,25.74909084290266
+2026-11-28 16:05:46,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},767,50,0.5,Homogeneous,12,26.72896135598421
+2026-11-28 16:04:49,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},548,50,0.5,Homogeneous,12,16.982005760073662
+2026-11-28 16:05:09,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},561,50,0.5,Homogeneous,12,20.40786747634411
+2026-11-28 16:05:28,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},581,50,0.5,Homogeneous,12,18.48333804309368
+2026-11-28 16:04:58,RW,{'status': 'no checking account'},{'amount': 0},753,50,0.5,Homogeneous,12,24.75567075610161
+2026-11-28 16:05:22,RW,{'status': 'no checking account'},{'amount': 0},726,50,0.5,Homogeneous,12,24.09169888496399
+2026-11-28 16:05:50,RW,{'status': 'no checking account'},{'amount': 0},777,50,0.5,Homogeneous,12,27.469488717615604
+2026-11-28 16:04:43,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},280,50,0.5,NOT Homogeneous,12,11.28653945028782
+2026-11-28 16:05:01,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},527,50,0.5,NOT Homogeneous,12,17.17756610363722
+2026-11-28 16:05:05,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},174,50,0.5,NOT Homogeneous,12,4.591370649635792
+2026-11-28 16:04:35,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},11,50,0.5,NOT Homogeneous,12,2.2863412648439407
+2026-11-28 16:04:37,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1,50,0.5,NOT Homogeneous,12,1.929399318993092
+2026-11-28 16:04:45,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},157,50,0.5,NOT Homogeneous,12,7.485517144203186
+2026-11-28 16:04:51,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},650,50,0.5,Homogeneous,12,17.806261390447617
+2026-11-28 16:05:13,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},641,50,0.5,Homogeneous,12,21.818745397031307
+2026-11-28 16:05:36,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},705,50,0.5,Homogeneous,12,23.38613463938236
+2026-11-28 16:05:21,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1231,50,0.5,Homogeneous,14,42.89368423819542
+2026-11-28 16:06:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1166,50,0.5,Homogeneous,14,43.17680328339338
+2026-11-28 16:06:50,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1329,50,0.5,Homogeneous,14,46.03278352320194
+2026-11-28 16:05:22,RW,{'status': 'no checking account'},{'people_liable': 1},1227,50,0.5,Homogeneous,14,44.70478206127882
+2026-11-28 16:06:03,RW,{'status': 'no checking account'},{'people_liable': 1},1214,50,0.5,Homogeneous,14,40.682412311434746
+2026-11-28 16:06:49,RW,{'status': 'no checking account'},{'people_liable': 1},1279,50,0.5,Homogeneous,14,46.27781098335981
+2026-11-28 16:05:30,RW,{'status': 'no checking account'},{'gender': 'male'},1220,50,0.5,Homogeneous,14,36.56473147124052
+2026-11-28 16:06:13,RW,{'status': 'no checking account'},{'gender': 'male'},1199,50,0.5,Homogeneous,14,43.55767238885164
+2026-11-28 16:06:50,RW,{'status': 'no checking account'},{'gender': 'male'},1195,50,0.5,Homogeneous,14,36.71972385048866
+2026-11-28 16:05:21,RW,{'status': 'no checking account'},{'personal_status': 'single'},806,50,0.5,Homogeneous,14,27.875070735812187
+2026-11-28 16:05:48,RW,{'status': 'no checking account'},{'personal_status': 'single'},793,50,0.5,Homogeneous,14,26.687857054173943
+2026-11-28 16:06:20,RW,{'status': 'no checking account'},{'personal_status': 'single'},882,50,0.5,Homogeneous,14,32.68147823959589
+2026-11-28 16:05:31,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1048,50,0.5,Homogeneous,14,37.58931589126587
+2026-11-28 16:06:13,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1186,50,0.5,Homogeneous,14,42.34848040342331
+2026-11-28 16:06:50,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1140,50,0.5,Homogeneous,14,36.72473566234112
+2026-11-28 16:05:17,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},818,50,0.5,Homogeneous,14,24.19979988783598
+2026-11-28 16:05:49,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},871,50,0.5,Homogeneous,14,31.67841786146164
+2026-11-28 16:06:20,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},847,50,0.5,Homogeneous,14,30.83349347114563
+2026-11-28 16:05:36,RW,{'status': 'no checking account'},{'amount': 0},1087,50,0.5,Homogeneous,14,38.203459061682224
+2026-11-28 16:06:17,RW,{'status': 'no checking account'},{'amount': 0},1169,50,0.5,Homogeneous,14,40.06941023468971
+2026-11-28 16:06:56,RW,{'status': 'no checking account'},{'amount': 0},1123,50,0.5,Homogeneous,14,39.964722499251366
+2026-11-28 16:05:33,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1026,50,0.5,Homogeneous,14,34.396976724267006
+2026-11-28 16:06:11,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1080,50,0.5,Homogeneous,14,38.17649953067303
+2026-11-28 16:06:48,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1061,50,0.5,Homogeneous,14,36.69540806859732
+2026-11-28 16:05:08,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},82,50,0.5,NOT Homogeneous,14,4.744145907461643
+2026-11-28 16:05:10,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1,50,0.5,NOT Homogeneous,14,2.0813577845692635
+2026-11-28 16:05:19,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},209,50,0.5,NOT Homogeneous,14,9.343405693769457
+2026-11-28 16:05:39,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},954,50,0.5,Homogeneous,14,30.25083727389574
+2026-11-28 16:06:11,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},929,50,0.5,Homogeneous,14,32.455678068101406
+2026-11-28 16:06:48,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},1004,50,0.5,Homogeneous,14,36.98194608092308
+2026-11-28 16:05:48,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1152,50,0.5,Homogeneous,14,34.73086167871952
+2026-11-28 16:06:29,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1233,50,0.5,Homogeneous,14,40.73250036686659
+2026-11-28 16:07:14,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1298,50,0.5,Homogeneous,14,44.97966696321964
+2026-11-28 16:06:04,RW,{'status': 'no checking account'},{'people_liable': 1},1393,50,0.5,Homogeneous,14,50.73113740980625
+2026-11-28 16:06:48,RW,{'status': 'no checking account'},{'people_liable': 1},1287,50,0.5,Homogeneous,14,44.25856228917837
+2026-11-28 16:07:33,RW,{'status': 'no checking account'},{'people_liable': 1},1273,50,0.5,Homogeneous,14,44.93013273179531
+2026-11-28 16:05:58,RW,{'status': 'no checking account'},{'gender': 'male'},1191,50,0.5,Homogeneous,14,40.08667206764221
+2026-11-28 16:06:46,RW,{'status': 'no checking account'},{'gender': 'male'},1276,50,0.5,Homogeneous,14,47.72422327101231
+2026-11-28 16:07:20,RW,{'status': 'no checking account'},{'gender': 'male'},1120,50,0.5,Homogeneous,14,33.60525556653738
+2026-11-28 16:05:53,RW,{'status': 'no checking account'},{'personal_status': 'single'},1060,50,0.5,Homogeneous,14,35.36777505278587
+2026-11-28 16:06:35,RW,{'status': 'no checking account'},{'personal_status': 'single'},1122,50,0.5,Homogeneous,14,41.57540384680033
+2026-11-28 16:07:14,RW,{'status': 'no checking account'},{'personal_status': 'single'},1109,50,0.5,Homogeneous,14,39.05359859019518
+2026-11-28 16:05:58,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1087,50,0.5,Homogeneous,14,35.553385354578495
+2026-11-28 16:06:33,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},990,50,0.5,Homogeneous,14,35.16136424988508
+2026-11-28 16:07:04,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},950,50,0.5,Homogeneous,14,30.78545431792736
+2026-11-28 16:05:55,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},959,50,0.5,Homogeneous,14,31.944705970585343
+2026-11-28 16:06:25,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},837,50,0.5,Homogeneous,14,29.2935144007206
+2026-11-28 16:06:54,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},859,50,0.5,Homogeneous,14,29.503269635140896
+2026-11-28 16:05:59,RW,{'status': 'no checking account'},{'amount': 0},1097,50,0.5,Homogeneous,14,35.84290982037783
+2026-11-28 16:06:39,RW,{'status': 'no checking account'},{'amount': 0},1113,50,0.5,Homogeneous,14,39.4764046818018
+2026-11-28 16:07:16,RW,{'status': 'no checking account'},{'amount': 0},1068,50,0.5,Homogeneous,14,37.64639646559954
+2026-11-28 16:05:54,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1059,50,0.5,Homogeneous,14,30.659973934292797
+2026-11-28 16:06:23,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},878,50,0.5,Homogeneous,14,28.88171125203371
+2026-11-28 16:06:56,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},993,50,0.5,Homogeneous,14,33.03911254554987
+2026-11-28 16:05:34,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},258,50,0.5,NOT Homogeneous,14,10.772170647978784
+2026-11-28 16:05:36,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},1,50,0.5,NOT Homogeneous,14,1.940031260251999
+2026-11-28 16:05:46,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},242,50,0.5,NOT Homogeneous,14,10.187337830662727
+2026-11-28 16:05:41,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},309,50,0.5,NOT Homogeneous,14,12.306590355932713
+2026-11-28 16:06:12,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},874,50,0.5,NOT Homogeneous,14,30.902758426964283
+2026-11-28 16:06:34,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},596,50,0.5,NOT Homogeneous,14,22.66789674013853
+2026-11-28 16:06:16,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1543,50,0.5,Homogeneous,14,47.63861410319805
+2026-11-28 16:07:00,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1413,50,0.5,Homogeneous,14,44.23806505650282
+2026-11-28 16:07:50,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1516,50,0.5,Homogeneous,14,49.68130497634411
+2026-11-28 16:06:16,RW,{'status': 'no checking account'},{'people_liable': 1},1284,50,0.5,Homogeneous,14,42.767805993556976
+2026-11-28 16:06:53,RW,{'status': 'no checking account'},{'people_liable': 1},1168,50,0.5,Homogeneous,14,37.33550128340721
+2026-11-28 16:07:38,RW,{'status': 'no checking account'},{'people_liable': 1},1265,50,0.5,Homogeneous,14,44.14431870728731
+2026-11-28 16:06:15,RW,{'status': 'no checking account'},{'gender': 'male'},1212,50,0.5,Homogeneous,14,41.89005328714848
+2026-11-28 16:07:04,RW,{'status': 'no checking account'},{'gender': 'male'},1456,50,0.5,Homogeneous,14,49.218863636255264
+2026-11-28 16:07:45,RW,{'status': 'no checking account'},{'gender': 'male'},1253,50,0.5,Homogeneous,14,40.49327270686626
+2026-11-28 16:06:08,RW,{'status': 'no checking account'},{'personal_status': 'single'},1027,50,0.5,Homogeneous,14,34.2694556415081
+2026-11-28 16:06:48,RW,{'status': 'no checking account'},{'personal_status': 'single'},1060,50,0.5,Homogeneous,14,40.11169370263815
+2026-11-28 16:07:23,RW,{'status': 'no checking account'},{'personal_status': 'single'},1013,50,0.5,Homogeneous,14,35.45870776474476
+2026-11-28 16:06:06,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},784,50,0.5,Homogeneous,14,28.09265913069248
+2026-11-28 16:06:38,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},918,50,0.5,Homogeneous,14,32.02197585999966
+2026-11-28 16:07:04,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},778,50,0.5,Homogeneous,14,26.18866417557001
+2026-11-28 16:06:13,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1170,50,0.5,Homogeneous,14,34.868363440036774
+2026-11-28 16:06:50,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1062,50,0.5,Homogeneous,14,37.199218980968
+2026-11-28 16:07:24,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1030,50,0.5,Homogeneous,14,34.0683663263917
+2026-11-28 16:06:23,RW,{'status': 'no checking account'},{'amount': 0},1313,50,0.5,Homogeneous,14,39.7965884283185
+2026-11-28 16:07:09,RW,{'status': 'no checking account'},{'amount': 0},1341,50,0.5,Homogeneous,14,46.13684520870447
+2026-11-28 16:07:56,RW,{'status': 'no checking account'},{'amount': 0},1287,50,0.5,Homogeneous,14,47.12275599688292
+2026-11-28 16:06:22,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},970,50,0.5,Homogeneous,14,33.32955942302942
+2026-11-28 16:06:50,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},821,50,0.5,Homogeneous,14,28.38797179609537
+2026-11-28 16:07:27,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1032,50,0.5,Homogeneous,14,36.61730843037367
+2026-11-28 16:05:54,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},85,50,0.5,NOT Homogeneous,14,5.175700329244137
+2026-11-28 16:06:09,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},441,50,0.5,NOT Homogeneous,14,15.475362844765186
+2026-11-28 16:06:13,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},39,50,0.5,NOT Homogeneous,14,3.5939592495560646
+2026-11-28 16:06:10,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},536,50,0.5,Homogeneous,14,17.034794382750988
+2026-11-28 16:06:32,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},558,50,0.5,Homogeneous,14,21.53125107288361
+2026-11-28 16:06:53,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},636,50,0.5,Homogeneous,14,21.457982778549194
+2026-11-28 16:06:55,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1953,50,0.5,Homogeneous,16,62.04672852158546
+2026-11-28 16:08:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1850,50,0.5,Homogeneous,16,68.19449480623007
+2026-11-28 16:08:59,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1731,50,0.5,Homogeneous,16,55.11229053139687
+2026-11-28 16:06:58,RW,{'status': 'no checking account'},{'people_liable': 1},1912,50,0.5,Homogeneous,16,60.507307305932045
+2026-11-28 16:07:49,RW,{'status': 'no checking account'},{'people_liable': 1},1585,50,0.5,Homogeneous,16,51.338211968541145
+2026-11-28 16:08:48,RW,{'status': 'no checking account'},{'people_liable': 1},1804,50,0.5,Homogeneous,16,59.27348556369543
+2026-11-28 16:06:46,RW,{'status': 'no checking account'},{'gender': 'male'},1272,50,0.5,Homogeneous,16,48.1116256415844
+2026-11-28 16:07:33,RW,{'status': 'no checking account'},{'gender': 'male'},1245,50,0.5,Homogeneous,16,46.93430915474892
+2026-11-28 16:08:17,RW,{'status': 'no checking account'},{'gender': 'male'},1313,50,0.5,Homogeneous,16,43.43053323030472
+2026-11-28 16:06:54,RW,{'status': 'no checking account'},{'personal_status': 'single'},1610,50,0.5,Homogeneous,16,51.94884576648474
+2026-11-28 16:07:44,RW,{'status': 'no checking account'},{'personal_status': 'single'},1532,50,0.5,Homogeneous,16,49.85075605660677
+2026-11-28 16:08:27,RW,{'status': 'no checking account'},{'personal_status': 'single'},1456,50,0.5,Homogeneous,16,43.87752588838339
+2026-11-28 16:06:53,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1227,50,0.5,Homogeneous,16,39.80977739393711
+2026-11-28 16:07:39,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1250,50,0.5,Homogeneous,16,45.54183418303728
+2026-11-28 16:08:19,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1143,50,0.5,Homogeneous,16,40.1330211982131
+2026-11-28 16:06:59,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1293,50,0.5,Homogeneous,16,45.54997257888317
+2026-11-28 16:07:41,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1262,50,0.5,Homogeneous,16,42.046871073544025
+2026-11-28 16:08:21,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1282,50,0.5,Homogeneous,16,39.61268636584282
+2026-11-28 16:07:19,RW,{'status': 'no checking account'},{'amount': 0},1658,50,0.5,Homogeneous,16,60.80224942415953
+2026-11-28 16:08:27,RW,{'status': 'no checking account'},{'amount': 0},1782,50,0.5,Homogeneous,16,68.18176013231277
+2026-11-28 16:09:23,RW,{'status': 'no checking account'},{'amount': 0},1641,50,0.5,Homogeneous,16,55.986733213067055
+2026-11-28 16:06:40,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},636,50,0.5,NOT Homogeneous,16,21.756663762032986
+2026-11-28 16:06:53,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},296,50,0.5,NOT Homogeneous,16,12.453051894903185
+2026-11-28 16:06:54,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},14,50,0.5,NOT Homogeneous,16,1.8231254369020464
+2026-11-28 16:06:34,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},103,50,0.5,NOT Homogeneous,16,6.076037608087063
+2026-11-28 16:06:38,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},38,50,0.5,NOT Homogeneous,16,3.6946814507246017
+2026-11-28 16:07:00,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},560,50,0.5,NOT Homogeneous,16,21.4439145475626
+2026-11-28 16:06:59,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},977,50,0.5,Homogeneous,16,30.675445571541783
+2026-11-28 16:07:35,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},925,50,0.5,Homogeneous,16,36.377595104277134
+2026-11-28 16:08:09,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},956,50,0.5,Homogeneous,16,33.76790742576122
+2026-11-28 16:08:02,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},2141,50,0.5,Homogeneous,16,78.6734257787466
+2026-11-28 16:09:08,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1927,50,0.5,Homogeneous,16,65.52680402249098
+2026-11-28 16:10:04,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1765,50,0.5,Homogeneous,16,56.46761389821768
+2026-11-28 16:07:55,RW,{'status': 'no checking account'},{'people_liable': 1},1857,50,0.5,Homogeneous,16,62.695220805704594
+2026-11-28 16:08:55,RW,{'status': 'no checking account'},{'people_liable': 1},1703,50,0.5,Homogeneous,16,60.12302093952894
+2026-11-28 16:09:56,RW,{'status': 'no checking account'},{'people_liable': 1},1803,50,0.5,Homogeneous,16,60.83357581496239
+2026-11-28 16:07:54,RW,{'status': 'no checking account'},{'gender': 'male'},1736,50,0.5,Homogeneous,16,57.08148192614317
+2026-11-28 16:08:44,RW,{'status': 'no checking account'},{'gender': 'male'},1622,50,0.5,Homogeneous,16,49.364930145442486
+2026-11-28 16:09:42,RW,{'status': 'no checking account'},{'gender': 'male'},1798,50,0.5,Homogeneous,16,58.41520476341248
+2026-11-28 16:07:29,RW,{'status': 'no checking account'},{'personal_status': 'single'},1172,50,0.5,Homogeneous,16,31.884823985397816
+2026-11-28 16:08:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},1185,50,0.5,Homogeneous,16,40.35489146411419
+2026-11-28 16:08:41,RW,{'status': 'no checking account'},{'personal_status': 'single'},1062,50,0.5,Homogeneous,16,30.956442922353745
+2026-11-28 16:07:33,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1206,50,0.5,Homogeneous,16,34.89330121129751
+2026-11-28 16:08:16,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1276,50,0.5,Homogeneous,16,42.89186853170395
+2026-11-28 16:08:57,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1274,50,0.5,Homogeneous,16,40.446209371089935
+2026-11-28 16:07:44,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1204,50,0.5,Homogeneous,16,45.56137216091156
+2026-11-28 16:08:27,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1303,50,0.5,Homogeneous,16,42.91515044867992
+2026-11-28 16:09:09,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1197,50,0.5,Homogeneous,16,42.57812422513962
+2026-11-28 16:07:57,RW,{'status': 'no checking account'},{'amount': 0},1751,50,0.5,Homogeneous,16,59.85079836845398
+2026-11-28 16:09:02,RW,{'status': 'no checking account'},{'amount': 0},1715,50,0.5,Homogeneous,16,64.71949017047882
+2026-11-28 16:10:02,RW,{'status': 'no checking account'},{'amount': 0},1921,50,0.5,Homogeneous,16,60.31619714200497
+2026-11-28 16:07:10,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},139,50,0.5,NOT Homogeneous,16,7.007100619375706
+2026-11-28 16:07:16,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},121,50,0.5,NOT Homogeneous,16,5.247372485697269
+2026-11-28 16:07:29,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},322,50,0.5,NOT Homogeneous,16,12.938480146229267
+2026-11-28 16:07:06,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},3,50,0.5,NOT Homogeneous,16,2.543595001101494
+2026-11-28 16:07:10,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},40,50,0.5,NOT Homogeneous,16,3.855478271842003
+2026-11-28 16:07:13,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},29,50,0.5,NOT Homogeneous,16,3.563613384962082
+2026-11-28 16:07:36,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},963,50,0.5,Homogeneous,16,34.00073107331991
+2026-11-28 16:08:13,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},1063,50,0.5,Homogeneous,16,37.46533796191216
+2026-11-28 16:08:46,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},887,50,0.5,Homogeneous,16,33.147068329155445
+2026-11-28 16:07:56,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1643,50,0.5,Homogeneous,16,54.09217592328787
+2026-11-28 16:08:54,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1629,50,0.5,Homogeneous,16,58.56471782177687
+2026-11-28 16:09:49,RW,{'status': 'no checking account'},{'foreign_worker': 'yes'},1749,50,0.5,Homogeneous,16,54.758535511791706
+2026-11-28 16:07:50,RW,{'status': 'no checking account'},{'people_liable': 1},1691,50,0.5,Homogeneous,16,46.286281779408455
+2026-11-28 16:08:53,RW,{'status': 'no checking account'},{'people_liable': 1},1866,50,0.5,Homogeneous,16,63.285772792994976
+2026-11-28 16:09:38,RW,{'status': 'no checking account'},{'people_liable': 1},1549,50,0.5,Homogeneous,16,44.63498874008656
+2026-11-28 16:07:48,RW,{'status': 'no checking account'},{'gender': 'male'},1290,50,0.5,Homogeneous,16,40.7295914888382
+2026-11-28 16:08:26,RW,{'status': 'no checking account'},{'gender': 'male'},1401,50,0.5,Homogeneous,16,38.35644707083702
+2026-11-28 16:09:05,RW,{'status': 'no checking account'},{'gender': 'male'},1266,50,0.5,Homogeneous,16,39.2751422598958
+2026-11-28 16:07:57,RW,{'status': 'no checking account'},{'personal_status': 'single'},1240,50,0.5,Homogeneous,16,43.59531707316637
+2026-11-28 16:08:29,RW,{'status': 'no checking account'},{'personal_status': 'single'},1113,50,0.5,Homogeneous,16,31.97829110920429
+2026-11-28 16:09:10,RW,{'status': 'no checking account'},{'personal_status': 'single'},1175,50,0.5,Homogeneous,16,40.86003301292658
+2026-11-28 16:07:58,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1336,50,0.5,Homogeneous,16,44.74785989522934
+2026-11-28 16:08:42,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1136,50,0.5,Homogeneous,16,44.05017617344856
+2026-11-28 16:09:28,RW,{'savings': 'unknown/no savings account'},{'personal_status': 'single'},1379,50,0.5,Homogeneous,16,45.38677006214857
+2026-11-28 16:07:41,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},559,50,0.5,NOT Homogeneous,16,17.724388137459755
+2026-11-28 16:08:24,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},1237,50,0.5,Homogeneous,16,43.43745468556881
+2026-11-28 16:08:30,RW,{'status': 'no checking account'},{'credit_history': 'existing credits paid back duly till now'},141,50,0.5,NOT Homogeneous,16,5.824173331260681
+2026-11-28 16:08:17,RW,{'status': 'no checking account'},{'amount': 0},1550,50,0.5,Homogeneous,16,53.07753009349108
+2026-11-28 16:09:03,RW,{'status': 'no checking account'},{'amount': 0},1422,50,0.5,Homogeneous,16,46.510313242673874
+2026-11-28 16:09:50,RW,{'status': 'no checking account'},{'amount': 0},1542,50,0.5,Homogeneous,16,47.275605879724026
+2026-11-28 16:08:06,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1215,50,0.5,Homogeneous,16,42.924234822392464
+2026-11-28 16:08:42,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1222,50,0.5,Homogeneous,16,36.09498576074839
+2026-11-28 16:09:23,RW,{'savings': 'unknown/no savings account'},{'gender': 'male'},1170,50,0.5,Homogeneous,16,40.86437714844942
+2026-11-28 16:07:30,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},125,50,0.5,NOT Homogeneous,16,6.978916548192501
+2026-11-28 16:07:50,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},650,50,0.5,NOT Homogeneous,16,19.98244878649712
+2026-11-28 16:07:53,RW,{'savings': 'unknown/no savings account'},{'foreign_worker': 'yes'},17,50,0.5,NOT Homogeneous,16,2.9324172139167786
+2026-11-28 16:08:17,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},1291,50,0.5,Homogeneous,16,48.57750482112169
+2026-11-28 16:09:01,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},1313,50,0.5,Homogeneous,16,44.22624717652798
+2026-11-28 16:09:48,RW,{'savings': 'unknown/no savings account'},{'credit_history': 'existing credits paid back duly till now'},1309,50,0.5,Homogeneous,16,47.03146665543318

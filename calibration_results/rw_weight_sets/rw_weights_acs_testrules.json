@@ -1,0 +1,132 @@
+{
+ "dataset": "acs",
+ "weights": {
+  "Age": 0.2210038994836424,
+  "Educational attainment": 0.21662234217072604,
+  "Insurance through a current or former employer or union": 0.13728003166751224,
+  "Sex": 0.11990176118251579,
+  "Public health coverage": 0.10834648374300913,
+  "Private health insurance coverage": 0.06914328458135258,
+  "With a disability": 0.06589261573486489,
+  "Medicare_ for people 65 and older_ or people with certain disabilities": 0.06180958143637676
+ },
+ "sum": 0.9999999999999999,
+ "how": "1/n + mean |effect change|/epsilon per added attribute, normalized to sum 1",
+ "train_rules": [
+  {
+   "condition": {
+    "Sex": 2
+   },
+   "treatment": {
+    "Medicare, for people 65 and older, or people with certain disabilities": 2
+   },
+   "utility": 35606.493504734295,
+   "coverage": 51.53815340803899
+  },
+  {
+   "condition": {
+    "With a disability": 2
+   },
+   "treatment": {
+    "Private health insurance coverage": 1
+   },
+   "utility": 32910.75491811512,
+   "coverage": 84.04369910831198
+  },
+  {
+   "condition": {
+    "With a disability": 2
+   },
+   "treatment": {
+    "Educational attainment": 21
+   },
+   "utility": 23902.175024579312,
+   "coverage": 84.04369910831198
+  },
+  {
+   "condition": {
+    "With a disability": 2
+   },
+   "treatment": {
+    "Public health coverage": 2
+   },
+   "utility": 42073.81905905678,
+   "coverage": 84.04369910831198
+  },
+  {
+   "condition": {
+    "Sex": 2
+   },
+   "treatment": {
+    "Educational attainment": 21
+   },
+   "utility": 16316.959251788194,
+   "coverage": 51.53815340803899
+  },
+  {
+   "condition": {
+    "With a disability": 2
+   },
+   "treatment": {
+    "Medicare, for people 65 and older, or people with certain disabilities": 2
+   },
+   "utility": 56975.144855206185,
+   "coverage": 84.04369910831198
+  },
+  {
+   "condition": {
+    "Sex": 2
+   },
+   "treatment": {
+    "Private health insurance coverage": 1
+   },
+   "utility": 21357.96969944504,
+   "coverage": 51.53815340803899
+  },
+  {
+   "condition": {
+    "Sex": 2
+   },
+   "treatment": {
+    "Insurance through a current or former employer or union": 1
+   },
+   "utility": 25376.54630479969,
+   "coverage": 51.53815340803899
+  },
+  {
+   "condition": {
+    "Sex": 2
+   },
+   "treatment": {
+    "Public health coverage": 2
+   },
+   "utility": 30190.21876028845,
+   "coverage": 51.53815340803899
+  },
+  {
+   "condition": {
+    "With a disability": 2
+   },
+   "treatment": {
+    "Insurance through a current or former employer or union": 1
+   },
+   "utility": 35617.85415036161,
+   "coverage": 84.04369910831198
+  }
+ ],
+ "train_on_test_rules": true,
+ "walks_per_rule": 500,
+ "seed": 0,
+ "delta": 100,
+ "epsilon": 66000,
+ "times_added": {
+  "Age": 4594,
+  "Educational attainment": 3955,
+  "Insurance through a current or former employer or union": 3457,
+  "Sex": 2025,
+  "Public health coverage": 3429,
+  "Private health insurance coverage": 3022,
+  "With a disability": 1999,
+  "Medicare_ for people 65 and older_ or people with certain disabilities": 3216
+ }
+}

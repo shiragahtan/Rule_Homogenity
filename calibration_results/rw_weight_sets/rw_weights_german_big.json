@@ -1,0 +1,216 @@
+{
+ "dataset": "german",
+ "weights": {
+  "purpose": 0.08885665218682812,
+  "status": 0.07868011045608488,
+  "property": 0.07667429671985601,
+  "duration": 0.07204700257345395,
+  "age": 0.07031076736840904,
+  "credit_history": 0.06681838650355607,
+  "present_residence": 0.06664472067837351,
+  "installment_rate": 0.06186197344375178,
+  "employment_duration": 0.0610116524187816,
+  "job": 0.052191940817836575,
+  "housing": 0.04820561271913514,
+  "savings": 0.043482703016182206,
+  "number_credits": 0.0396070271538565,
+  "people_liable": 0.034342188092030615,
+  "personal_status": 0.03199479612550509,
+  "other_installment_plans": 0.03098372193977319,
+  "gender": 0.02250959684984986,
+  "amount": 0.0224184634306524,
+  "other_debtors": 0.02022002278306009,
+  "foreign_worker": 0.011138364723023458
+ },
+ "sum": 1.0,
+ "how": "1/n + mean |effect change|/epsilon per added attribute, normalized to sum 1",
+ "train_rules": [
+  {
+   "condition": {
+    "people_liable": 1
+   },
+   "treatment": {
+    "number_credits": 2
+   }
+  },
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "present_residence": 1
+   }
+  },
+  {
+   "condition": {
+    "credit_history": "existing credits paid back duly till now"
+   },
+   "treatment": {
+    "other_installment_plans": "bank"
+   }
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "savings": "... < 100 DM"
+   }
+  },
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "status": "... < 100 DM"
+   }
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "present_residence": 1
+   }
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "savings": "... >= 1000 DM"
+   }
+  },
+  {
+   "condition": {
+    "people_liable": 1
+   },
+   "treatment": {
+    "housing": 0
+   }
+  },
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "other_debtors": "guarantor"
+   }
+  },
+  {
+   "condition": {
+    "people_liable": 1
+   },
+   "treatment": {
+    "number_credits": 3
+   }
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "housing": 0
+   }
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "other_installment_plans": "none"
+   }
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "other_installment_plans": "stores"
+   }
+  },
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "housing": 1
+   }
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "present_residence": 4
+   }
+  },
+  {
+   "condition": {
+    "credit_history": "existing credits paid back duly till now"
+   },
+   "treatment": {
+    "other_debtors": "none"
+   }
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "job": "skilled employee/official"
+   }
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "savings": "500 <= ... < 1000 DM"
+   }
+  },
+  {
+   "condition": {
+    "credit_history": "existing credits paid back duly till now"
+   },
+   "treatment": {
+    "job": "skilled employee/official"
+   }
+  },
+  {
+   "condition": {
+    "people_liable": 1
+   },
+   "treatment": {
+    "housing": 1
+   }
+  }
+ ],
+ "train_on_test_rules": false,
+ "walks_per_rule": 1000,
+ "seed": 0,
+ "delta": 50,
+ "epsilon": 0.5,
+ "times_added": {
+  "purpose": 3383,
+  "status": 3539,
+  "property": 3692,
+  "duration": 1715,
+  "age": 2624,
+  "credit_history": 2718,
+  "present_residence": 2742,
+  "installment_rate": 3525,
+  "employment_duration": 2199,
+  "job": 3711,
+  "housing": 3735,
+  "savings": 2878,
+  "number_credits": 4293,
+  "people_liable": 5056,
+  "personal_status": 2815,
+  "other_installment_plans": 3949,
+  "gender": 6885,
+  "amount": 5221,
+  "other_debtors": 9733,
+  "foreign_worker": 12392
+ }
+}

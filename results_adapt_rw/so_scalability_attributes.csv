@@ -1,0 +1,811 @@
+date,algorithm,chosen_treatment,chosen_condition,num_subgroups,delta,epsilon,status,num_attributes,run_time_seconds
+2026-11-28 16:14:15,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0819553360342979
+2026-11-28 16:14:15,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0779444947838783
+2026-11-28 16:14:15,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0776158645749092
+2026-11-28 16:14:18,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0559378266334533
+2026-11-28 16:14:18,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0541090443730354
+2026-11-28 16:14:18,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0538114830851554
+2026-11-28 16:14:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0790929496288299
+2026-11-28 16:14:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0752487033605575
+2026-11-28 16:14:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0754162073135376
+2026-11-28 16:14:25,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0868107303977012
+2026-11-28 16:14:25,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0761950686573982
+2026-11-28 16:14:25,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0763507559895515
+2026-11-28 16:14:24,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0611587390303611
+2026-11-28 16:14:24,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0586687847971916
+2026-11-28 16:14:24,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0592837259173393
+2026-11-28 16:14:25,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0823399201035499
+2026-11-28 16:14:25,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0792208239436149
+2026-11-28 16:14:25,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.079553484916687
+2026-11-28 16:14:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0538198873400688
+2026-11-28 16:14:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.052341841161251
+2026-11-28 16:14:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0522452890872955
+2026-11-28 16:14:30,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0840863958001136
+2026-11-28 16:14:30,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0790118649601936
+2026-11-28 16:14:30,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0796330422163009
+2026-11-28 16:14:34,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0817467048764228
+2026-11-28 16:14:34,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0774834901094436
+2026-11-28 16:14:34,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0785601064562797
+2026-11-28 16:14:35,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0825755298137664
+2026-11-28 16:14:35,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0762394517660141
+2026-11-28 16:14:35,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.084900788962841
+2026-11-28 16:14:35,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0853283032774925
+2026-11-28 16:14:35,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0807815343141555
+2026-11-28 16:14:35,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0822060331702232
+2026-11-28 16:14:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0545865818858146
+2026-11-28 16:14:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0530349463224411
+2026-11-28 16:14:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0576403066515922
+2026-11-28 16:14:40,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0675313547253608
+2026-11-28 16:14:40,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0758855566382408
+2026-11-28 16:14:40,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0767240300774574
+2026-11-28 16:14:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0851989835500717
+2026-11-28 16:14:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0772807076573371
+2026-11-28 16:14:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0782568380236625
+2026-11-28 16:14:43,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0551075711846351
+2026-11-28 16:14:43,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0537772923707962
+2026-11-28 16:14:43,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0545073151588439
+2026-11-28 16:14:44,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0570216104388237
+2026-11-28 16:14:44,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0537642389535903
+2026-11-28 16:14:44,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0538214296102523
+2026-11-28 16:14:45,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0812711641192436
+2026-11-28 16:14:45,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0790513083338737
+2026-11-28 16:14:45,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0799827799201011
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.086051769554615
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0835143700242042
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0835723876953125
+2026-11-28 16:14:45,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0801641196012497
+2026-11-28 16:14:45,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0764898657798767
+2026-11-28 16:14:45,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0763653367757797
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0842775404453277
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0817195251584053
+2026-11-28 16:14:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0820098221302032
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0854745507240295
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0533590614795684
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0537562817335128
+2026-11-28 16:14:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0864108130335807
+2026-11-28 16:14:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0829318389296531
+2026-11-28 16:14:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.083438828587532
+2026-11-28 16:14:50,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0805778875946998
+2026-11-28 16:14:50,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0776459649205207
+2026-11-28 16:14:50,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.079411506652832
+2026-11-28 16:14:50,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0855974033474922
+2026-11-28 16:14:50,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0743007957935333
+2026-11-28 16:14:50,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},0,100,473000.0,Homogeneous,0,0.0782399475574493
+2026-11-28 16:14:50,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0807754322886467
+2026-11-28 16:14:50,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0784562826156616
+2026-11-28 16:14:50,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},0,100,473000.0,Homogeneous,0,0.0815427675843238
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0784371569752693
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0767311602830886
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.075902558863163
+2026-11-28 16:14:49,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0791309848427772
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0769334807991981
+2026-11-28 16:14:50,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0761886611580848
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0830525383353233
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0767747834324836
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0769303664565086
+2026-11-28 16:14:55,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0789424702525138
+2026-11-28 16:14:55,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0813664495944976
+2026-11-28 16:14:55,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},0,100,473000.0,Homogeneous,0,0.0812226310372352
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0805156826972961
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0780336931347847
+2026-11-28 16:14:55,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},0,100,473000.0,Homogeneous,0,0.0840829908847808
+2026-11-28 16:14:57,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},51,100,473000.0,Homogeneous,2,2.925244614481926
+2026-11-28 16:15:00,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},52,100,473000.0,Homogeneous,2,2.8748206198215485
+2026-11-28 16:15:03,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},51,100,473000.0,Homogeneous,2,2.871495835483074
+2026-11-28 16:14:56,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.269801452755928
+2026-11-28 16:14:57,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.4041720181703568
+2026-11-28 16:14:59,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.4335598200559616
+2026-11-28 16:15:01,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},18,100,473000.0,Homogeneous,2,1.155705414712429
+2026-11-28 16:15:02,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},18,100,473000.0,Homogeneous,2,1.3475856482982635
+2026-11-28 16:15:04,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},18,100,473000.0,Homogeneous,2,1.1980397626757622
+2026-11-28 16:15:01,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.6405681297183037
+2026-11-28 16:15:03,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.597225047647953
+2026-11-28 16:15:04,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.19767677038908
+2026-11-28 16:15:01,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},20,100,473000.0,Homogeneous,2,1.3633952662348747
+2026-11-28 16:15:02,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},20,100,473000.0,Homogeneous,2,1.6651306673884392
+2026-11-28 16:15:04,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},20,100,473000.0,Homogeneous,2,1.6694619581103325
+2026-11-28 16:14:59,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,0.6935511007905006
+2026-11-28 16:15:00,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,0.6985644623637199
+2026-11-28 16:15:01,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,1.13912383466959
+2026-11-28 16:15:01,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},11,100,473000.0,Homogeneous,2,1.029668428003788
+2026-11-28 16:15:02,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},11,100,473000.0,Homogeneous,2,1.1763696521520617
+2026-11-28 16:15:03,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},11,100,473000.0,Homogeneous,2,1.1747911795973778
+2026-11-28 16:15:01,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,2.490994080901146
+2026-11-28 16:15:03,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,1.8066709116101265
+2026-11-28 16:15:06,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,2.4906167462468147
+2026-11-28 16:15:02,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},46,100,473000.0,Homogeneous,2,2.630988225340843
+2026-11-28 16:15:05,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},46,100,473000.0,Homogeneous,2,2.758398897945881
+2026-11-28 16:15:07,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},46,100,473000.0,Homogeneous,2,1.8381311893463133
+2026-11-28 16:15:04,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,0.8481880947947502
+2026-11-28 16:15:05,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,1.0593931451439855
+2026-11-28 16:15:06,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,1.283782109618187
+2026-11-28 16:15:06,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.362248569726944
+2026-11-28 16:15:07,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.240532487630844
+2026-11-28 16:15:08,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},17,100,473000.0,Homogeneous,2,1.1773126050829887
+2026-11-28 16:15:05,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},18,100,473000.0,Homogeneous,2,0.9285586178302764
+2026-11-28 16:15:06,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},18,100,473000.0,Homogeneous,2,1.1728021800518036
+2026-11-28 16:15:07,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},18,100,473000.0,Homogeneous,2,1.3789880275726318
+2026-11-28 16:15:05,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},13,100,473000.0,Homogeneous,2,0.8422484174370766
+2026-11-28 16:15:06,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},13,100,473000.0,Homogeneous,2,0.8543190136551857
+2026-11-28 16:15:08,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},13,100,473000.0,Homogeneous,2,1.291532926261425
+2026-11-28 16:15:07,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},30,100,473000.0,Homogeneous,2,2.0960636287927628
+2026-11-28 16:15:09,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},30,100,473000.0,Homogeneous,2,2.0404757633805275
+2026-11-28 16:15:11,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},30,100,473000.0,Homogeneous,2,2.03541711717844
+2026-11-28 16:15:06,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9,100,473000.0,Homogeneous,2,1.048926278948784
+2026-11-28 16:15:07,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9,100,473000.0,Homogeneous,2,0.9334549456834792
+2026-11-28 16:15:07,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9,100,473000.0,Homogeneous,2,0.6921258568763733
+2026-11-28 16:15:10,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,1.1540312618017197
+2026-11-28 16:15:11,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,1.1405614018440249
+2026-11-28 16:15:12,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},11,100,473000.0,Homogeneous,2,1.1009069308638573
+2026-11-28 16:15:12,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},50,100,473000.0,Homogeneous,2,2.867438405752182
+2026-11-28 16:15:15,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},50,100,473000.0,Homogeneous,2,2.78982200473547
+2026-11-28 16:15:18,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},50,100,473000.0,Homogeneous,2,2.698337033390999
+2026-11-28 16:15:11,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},46,100,473000.0,Homogeneous,2,1.6741681545972824
+2026-11-28 16:15:13,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},43,100,473000.0,Homogeneous,2,1.8195685744285583
+2026-11-28 16:15:15,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},46,100,473000.0,Homogeneous,2,2.566944994032383
+2026-11-28 16:15:12,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},36,100,473000.0,Homogeneous,2,2.1622594967484474
+2026-11-28 16:15:14,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},36,100,473000.0,Homogeneous,2,2.1735856756567955
+2026-11-28 16:15:16,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},36,100,473000.0,Homogeneous,2,2.1989673748612404
+2026-11-28 16:15:10,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},36,100,473000.0,Homogeneous,2,1.3934747725725174
+2026-11-28 16:15:12,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},36,100,473000.0,Homogeneous,2,1.7073163986206057
+2026-11-28 16:15:14,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},36,100,473000.0,Homogeneous,2,1.8634589985013008
+2026-11-28 16:15:11,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},21,100,473000.0,Homogeneous,2,1.635835774242878
+2026-11-28 16:15:13,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},21,100,473000.0,Homogeneous,2,1.637457638978958
+2026-11-28 16:15:15,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},21,100,473000.0,Homogeneous,2,1.7000237107276917
+2026-11-28 16:15:14,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},11,100,473000.0,Homogeneous,2,1.1829455941915512
+2026-11-28 16:15:15,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},11,100,473000.0,Homogeneous,2,1.1608479544520378
+2026-11-28 16:15:17,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},11,100,473000.0,Homogeneous,2,1.1909877806901932
+2026-11-28 16:15:17,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},29,100,473000.0,Homogeneous,2,1.981197752058506
+2026-11-28 16:15:19,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},29,100,473000.0,Homogeneous,2,1.938750497996807
+2026-11-28 16:15:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},29,100,473000.0,Homogeneous,2,1.3566143363714218
+2026-11-28 16:15:16,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.6437189653515816
+2026-11-28 16:15:18,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.5859067514538765
+2026-11-28 16:15:19,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},20,100,473000.0,Homogeneous,2,1.2505157962441444
+2026-11-28 16:15:15,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7,100,473000.0,Homogeneous,2,0.7537356615066528
+2026-11-28 16:15:16,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7,100,473000.0,Homogeneous,2,0.942434310913086
+2026-11-28 16:15:17,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7,100,473000.0,Homogeneous,2,0.9307744801044464
+2026-11-28 16:15:17,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,2.701609753072262
+2026-11-28 16:15:20,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,2.2965633869171143
+2026-11-28 16:15:22,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},57,100,473000.0,Homogeneous,2,2.0950169935822487
+2026-11-28 16:15:16,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},34,100,473000.0,Homogeneous,2,1.7343089282512665
+2026-11-28 16:15:18,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},34,100,473000.0,Homogeneous,2,2.089841179549694
+2026-11-28 16:15:21,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},34,100,473000.0,Homogeneous,2,2.2413991540670395
+2026-11-28 16:15:16,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},17,100,473000.0,Homogeneous,2,1.175885245203972
+2026-11-28 16:15:17,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},17,100,473000.0,Homogeneous,2,1.1584662422537804
+2026-11-28 16:15:18,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},17,100,473000.0,Homogeneous,2,1.2205609157681463
+2026-11-28 16:15:16,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},31,100,473000.0,Homogeneous,2,1.4285665228962898
+2026-11-28 16:15:18,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},32,100,473000.0,Homogeneous,2,1.7096400707960129
+2026-11-28 16:15:19,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},32,100,473000.0,Homogeneous,2,1.5706119015812874
+2026-11-28 16:15:20,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,0.952552266418934
+2026-11-28 16:15:22,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,1.5003679618239405
+2026-11-28 16:15:23,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},18,100,473000.0,Homogeneous,2,1.4767737910151482
+2026-11-28 16:15:25,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},204,100,473000.0,Homogeneous,4,6.422057174146175
+2026-11-28 16:15:32,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},209,100,473000.0,Homogeneous,4,6.869849741458893
+2026-11-28 16:15:40,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},217,100,473000.0,Homogeneous,4,8.032116390764713
+2026-11-28 16:15:26,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},70,100,473000.0,Homogeneous,4,2.5977911949157715
+2026-11-28 16:15:30,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},70,100,473000.0,Homogeneous,4,3.735707685351372
+2026-11-28 16:15:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},70,100,473000.0,Homogeneous,4,3.4513209983706474
+2026-11-28 16:15:30,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},114,100,473000.0,Homogeneous,4,5.339470475912094
+2026-11-28 16:15:36,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},116,100,473000.0,Homogeneous,4,5.609082072973251
+2026-11-28 16:15:41,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},114,100,473000.0,Homogeneous,4,5.5626644268631935
+2026-11-28 16:15:32,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},193,100,473000.0,Homogeneous,4,7.340141832828522
+2026-11-28 16:15:38,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},191,100,473000.0,Homogeneous,4,6.510340951383114
+2026-11-28 16:15:46,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},196,100,473000.0,Homogeneous,4,7.1220505982637405
+2026-11-28 16:15:29,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},88,100,473000.0,Homogeneous,4,4.361058160662651
+2026-11-28 16:15:33,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},92,100,473000.0,Homogeneous,4,4.093783304095268
+2026-11-28 16:15:38,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},93,100,473000.0,Homogeneous,4,4.587214447557926
+2026-11-28 16:15:37,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},348,100,473000.0,Homogeneous,4,12.27867705374956
+2026-11-28 16:15:45,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},353,100,473000.0,Homogeneous,4,8.05350112169981
+2026-11-28 16:15:54,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},349,100,473000.0,Homogeneous,4,8.707679145038128
+2026-11-28 16:15:29,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},133,100,473000.0,Homogeneous,4,6.047266341745853
+2026-11-28 16:15:34,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},130,100,473000.0,Homogeneous,4,4.647869266569614
+2026-11-28 16:15:39,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},134,100,473000.0,Homogeneous,4,5.549172960221767
+2026-11-28 16:15:27,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},73,100,473000.0,Homogeneous,4,3.305899113416672
+2026-11-28 16:15:31,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},78,100,473000.0,Homogeneous,4,3.4521367475390434
+2026-11-28 16:15:34,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},73,100,473000.0,Homogeneous,4,2.6670918464660645
+2026-11-28 16:15:29,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},161,100,473000.0,Homogeneous,4,4.7856612130999565
+2026-11-28 16:15:35,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},168,100,473000.0,Homogeneous,4,6.427216753363609
+2026-11-28 16:15:40,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},160,100,473000.0,Homogeneous,4,4.178581021726131
+2026-11-28 16:15:28,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},101,100,473000.0,Homogeneous,4,3.806296668946743
+2026-11-28 16:15:32,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},101,100,473000.0,Homogeneous,4,3.419303379952908
+2026-11-28 16:15:35,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},104,100,473000.0,Homogeneous,4,3.1091334894299507
+2026-11-28 16:15:33,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},88,100,473000.0,Homogeneous,4,3.79557379335165
+2026-11-28 16:15:38,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},92,100,473000.0,Homogeneous,4,4.314377456903458
+2026-11-28 16:15:42,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},85,100,473000.0,Homogeneous,4,4.244341321289539
+2026-11-28 16:15:35,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},128,100,473000.0,Homogeneous,4,5.687600173056126
+2026-11-28 16:15:41,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},128,100,473000.0,Homogeneous,4,5.740204729139805
+2026-11-28 16:15:45,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},128,100,473000.0,Homogeneous,4,3.671191722154617
+2026-11-28 16:15:33,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},115,100,473000.0,Homogeneous,4,4.472203113138676
+2026-11-28 16:15:37,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},117,100,473000.0,Homogeneous,4,4.340047620236874
+2026-11-28 16:15:42,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},114,100,473000.0,Homogeneous,4,4.899759873747826
+2026-11-28 16:15:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},96,100,473000.0,Homogeneous,4,4.615188509225845
+2026-11-28 16:15:36,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},92,100,473000.0,Homogeneous,4,2.87388002127409
+2026-11-28 16:15:41,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},92,100,473000.0,Homogeneous,4,4.310731530189514
+2026-11-28 16:15:35,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},108,100,473000.0,Homogeneous,4,5.148029670119286
+2026-11-28 16:15:40,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},110,100,473000.0,Homogeneous,4,5.382785759866238
+2026-11-28 16:15:44,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},109,100,473000.0,Homogeneous,4,4.143398754298687
+2026-11-28 16:15:37,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},182,100,473000.0,Homogeneous,4,7.088586360216141
+2026-11-28 16:15:43,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},194,100,473000.0,Homogeneous,4,5.82824020832777
+2026-11-28 16:15:48,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},193,100,473000.0,Homogeneous,4,5.048254728317261
+2026-11-28 16:15:33,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},64,100,473000.0,Homogeneous,4,3.445886567234993
+2026-11-28 16:15:36,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},62,100,473000.0,Homogeneous,4,2.9560007750988007
+2026-11-28 16:15:38,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},64,100,473000.0,Homogeneous,4,2.1586705073714256
+2026-11-28 16:15:35,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},146,100,473000.0,Homogeneous,4,5.966716289520264
+2026-11-28 16:15:41,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},149,100,473000.0,Homogeneous,4,5.068811692297459
+2026-11-28 16:15:46,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},142,100,473000.0,Homogeneous,4,5.804918214678764
+2026-11-28 16:15:41,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},202,100,473000.0,Homogeneous,4,6.356594048440456
+2026-11-28 16:15:48,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},201,100,473000.0,Homogeneous,4,6.881556831300259
+2026-11-28 16:15:55,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},201,100,473000.0,Homogeneous,4,6.804741859436035
+2026-11-28 16:15:40,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},120,100,473000.0,Homogeneous,4,5.081570506095886
+2026-11-28 16:15:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},118,100,473000.0,Homogeneous,4,5.247944310307503
+2026-11-28 16:15:49,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},124,100,473000.0,Homogeneous,4,3.7613431438803673
+2026-11-28 16:15:48,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},214,100,473000.0,Homogeneous,4,8.504532180726528
+2026-11-28 16:15:56,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},197,100,473000.0,Homogeneous,4,8.177540488541126
+2026-11-28 16:16:05,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},201,100,473000.0,Homogeneous,4,8.379593029618263
+2026-11-28 16:15:46,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},162,100,473000.0,Homogeneous,4,6.36437351256609
+2026-11-28 16:15:50,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},176,100,473000.0,Homogeneous,4,4.806507125496864
+2026-11-28 16:15:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},170,100,473000.0,Homogeneous,4,7.227887384593487
+2026-11-28 16:15:44,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},80,100,473000.0,Homogeneous,4,4.042335323989391
+2026-11-28 16:15:48,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},80,100,473000.0,Homogeneous,4,3.832130543887615
+2026-11-28 16:15:51,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},80,100,473000.0,Homogeneous,4,3.245764173567295
+2026-11-28 16:15:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},137,100,473000.0,Homogeneous,4,3.5448333099484444
+2026-11-28 16:15:52,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},136,100,473000.0,Homogeneous,4,5.0915655717253685
+2026-11-28 16:15:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},132,100,473000.0,Homogeneous,4,5.408909007906914
+2026-11-28 16:15:48,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},74,100,473000.0,Homogeneous,4,3.5621654242277145
+2026-11-28 16:15:50,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},74,100,473000.0,Homogeneous,4,2.836455136537552
+2026-11-28 16:15:53,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},75,100,473000.0,Homogeneous,4,2.5361441746354103
+2026-11-28 16:15:46,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},71,100,473000.0,Homogeneous,4,3.2778466641902924
+2026-11-28 16:15:49,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},71,100,473000.0,Homogeneous,4,2.9767887219786644
+2026-11-28 16:15:53,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},71,100,473000.0,Homogeneous,4,3.449876293540001
+2026-11-28 16:15:47,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},110,100,473000.0,Homogeneous,4,3.7286500185728073
+2026-11-28 16:15:51,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},110,100,473000.0,Homogeneous,4,3.772739388048649
+2026-11-28 16:15:54,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},106,100,473000.0,Homogeneous,4,3.207389734685421
+2026-11-28 16:15:54,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},102,100,473000.0,Homogeneous,4,4.615141347050667
+2026-11-28 16:15:57,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},102,100,473000.0,Homogeneous,4,2.969370953738689
+2026-11-28 16:16:00,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},101,100,473000.0,Homogeneous,4,2.840791739523411
+2026-11-28 16:15:55,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},166,100,473000.0,Homogeneous,4,4.902927123010159
+2026-11-28 16:16:01,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},163,100,473000.0,Homogeneous,4,6.056280478835106
+2026-11-28 16:16:06,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},158,100,473000.0,Homogeneous,4,5.6966343224048615
+2026-11-28 16:16:00,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},294,100,473000.0,Homogeneous,4,10.708140797913074
+2026-11-28 16:16:11,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},285,100,473000.0,Homogeneous,4,10.434668228030205
+2026-11-28 16:16:22,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},278,100,473000.0,Homogeneous,4,11.215095713734629
+2026-11-28 16:16:04,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},558,100,473000.0,Homogeneous,6,14.359243541955948
+2026-11-28 16:16:22,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},602,100,473000.0,Homogeneous,6,17.431342616677284
+2026-11-28 16:16:39,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},559,100,473000.0,Homogeneous,6,17.39406494796276
+2026-11-28 16:16:06,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},580,100,473000.0,Homogeneous,6,17.23779594898224
+2026-11-28 16:16:23,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},531,100,473000.0,Homogeneous,6,16.63077248632908
+2026-11-28 16:16:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},562,100,473000.0,Homogeneous,6,17.6004576459527
+2026-11-28 16:15:59,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},271,100,473000.0,Homogeneous,6,10.005134217441082
+2026-11-28 16:16:10,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},274,100,473000.0,Homogeneous,6,10.214465409517288
+2026-11-28 16:16:19,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},253,100,473000.0,Homogeneous,6,9.411870129406452
+2026-11-28 16:15:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},297,100,473000.0,Homogeneous,6,8.50152638554573
+2026-11-28 16:16:07,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},312,100,473000.0,Homogeneous,6,8.4256536886096
+2026-11-28 16:16:17,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},320,100,473000.0,Homogeneous,6,10.456514209508896
+2026-11-28 16:15:57,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},205,100,473000.0,Homogeneous,6,8.15863611549139
+2026-11-28 16:16:04,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},202,100,473000.0,Homogeneous,6,7.450900956988335
+2026-11-28 16:16:14,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},220,100,473000.0,Homogeneous,6,9.46609003841877
+2026-11-28 16:16:09,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},408,100,473000.0,Homogeneous,6,14.67177516222
+2026-11-28 16:16:24,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},445,100,473000.0,Homogeneous,6,14.492095924913883
+2026-11-28 16:16:38,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},437,100,473000.0,Homogeneous,6,13.930573523044586
+2026-11-28 16:16:05,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},305,100,473000.0,Homogeneous,6,9.838699541985989
+2026-11-28 16:16:16,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},322,100,473000.0,Homogeneous,6,11.579144477844238
+2026-11-28 16:16:27,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},337,100,473000.0,Homogeneous,6,10.474604360759258
+2026-11-28 16:16:15,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},711,100,473000.0,Homogeneous,6,20.281667180359364
+2026-11-28 16:16:33,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},662,100,473000.0,Homogeneous,6,18.644639790058136
+2026-11-28 16:16:58,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},738,100,473000.0,Homogeneous,6,24.55923416465521
+2026-11-28 16:16:14,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},756,100,473000.0,Homogeneous,6,19.62009365111589
+2026-11-28 16:16:39,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},810,100,473000.0,Homogeneous,6,24.917193464934822
+2026-11-28 16:17:03,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},784,100,473000.0,Homogeneous,6,23.85227918624878
+2026-11-28 16:16:18,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},811,100,473000.0,Homogeneous,6,24.64115744829178
+2026-11-28 16:16:47,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},898,100,473000.0,Homogeneous,6,29.063087791204453
+2026-11-28 16:17:16,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},862,100,473000.0,Homogeneous,6,28.829642847180367
+2026-11-28 16:16:25,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},864,100,473000.0,Homogeneous,6,31.06910502165556
+2026-11-28 16:16:53,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},840,100,473000.0,Homogeneous,6,27.663477659225464
+2026-11-28 16:17:21,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},863,100,473000.0,Homogeneous,6,28.19321797043085
+2026-11-28 16:16:06,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},454,100,473000.0,Homogeneous,6,12.910171180963516
+2026-11-28 16:16:23,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},446,100,473000.0,Homogeneous,6,16.29642717540264
+2026-11-28 16:16:33,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},395,100,473000.0,Homogeneous,6,10.099324069917202
+2026-11-28 16:16:02,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},271,100,473000.0,Homogeneous,6,7.556661166250706
+2026-11-28 16:16:13,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},276,100,473000.0,Homogeneous,6,10.920652329921722
+2026-11-28 16:16:22,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},242,100,473000.0,Homogeneous,6,8.723169416189194
+2026-11-28 16:16:12,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},393,100,473000.0,Homogeneous,6,12.162372775375845
+2026-11-28 16:16:25,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},400,100,473000.0,Homogeneous,6,12.903154090046884
+2026-11-28 16:16:37,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},392,100,473000.0,Homogeneous,6,12.0130210891366
+2026-11-28 16:16:07,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},254,100,473000.0,Homogeneous,6,7.673762053251266
+2026-11-28 16:16:18,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},275,100,473000.0,Homogeneous,6,10.877378970384598
+2026-11-28 16:16:25,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},250,100,473000.0,Homogeneous,6,6.549489326775074
+2026-11-28 16:16:17,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},621,100,473000.0,Homogeneous,6,17.770075283944607
+2026-11-28 16:16:35,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},599,100,473000.0,Homogeneous,6,17.941414177417755
+2026-11-28 16:16:52,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},585,100,473000.0,Homogeneous,6,16.49293951690197
+2026-11-28 16:16:09,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},334,100,473000.0,Homogeneous,6,9.582145296037195
+2026-11-28 16:16:19,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},341,100,473000.0,Homogeneous,6,9.972186893224716
+2026-11-28 16:16:33,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},350,100,473000.0,Homogeneous,6,13.65061542391777
+2026-11-28 16:16:21,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},707,100,473000.0,Homogeneous,6,20.787864461541176
+2026-11-28 16:16:41,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},715,100,473000.0,Homogeneous,6,19.973577439785004
+2026-11-28 16:17:05,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},691,100,473000.0,Homogeneous,6,24.279309630393985
+2026-11-28 16:16:18,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},622,100,473000.0,Homogeneous,6,17.805392302572727
+2026-11-28 16:16:40,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},620,100,473000.0,Homogeneous,6,22.063720263540745
+2026-11-28 16:16:58,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},651,100,473000.0,Homogeneous,6,18.74679853767157
+2026-11-28 16:16:19,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},491,100,473000.0,Homogeneous,6,14.298035725951197
+2026-11-28 16:16:32,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},442,100,473000.0,Homogeneous,6,13.223429918289185
+2026-11-28 16:16:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},474,100,473000.0,Homogeneous,6,12.312102302908896
+2026-11-28 16:16:29,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},784,100,473000.0,Homogeneous,6,24.067500948905945
+2026-11-28 16:16:56,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},813,100,473000.0,Homogeneous,6,27.598664052784443
+2026-11-28 16:17:24,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},801,100,473000.0,Homogeneous,6,27.34120424836874
+2026-11-28 16:16:30,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},746,100,473000.0,Homogeneous,6,26.31248065829277
+2026-11-28 16:16:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},691,100,473000.0,Homogeneous,6,19.309033758938316
+2026-11-28 16:17:12,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},676,100,473000.0,Homogeneous,6,22.32321145385504
+2026-11-28 16:16:15,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},291,100,473000.0,Homogeneous,6,10.865348666906357
+2026-11-28 16:16:28,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},317,100,473000.0,Homogeneous,6,12.996215149760246
+2026-11-28 16:16:37,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},297,100,473000.0,Homogeneous,6,8.992456272244453
+2026-11-28 16:16:22,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},370,100,473000.0,Homogeneous,6,12.029209934175014
+2026-11-28 16:16:33,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},401,100,473000.0,Homogeneous,6,10.711946845054626
+2026-11-28 16:16:45,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},384,100,473000.0,Homogeneous,6,12.875556640326977
+2026-11-28 16:16:22,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},223,100,473000.0,Homogeneous,6,7.186106137931347
+2026-11-28 16:16:29,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},216,100,473000.0,Homogeneous,6,7.126701071858406
+2026-11-28 16:16:36,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},225,100,473000.0,Homogeneous,6,7.232236593961716
+2026-11-28 16:16:36,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},647,100,473000.0,Homogeneous,6,21.5295417830348
+2026-11-28 16:16:57,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},660,100,473000.0,Homogeneous,6,20.392281785607334
+2026-11-28 16:17:16,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},661,100,473000.0,Homogeneous,6,19.000522077083588
+2026-11-28 16:16:31,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},259,100,473000.0,Homogeneous,6,11.178154982626438
+2026-11-28 16:16:43,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},270,100,473000.0,Homogeneous,6,11.45541376620531
+2026-11-28 16:16:54,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},276,100,473000.0,Homogeneous,6,10.902410686016085
+2026-11-28 16:16:41,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},609,100,473000.0,Homogeneous,6,21.382256783545017
+2026-11-28 16:17:01,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},654,100,473000.0,Homogeneous,6,19.43379256129265
+2026-11-28 16:17:18,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},636,100,473000.0,Homogeneous,6,17.311313427984715
+2026-11-28 16:16:51,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},936,100,473000.0,Homogeneous,6,27.43399897962809
+2026-11-28 16:17:22,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},902,100,473000.0,Homogeneous,6,30.763520143926144
+2026-11-28 16:17:47,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},935,100,473000.0,Homogeneous,6,25.14910639822483
+2026-11-28 16:16:45,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},514,100,473000.0,Homogeneous,6,15.521947056055067
+2026-11-28 16:16:57,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},511,100,473000.0,Homogeneous,6,12.018023811280727
+2026-11-28 16:17:07,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},473,100,473000.0,Homogeneous,6,10.141410641372204
+2026-11-28 16:17:26,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1868,100,473000.0,Homogeneous,8,56.14631773531437
+2026-11-28 16:18:26,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1957,100,473000.0,Homogeneous,8,60.3808366805315
+2026-11-28 16:19:21,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1873,100,473000.0,Homogeneous,8,54.12909162789583
+2026-11-28 16:17:06,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1217,100,473000.0,Homogeneous,8,37.71986112743616
+2026-11-28 16:17:42,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1159,100,473000.0,Homogeneous,8,36.61192222684622
+2026-11-28 16:18:22,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1214,100,473000.0,Homogeneous,8,39.94580426812172
+2026-11-28 16:16:49,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},539,100,473000.0,Homogeneous,8,15.157403148710728
+2026-11-28 16:17:09,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},541,100,473000.0,Homogeneous,8,20.138419583439827
+2026-11-28 16:17:32,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},650,100,473000.0,Homogeneous,8,22.621678292751312
+2026-11-28 16:17:09,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1001,100,473000.0,Homogeneous,8,33.80546432733536
+2026-11-28 16:17:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1059,100,473000.0,Homogeneous,8,37.92104743421078
+2026-11-28 16:18:21,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1084,100,473000.0,Homogeneous,8,34.73936614394188
+2026-11-28 16:16:51,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},469,100,473000.0,Homogeneous,8,11.017231434583664
+2026-11-28 16:17:04,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},445,100,473000.0,Homogeneous,8,13.08692505955696
+2026-11-28 16:17:23,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},522,100,473000.0,Homogeneous,8,19.782249078154564
+2026-11-28 16:17:08,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1157,100,473000.0,Homogeneous,8,27.99264132976532
+2026-11-28 16:17:47,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1279,100,473000.0,Homogeneous,8,38.75771041959524
+2026-11-28 16:18:26,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1298,100,473000.0,Homogeneous,8,38.88202085345984
+2026-11-28 16:16:57,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},636,100,473000.0,Homogeneous,8,18.367402993142605
+2026-11-28 16:17:21,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},619,100,473000.0,Homogeneous,8,23.78167908638716
+2026-11-28 16:17:39,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},599,100,473000.0,Homogeneous,8,18.2731381431222
+2026-11-28 16:17:21,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1684,100,473000.0,Homogeneous,8,37.76609081029892
+2026-11-28 16:17:54,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1533,100,473000.0,Homogeneous,8,33.05951712280512
+2026-11-28 16:18:44,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1463,100,473000.0,Homogeneous,8,49.77594555169344
+2026-11-28 16:17:39,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1704,100,473000.0,Homogeneous,8,54.493463300168514
+2026-11-28 16:18:40,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1882,100,473000.0,Homogeneous,8,60.184027545154095
+2026-11-28 16:19:22,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1883,100,473000.0,Homogeneous,8,42.21827528625727
+2026-11-28 16:17:13,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1093,100,473000.0,Homogeneous,8,27.648606292903423
+2026-11-28 16:17:44,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1142,100,473000.0,Homogeneous,8,31.15985982865095
+2026-11-28 16:18:22,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1139,100,473000.0,Homogeneous,8,38.56287759542465
+2026-11-28 16:17:38,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1758,100,473000.0,Homogeneous,8,53.092265367507935
+2026-11-28 16:18:33,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1601,100,473000.0,Homogeneous,8,55.718182273209095
+2026-11-28 16:19:28,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1809,100,473000.0,Homogeneous,8,54.24683553725481
+2026-11-28 16:17:26,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1375,100,473000.0,Homogeneous,8,42.07287038117647
+2026-11-28 16:18:02,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1473,100,473000.0,Homogeneous,8,36.040842443704605
+2026-11-28 16:18:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1335,100,473000.0,Homogeneous,8,45.26605751365423
+2026-11-28 16:17:10,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},666,100,473000.0,Homogeneous,8,24.883637584745884
+2026-11-28 16:17:31,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},689,100,473000.0,Homogeneous,8,20.855946891009808
+2026-11-28 16:17:57,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},702,100,473000.0,Homogeneous,8,26.604010976850983
+2026-11-28 16:17:08,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1005,100,473000.0,Homogeneous,8,23.37599764764309
+2026-11-28 16:17:41,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1061,100,473000.0,Homogeneous,8,32.7549771219492
+2026-11-28 16:18:11,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1093,100,473000.0,Homogeneous,8,29.72608884423971
+2026-11-28 16:17:05,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},456,100,473000.0,Homogeneous,8,14.62149353325367
+2026-11-28 16:17:18,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},472,100,473000.0,Homogeneous,8,13.671193398535252
+2026-11-28 16:17:36,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},528,100,473000.0,Homogeneous,8,17.966613799333572
+2026-11-28 16:17:24,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1315,100,473000.0,Homogeneous,8,33.76111324876547
+2026-11-28 16:18:06,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1322,100,473000.0,Homogeneous,8,41.93668723851442
+2026-11-28 16:18:50,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1396,100,473000.0,Homogeneous,8,44.66494223475456
+2026-11-28 16:17:29,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1115,100,473000.0,Homogeneous,8,34.43998996913433
+2026-11-28 16:18:03,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1124,100,473000.0,Homogeneous,8,34.38020267337561
+2026-11-28 16:18:45,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1174,100,473000.0,Homogeneous,8,41.83216145634651
+2026-11-28 16:17:37,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1632,100,473000.0,Homogeneous,8,41.680883191525936
+2026-11-28 16:18:19,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1632,100,473000.0,Homogeneous,8,42.11470018327236
+2026-11-28 16:19:16,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1778,100,473000.0,Homogeneous,8,57.69843352586031
+2026-11-28 16:17:44,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1526,100,473000.0,Homogeneous,8,48.747878432273865
+2026-11-28 16:18:31,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1638,100,473000.0,Homogeneous,8,47.62725555151701
+2026-11-28 16:19:13,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1459,100,473000.0,Homogeneous,8,41.66127823293209
+2026-11-28 16:17:36,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1413,100,473000.0,Homogeneous,8,35.83315475285053
+2026-11-28 16:18:14,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1318,100,473000.0,Homogeneous,8,38.50486263632774
+2026-11-28 16:19:02,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1369,100,473000.0,Homogeneous,8,47.38352259993553
+2026-11-28 16:17:58,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},2131,100,473000.0,Homogeneous,8,59.25077906996012
+2026-11-28 16:19:00,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1901,100,473000.0,Homogeneous,8,61.379158817231655
+2026-11-28 16:20:18,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},2327,100,473000.0,Homogeneous,8,78.43086753040552
+2026-11-28 16:17:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1641,100,473000.0,Homogeneous,8,53.539467468857765
+2026-11-28 16:18:55,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1671,100,473000.0,Homogeneous,8,56.393104925751686
+2026-11-28 16:19:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1508,100,473000.0,Homogeneous,8,54.62563457340002
+2026-11-28 16:17:29,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},822,100,473000.0,Homogeneous,8,25.01838162541389
+2026-11-28 16:17:48,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},755,100,473000.0,Homogeneous,8,18.04985785484314
+2026-11-28 16:18:16,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},800,100,473000.0,Homogeneous,8,28.751414343714718
+2026-11-28 16:17:45,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1187,100,473000.0,Homogeneous,8,36.08183564990759
+2026-11-28 16:18:26,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1223,100,473000.0,Homogeneous,8,40.433127485215664
+2026-11-28 16:19:08,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1344,100,473000.0,Homogeneous,8,42.57487906515598
+2026-11-28 16:17:19,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},366,100,473000.0,Homogeneous,8,9.718710720539091
+2026-11-28 16:17:31,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},416,100,473000.0,Homogeneous,8,12.120298713445663
+2026-11-28 16:17:47,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},396,100,473000.0,Homogeneous,8,16.103115685284138
+2026-11-28 16:17:55,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1407,100,473000.0,Homogeneous,8,41.57829262316227
+2026-11-28 16:18:41,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1492,100,473000.0,Homogeneous,8,45.29467795789242
+2026-11-28 16:19:30,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1520,100,473000.0,Homogeneous,8,49.46143611520529
+2026-11-28 16:17:43,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},800,100,473000.0,Homogeneous,8,27.699422791600227
+2026-11-28 16:18:09,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},795,100,473000.0,Homogeneous,8,25.885686978697777
+2026-11-28 16:18:41,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},941,100,473000.0,Homogeneous,8,32.171229511499405
+2026-11-28 16:17:59,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1378,100,473000.0,Homogeneous,8,39.048890210688114
+2026-11-28 16:18:51,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1458,100,473000.0,Homogeneous,8,51.61546966433525
+2026-11-28 16:19:35,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},1491,100,473000.0,Homogeneous,8,44.13601114600897
+2026-11-28 16:18:08,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1603,100,473000.0,Homogeneous,8,42.9387614428997
+2026-11-28 16:19:02,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1658,100,473000.0,Homogeneous,8,53.65426231175661
+2026-11-28 16:19:58,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},1713,100,473000.0,Homogeneous,8,56.2183718085289
+2026-11-28 16:18:15,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1563,100,473000.0,Homogeneous,8,50.08044497668743
+2026-11-28 16:19:08,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1540,100,473000.0,Homogeneous,8,52.75359201431274
+2026-11-28 16:19:53,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},1656,100,473000.0,Homogeneous,8,45.61010836064816
+2026-11-28 16:19:29,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3763,100,473000.0,Homogeneous,10,123.5227463170886
+2026-11-28 16:21:24,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3633,100,473000.0,Homogeneous,10,115.61910708993672
+2026-11-28 16:23:18,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3684,100,473000.0,Homogeneous,10,113.83813036978243
+2026-11-28 16:18:54,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2880,100,473000.0,Homogeneous,10,83.84126016497612
+2026-11-28 16:20:17,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2796,100,473000.0,Homogeneous,10,83.58393946290016
+2026-11-28 16:21:51,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2859,100,473000.0,Homogeneous,10,93.63661631196736
+2026-11-28 16:18:21,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1430,100,473000.0,Homogeneous,10,51.044941842556
+2026-11-28 16:19:06,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1233,100,473000.0,Homogeneous,10,44.93221863359213
+2026-11-28 16:19:51,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1316,100,473000.0,Homogeneous,10,45.55716195702553
+2026-11-28 16:18:51,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2575,100,473000.0,Homogeneous,10,81.22192904353142
+2026-11-28 16:20:10,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2473,100,473000.0,Homogeneous,10,78.81715634465218
+2026-11-28 16:21:04,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1897,100,473000.0,Homogeneous,10,54.19746434688568
+2026-11-28 16:18:03,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},771,100,473000.0,Homogeneous,10,23.93636456876993
+2026-11-28 16:18:31,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},734,100,473000.0,Homogeneous,10,28.619799554347992
+2026-11-28 16:19:03,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},752,100,473000.0,Homogeneous,10,31.46458302438259
+2026-11-28 16:18:42,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2033,100,473000.0,NOT Homogeneous,10,63.38690038770437
+2026-11-28 16:19:22,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1179,100,473000.0,NOT Homogeneous,10,40.46109002828598
+2026-11-28 16:19:44,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},546,100,473000.0,NOT Homogeneous,10,22.052073046565056
+2026-11-28 16:18:37,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1464,100,473000.0,Homogeneous,10,52.28332818299532
+2026-11-28 16:19:32,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1547,100,473000.0,Homogeneous,10,54.43254265934229
+2026-11-28 16:20:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1770,100,473000.0,Homogeneous,10,55.84398581832647
+2026-11-28 16:19:05,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2483,100,473000.0,Homogeneous,10,75.79550985991955
+2026-11-28 16:20:33,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2513,100,473000.0,Homogeneous,10,88.08232788741589
+2026-11-28 16:21:52,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2384,100,473000.0,Homogeneous,10,78.72440694272518
+2026-11-28 16:19:25,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2985,100,473000.0,Homogeneous,10,89.63320052623749
+2026-11-28 16:20:51,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2642,100,473000.0,Homogeneous,10,86.60283366590738
+2026-11-28 16:22:25,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2758,100,473000.0,Homogeneous,10,93.62399515509604
+2026-11-28 16:19:15,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2597,100,473000.0,Homogeneous,10,79.85022953897715
+2026-11-28 16:20:43,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2734,100,473000.0,Homogeneous,10,88.01741969585419
+2026-11-28 16:22:05,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2848,100,473000.0,Homogeneous,10,82.05144842714071
+2026-11-28 16:19:52,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3231,100,473000.0,Homogeneous,10,106.93960006535052
+2026-11-28 16:21:35,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3278,100,473000.0,Homogeneous,10,103.40936011075974
+2026-11-28 16:23:13,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3355,100,473000.0,Homogeneous,10,97.23034093528986
+2026-11-28 16:19:05,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1571,100,473000.0,Homogeneous,10,55.357703007757664
+2026-11-28 16:20:07,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1915,100,473000.0,Homogeneous,10,61.05171529203653
+2026-11-28 16:21:06,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1739,100,473000.0,Homogeneous,10,59.07007596641779
+2026-11-28 16:19:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1631,100,473000.0,Homogeneous,10,59.63608182221651
+2026-11-28 16:20:18,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1669,100,473000.0,Homogeneous,10,58.25721634924412
+2026-11-28 16:21:15,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1659,100,473000.0,Homogeneous,10,57.35272932052612
+2026-11-28 16:19:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2217,100,473000.0,Homogeneous,10,75.12702990323305
+2026-11-28 16:20:53,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2091,100,473000.0,Homogeneous,10,73.20405100286007
+2026-11-28 16:21:45,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1318,100,473000.0,Homogeneous,10,51.170926958322525
+2026-11-28 16:18:57,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},819,100,473000.0,Homogeneous,10,27.18930891156197
+2026-11-28 16:19:28,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},850,100,473000.0,Homogeneous,10,30.426184371113777
+2026-11-28 16:19:57,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},877,100,473000.0,Homogeneous,10,29.122230857610703
+2026-11-28 16:19:46,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2355,100,473000.0,Homogeneous,10,75.65871389955282
+2026-11-28 16:21:13,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2507,100,473000.0,Homogeneous,10,87.06600937247276
+2026-11-28 16:22:33,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2631,100,473000.0,Homogeneous,10,80.22891031205654
+2026-11-28 16:19:00,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},823,100,473000.0,Homogeneous,10,30.036104127764705
+2026-11-28 16:19:34,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},922,100,473000.0,Homogeneous,10,34.09029986709356
+2026-11-28 16:20:08,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},902,100,473000.0,Homogeneous,10,34.172012358903885
+2026-11-28 16:20:15,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},3080,100,473000.0,Homogeneous,10,101.05632800608872
+2026-11-28 16:21:54,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2998,100,473000.0,Homogeneous,10,99.65774050354958
+2026-11-28 16:23:30,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2941,100,473000.0,Homogeneous,10,95.75680388510229
+2026-11-28 16:20:19,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2734,100,473000.0,Homogeneous,10,89.01573678851128
+2026-11-28 16:21:48,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2684,100,473000.0,Homogeneous,10,88.63854079693556
+2026-11-28 16:23:10,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2514,100,473000.0,Homogeneous,10,81.78734329342842
+2026-11-28 16:20:34,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2918,100,473000.0,Homogeneous,10,103.41679492592812
+2026-11-28 16:22:07,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2888,100,473000.0,Homogeneous,10,93.81252416223288
+2026-11-28 16:23:33,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2566,100,473000.0,Homogeneous,10,86.02049058675766
+2026-11-28 16:20:30,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3064,100,473000.0,Homogeneous,10,95.0129508152604
+2026-11-28 16:22:01,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},2849,100,473000.0,Homogeneous,10,90.3887876048684
+2026-11-28 16:23:47,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},3294,100,473000.0,Homogeneous,10,106.26607297360896
+2026-11-28 16:20:17,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2219,100,473000.0,Homogeneous,10,81.49901070445776
+2026-11-28 16:21:05,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},1480,100,473000.0,Homogeneous,10,47.69895951449871
+2026-11-28 16:22:21,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2327,100,473000.0,Homogeneous,10,76.56450309604406
+2026-11-28 16:19:53,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1546,100,473000.0,Homogeneous,10,52.73217177391052
+2026-11-28 16:20:38,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1373,100,473000.0,Homogeneous,10,44.73813781887293
+2026-11-28 16:21:18,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1442,100,473000.0,Homogeneous,10,40.08739274740219
+2026-11-28 16:20:17,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2052,100,473000.0,Homogeneous,10,67.97971058636904
+2026-11-28 16:21:34,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2134,100,473000.0,Homogeneous,10,77.53974717110395
+2026-11-28 16:22:30,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1809,100,473000.0,Homogeneous,10,55.62751468271017
+2026-11-28 16:19:40,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},750,100,473000.0,Homogeneous,10,29.364636696875092
+2026-11-28 16:20:13,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},938,100,473000.0,Homogeneous,10,33.041969895362854
+2026-11-28 16:20:41,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},837,100,473000.0,Homogeneous,10,28.09997022897005
+2026-11-28 16:20:47,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2739,100,473000.0,Homogeneous,10,92.26189433038236
+2026-11-28 16:22:24,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2861,100,473000.0,Homogeneous,10,96.2683711349964
+2026-11-28 16:24:01,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2887,100,473000.0,Homogeneous,10,96.90112569928168
+2026-11-28 16:20:11,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1494,100,473000.0,Homogeneous,10,50.78423810750246
+2026-11-28 16:21:13,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1702,100,473000.0,Homogeneous,10,61.73408039659262
+2026-11-28 16:22:07,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1471,100,473000.0,Homogeneous,10,54.6142937541008
+2026-11-28 16:20:47,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2615,100,473000.0,Homogeneous,10,81.9076279476285
+2026-11-28 16:22:06,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2368,100,473000.0,Homogeneous,10,78.60633462667465
+2026-11-28 16:23:37,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},2831,100,473000.0,Homogeneous,10,91.7124891653657
+2026-11-28 16:20:53,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},2741,100,473000.0,Homogeneous,10,82.82320665568113
+2026-11-28 16:22:40,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},3021,100,473000.0,Homogeneous,10,107.20678610354662
+2026-11-28 16:24:06,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},3024,100,473000.0,Homogeneous,10,85.89653184264898
+2026-11-28 16:21:06,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2633,100,473000.0,Homogeneous,10,96.0375341400504
+2026-11-28 16:22:35,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2669,100,473000.0,Homogeneous,10,89.1072967350483
+2026-11-28 16:24:10,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},2732,100,473000.0,Homogeneous,10,95.21879109740256
+2026-11-28 16:21:57,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4563,100,473000.0,Homogeneous,12,143.61296862363815
+2026-11-28 16:24:29,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4702,100,473000.0,Homogeneous,12,151.98534850031135
+2026-11-28 16:26:50,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4358,100,473000.0,Homogeneous,12,141.01735822111368
+2026-11-28 16:21:32,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3539,100,473000.0,Homogeneous,12,112.0565629005432
+2026-11-28 16:23:21,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3265,100,473000.0,Homogeneous,12,108.46677901595832
+2026-11-28 16:24:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2399,100,473000.0,Homogeneous,12,86.67607646435499
+2026-11-28 16:21:17,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2685,100,473000.0,Homogeneous,12,91.69498704373837
+2026-11-28 16:22:30,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2269,100,473000.0,Homogeneous,12,72.97932294011116
+2026-11-28 16:23:48,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2365,100,473000.0,Homogeneous,12,78.31973996758461
+2026-11-28 16:21:56,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},3150,100,473000.0,Homogeneous,12,120.58254703879356
+2026-11-28 16:23:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},3266,100,473000.0,Homogeneous,12,122.2460977062583
+2026-11-28 16:25:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},3229,100,473000.0,Homogeneous,12,119.85158107429744
+2026-11-28 16:20:08,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},177,100,473000.0,NOT Homogeneous,12,9.03907573223114
+2026-11-28 16:20:21,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},251,100,473000.0,NOT Homogeneous,12,12.31669957190752
+2026-11-28 16:20:32,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},234,100,473000.0,NOT Homogeneous,12,11.514862976968288
+2026-11-28 16:21:42,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3332,100,473000.0,Homogeneous,12,101.41100378334522
+2026-11-28 16:23:24,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3364,100,473000.0,Homogeneous,12,102.4309654906392
+2026-11-28 16:25:22,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3677,100,473000.0,Homogeneous,12,117.8868169784546
+2026-11-28 16:20:59,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1962,100,473000.0,Homogeneous,12,59.51446042209864
+2026-11-28 16:22:16,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2235,100,473000.0,Homogeneous,12,76.93221624195576
+2026-11-28 16:23:07,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2034,100,473000.0,Homogeneous,12,51.10883662849665
+2026-11-28 16:22:25,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},4240,100,473000.0,Homogeneous,12,139.52087862044573
+2026-11-28 16:24:27,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},3880,100,473000.0,Homogeneous,12,122.51133701205254
+2026-11-28 16:26:33,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},3921,100,473000.0,Homogeneous,12,125.86234426498412
+2026-11-28 16:22:50,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5213,100,473000.0,Homogeneous,12,165.15934555232525
+2026-11-28 16:25:44,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},4836,100,473000.0,Homogeneous,12,174.1025768816471
+2026-11-28 16:27:54,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},4352,100,473000.0,Homogeneous,12,129.25836953520775
+2026-11-28 16:23:01,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},4666,100,473000.0,Homogeneous,12,166.99085238575935
+2026-11-28 16:26:00,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5746,100,473000.0,Homogeneous,12,179.18524384498596
+2026-11-28 16:28:48,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},4701,100,473000.0,Homogeneous,12,167.84381628781557
+2026-11-28 16:23:26,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},5120,100,473000.0,Homogeneous,12,181.3176166191697
+2026-11-28 16:26:16,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4831,100,473000.0,Homogeneous,12,169.20287071168423
+2026-11-28 16:28:47,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4600,100,473000.0,Homogeneous,12,150.85841505229473
+2026-11-28 16:22:07,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2669,100,473000.0,Homogeneous,12,91.68051797896624
+2026-11-28 16:24:02,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3197,100,473000.0,Homogeneous,12,115.24661928415298
+2026-11-28 16:25:15,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2725,100,473000.0,Homogeneous,12,73.13867598026991
+2026-11-28 16:22:00,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2140,100,473000.0,Homogeneous,12,80.2414540052414
+2026-11-28 16:23:33,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2608,100,473000.0,Homogeneous,12,92.63953914493322
+2026-11-28 16:25:22,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2914,100,473000.0,Homogeneous,12,109.0269397199154
+2026-11-28 16:21:52,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1683,100,473000.0,Homogeneous,12,61.73768526315689
+2026-11-28 16:23:10,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2222,100,473000.0,Homogeneous,12,77.95967030525208
+2026-11-28 16:23:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},1601,100,473000.0,Homogeneous,12,48.06368597596884
+2026-11-28 16:21:23,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},161,100,473000.0,NOT Homogeneous,12,8.15349342674017
+2026-11-28 16:21:37,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},365,100,473000.0,NOT Homogeneous,12,13.453215442597866
+2026-11-28 16:21:44,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},126,100,473000.0,NOT Homogeneous,12,6.923796564340591
+2026-11-28 16:23:10,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3475,100,473000.0,Homogeneous,12,114.86242800205946
+2026-11-28 16:25:16,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3616,100,473000.0,Homogeneous,12,126.26827696710824
+2026-11-28 16:26:55,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3320,100,473000.0,Homogeneous,12,98.9889128357172
+2026-11-28 16:23:02,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2907,100,473000.0,Homogeneous,12,97.34502631425858
+2026-11-28 16:24:24,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2442,100,473000.0,Homogeneous,12,81.30817481130362
+2026-11-28 16:25:53,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2486,100,473000.0,Homogeneous,12,89.24827310442924
+2026-11-28 16:24:06,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},4592,100,473000.0,Homogeneous,12,160.19928228855133
+2026-11-28 16:26:46,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},4376,100,473000.0,Homogeneous,12,160.7097171470523
+2026-11-28 16:29:21,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},4516,100,473000.0,Homogeneous,12,154.49248010665178
+2026-11-28 16:24:57,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5344,100,473000.0,Homogeneous,12,186.6825117766857
+2026-11-28 16:27:48,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5466,100,473000.0,Homogeneous,12,171.3081931769848
+2026-11-28 16:30:07,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},3781,100,473000.0,Homogeneous,12,138.2397711277008
+2026-11-28 16:24:11,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},4593,100,473000.0,Homogeneous,12,136.0114466175437
+2026-11-28 16:26:29,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},4008,100,473000.0,Homogeneous,12,137.62417544424534
+2026-11-28 16:28:39,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},3740,100,473000.0,Homogeneous,12,129.9646062478423
+2026-11-28 16:24:33,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4330,100,473000.0,Homogeneous,12,152.2620144188404
+2026-11-28 16:26:59,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4272,100,473000.0,Homogeneous,12,146.0493000894785
+2026-11-28 16:29:51,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},4990,100,473000.0,Homogeneous,12,172.62185207009315
+2026-11-28 16:23:18,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3008,100,473000.0,Homogeneous,12,78.3654232993722
+2026-11-28 16:25:03,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3133,100,473000.0,Homogeneous,12,105.20714133232832
+2026-11-28 16:26:55,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3382,100,473000.0,Homogeneous,12,112.29807677865028
+2026-11-28 16:23:17,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1680,100,473000.0,Homogeneous,12,61.93528122454882
+2026-11-28 16:24:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1837,100,473000.0,Homogeneous,12,62.50959326326847
+2026-11-28 16:25:15,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},1837,100,473000.0,Homogeneous,12,55.40212244540453
+2026-11-28 16:23:40,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2301,100,473000.0,Homogeneous,12,84.85253701359034
+2026-11-28 16:25:08,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2453,100,473000.0,Homogeneous,12,87.81726513057947
+2026-11-28 16:26:58,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},2954,100,473000.0,Homogeneous,12,109.74450754374266
+2026-11-28 16:22:44,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},280,100,473000.0,NOT Homogeneous,12,13.161160349845886
+2026-11-28 16:23:00,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},374,100,473000.0,NOT Homogeneous,12,16.208487562835217
+2026-11-28 16:23:26,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},722,100,473000.0,NOT Homogeneous,12,25.791244983673096
+2026-11-28 16:24:42,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3695,100,473000.0,Homogeneous,12,126.5309723764658
+2026-11-28 16:25:16,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},895,100,473000.0,NOT Homogeneous,12,33.744854152202606
+2026-11-28 16:25:47,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},1278,100,473000.0,NOT Homogeneous,12,31.07186934351921
+2026-11-28 16:23:58,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2257,100,473000.0,Homogeneous,12,77.65281869471073
+2026-11-28 16:25:31,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2523,100,473000.0,Homogeneous,12,92.53484712541103
+2026-11-28 16:26:43,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},1972,100,473000.0,Homogeneous,12,72.24657877534628
+2026-11-28 16:25:07,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},5266,100,473000.0,Homogeneous,12,146.81246504187584
+2026-11-28 16:27:37,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},4821,100,473000.0,Homogeneous,12,149.88928035646677
+2026-11-28 16:30:13,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},5131,100,473000.0,Homogeneous,12,156.39117650687697
+2026-11-28 16:26:05,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5074,100,473000.0,Homogeneous,12,170.03535909950733
+2026-11-28 16:28:25,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},4671,100,473000.0,Homogeneous,12,139.4441578090191
+2026-11-28 16:31:02,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},4660,100,473000.0,Homogeneous,12,157.21439280360937
+2026-11-28 16:25:41,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},4693,100,473000.0,Homogeneous,12,140.97752895206213
+2026-11-28 16:27:54,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},3772,100,473000.0,Homogeneous,12,133.16616018861532
+2026-11-28 16:30:11,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},3727,100,473000.0,Homogeneous,12,136.87641720473766
+2026-11-28 16:26:53,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7002,100,473000.0,Homogeneous,14,212.7279166057706
+2026-11-28 16:31:23,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7975,100,473000.0,Homogeneous,14,270.4361260980368
+2026-11-28 16:35:34,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7174,100,473000.0,Homogeneous,14,250.7507027387619
+2026-11-28 16:26:22,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},5006,100,473000.0,Homogeneous,14,176.44438925385475
+2026-11-28 16:28:05,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2764,100,473000.0,Homogeneous,14,102.73935047537088
+2026-11-28 16:31:01,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},4852,100,473000.0,Homogeneous,14,176.26111795008185
+2026-11-28 16:25:19,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3070,100,473000.0,Homogeneous,14,103.38033689558506
+2026-11-28 16:26:29,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2612,100,473000.0,Homogeneous,14,70.43685049563646
+2026-11-28 16:28:11,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3125,100,473000.0,Homogeneous,14,101.95505175739528
+2026-11-28 16:26:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},5106,100,473000.0,Homogeneous,14,186.89607376605272
+2026-11-28 16:30:00,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},4982,100,473000.0,Homogeneous,14,192.4382704496384
+2026-11-28 16:32:35,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},4545,100,473000.0,Homogeneous,14,155.71664076298475
+2026-11-28 16:23:47,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},72,100,473000.0,NOT Homogeneous,14,6.163376957178116
+2026-11-28 16:23:52,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},79,100,473000.0,NOT Homogeneous,14,5.614850483834744
+2026-11-28 16:24:04,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},215,100,473000.0,NOT Homogeneous,14,11.626084811985493
+2026-11-28 16:25:03,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2253,100,473000.0,NOT Homogeneous,14,79.44644781947136
+2026-11-28 16:25:35,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},931,100,473000.0,NOT Homogeneous,14,31.346906773746014
+2026-11-28 16:26:37,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},2008,100,473000.0,NOT Homogeneous,14,62.39543577283621
+2026-11-28 16:25:58,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3395,100,473000.0,Homogeneous,14,124.39172579348087
+2026-11-28 16:27:41,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2739,100,473000.0,Homogeneous,14,102.7493208795786
+2026-11-28 16:29:41,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3137,100,473000.0,Homogeneous,14,119.59990104287864
+2026-11-28 16:28:18,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8421,100,473000.0,Homogeneous,14,262.60816702991724
+2026-11-28 16:32:28,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},7073,100,473000.0,Homogeneous,14,250.01276349276304
+2026-11-28 16:35:59,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},6757,100,473000.0,Homogeneous,14,211.2414225935936
+2026-11-28 16:27:58,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},6869,100,473000.0,Homogeneous,14,232.4460019469261
+2026-11-28 16:32:04,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},7154,100,473000.0,Homogeneous,14,246.47642077505589
+2026-11-28 16:35:52,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},6485,100,473000.0,Homogeneous,14,227.39969382435083
+2026-11-28 16:27:51,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},6252,100,473000.0,Homogeneous,14,220.5502353459597
+2026-11-28 16:30:41,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5741,100,473000.0,Homogeneous,14,170.09047918766737
+2026-11-28 16:34:14,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5933,100,473000.0,Homogeneous,14,212.41095043718812
+2026-11-28 16:27:55,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},6144,100,473000.0,Homogeneous,14,224.6858225464821
+2026-11-28 16:32:01,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},7140,100,473000.0,Homogeneous,14,245.4195065945387
+2026-11-28 16:35:11,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},6464,100,473000.0,Homogeneous,14,190.4658047556877
+2026-11-28 16:26:15,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3269,100,473000.0,Homogeneous,14,119.7940511405468
+2026-11-28 16:28:14,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3293,100,473000.0,Homogeneous,14,119.37824324518442
+2026-11-28 16:29:54,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},2876,100,473000.0,Homogeneous,14,99.06978684663773
+2026-11-28 16:26:04,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3030,100,473000.0,Homogeneous,14,103.3644508421421
+2026-11-28 16:28:01,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3065,100,473000.0,Homogeneous,14,116.92128106951714
+2026-11-28 16:29:37,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},2801,100,473000.0,Homogeneous,14,96.29129896312952
+2026-11-28 16:27:49,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},5222,100,473000.0,Homogeneous,14,173.58409202098846
+2026-11-28 16:29:51,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},3403,100,473000.0,Homogeneous,14,122.10695944726469
+2026-11-28 16:32:13,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},4861,100,473000.0,Homogeneous,14,142.21039482206106
+2026-11-28 16:25:52,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},640,100,473000.0,NOT Homogeneous,14,26.496286526322365
+2026-11-28 16:26:01,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},181,100,473000.0,NOT Homogeneous,14,9.432165384292604
+2026-11-28 16:26:07,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},66,100,473000.0,NOT Homogeneous,14,5.677558891475201
+2026-11-28 16:28:40,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},5253,100,473000.0,NOT Homogeneous,14,194.7293416634202
+2026-11-28 16:31:43,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},4945,100,473000.0,Homogeneous,14,182.38723868876696
+2026-11-28 16:35:02,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},5395,100,473000.0,Homogeneous,14,199.4865108579397
+2026-11-28 16:27:33,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3796,100,473000.0,Homogeneous,14,122.03494707494974
+2026-11-28 16:29:50,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3797,100,473000.0,Homogeneous,14,137.81920139491558
+2026-11-28 16:31:59,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3721,100,473000.0,Homogeneous,14,128.85951030999422
+2026-11-28 16:29:41,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8058,100,473000.0,Homogeneous,14,250.1631768792868
+2026-11-28 16:33:30,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},7336,100,473000.0,Homogeneous,14,229.30691719800237
+2026-11-28 16:37:44,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8124,100,473000.0,Homogeneous,14,253.80056565254927
+2026-11-28 16:29:26,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5655,100,473000.0,Homogeneous,14,210.1573811173439
+2026-11-28 16:33:09,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},7085,100,473000.0,Homogeneous,14,222.7998753190041
+2026-11-28 16:36:27,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5842,100,473000.0,Homogeneous,14,198.81670774519444
+2026-11-28 16:30:01,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},6609,100,473000.0,Homogeneous,14,239.99546245485544
+2026-11-28 16:33:28,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5969,100,473000.0,Homogeneous,14,207.64135994017124
+2026-11-28 16:36:44,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5633,100,473000.0,Homogeneous,14,195.96413020789623
+2026-11-28 16:29:27,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},5759,100,473000.0,Homogeneous,14,200.86144477128985
+2026-11-28 16:32:48,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},5523,100,473000.0,Homogeneous,14,200.81441962718964
+2026-11-28 16:36:48,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},6942,100,473000.0,Homogeneous,14,240.1508757993579
+2026-11-28 16:29:05,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},4748,100,473000.0,Homogeneous,14,169.0572996661067
+2026-11-28 16:31:22,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3802,100,473000.0,Homogeneous,14,136.7019048705697
+2026-11-28 16:33:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},3895,100,473000.0,Homogeneous,14,145.39240576326847
+2026-11-28 16:28:54,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4309,100,473000.0,Homogeneous,14,132.7787236124277
+2026-11-28 16:30:52,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3853,100,473000.0,Homogeneous,14,118.24727784842251
+2026-11-28 16:33:24,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3995,100,473000.0,Homogeneous,14,151.96040683239698
+2026-11-28 16:28:30,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},3642,100,473000.0,Homogeneous,14,104.83864164352416
+2026-11-28 16:31:03,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},4520,100,473000.0,Homogeneous,14,152.64798233658075
+2026-11-28 16:33:54,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},4899,100,473000.0,Homogeneous,14,171.57373909652233
+2026-11-28 16:27:01,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},181,100,473000.0,NOT Homogeneous,14,10.32824084162712
+2026-11-28 16:27:43,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1130,100,473000.0,NOT Homogeneous,14,41.65626471489668
+2026-11-28 16:27:53,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},175,100,473000.0,NOT Homogeneous,14,10.392688877880571
+2026-11-28 16:30:34,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},6263,100,473000.0,Homogeneous,14,212.7183814048767
+2026-11-28 16:34:44,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},6977,100,473000.0,Homogeneous,14,250.0278665050864
+2026-11-28 16:38:15,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},6177,100,473000.0,Homogeneous,14,211.18537785112855
+2026-11-28 16:29:14,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},4254,100,473000.0,Homogeneous,14,128.53766749799252
+2026-11-28 16:31:06,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3153,100,473000.0,Homogeneous,14,111.84286435693502
+2026-11-28 16:32:56,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3666,100,473000.0,Homogeneous,14,109.39660037308931
+2026-11-28 16:30:59,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},6654,100,473000.0,Homogeneous,14,233.164192520082
+2026-11-28 16:34:40,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},6451,100,473000.0,Homogeneous,14,221.17353546619412
+2026-11-28 16:39:15,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},7352,100,473000.0,Homogeneous,14,274.6056986898184
+2026-11-28 16:31:04,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},6476,100,473000.0,Homogeneous,14,238.07110891491172
+2026-11-28 16:35:15,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},7009,100,473000.0,Homogeneous,14,250.72011630237105
+2026-11-28 16:38:14,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},5845,100,473000.0,Homogeneous,14,179.3300267085433
+2026-11-28 16:31:27,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},6651,100,473000.0,Homogeneous,14,206.4144325107336
+2026-11-28 16:34:49,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},6073,100,473000.0,Homogeneous,14,202.3010144904256
+2026-11-28 16:37:11,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},5589,100,473000.0,Homogeneous,14,141.95820604264736
+2026-11-28 16:33:01,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9239,100,473000.0,Homogeneous,16,300.6268078386784
+2026-11-28 16:38:32,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9878,100,473000.0,Homogeneous,16,330.29732624441385
+2026-11-28 16:43:58,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},8932,100,473000.0,Homogeneous,16,326.20605044811964
+2026-11-28 16:31:37,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6048,100,473000.0,Homogeneous,16,195.9141489043832
+2026-11-28 16:34:54,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},5376,100,473000.0,Homogeneous,16,196.75707931816575
+2026-11-28 16:39:01,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6289,100,473000.0,Homogeneous,16,247.30983079224825
+2026-11-28 16:31:20,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4328,100,473000.0,Homogeneous,16,154.11602621525526
+2026-11-28 16:33:53,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4600,100,473000.0,Homogeneous,16,152.93231002241373
+2026-11-28 16:36:30,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4654,100,473000.0,Homogeneous,16,156.66150223463774
+2026-11-28 16:32:31,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},6302,100,473000.0,Homogeneous,16,215.23492428660396
+2026-11-28 16:37:16,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},7507,100,473000.0,Homogeneous,16,284.95325376838446
+2026-11-28 16:41:10,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},7102,100,473000.0,Homogeneous,16,234.13246489316225
+2026-11-28 16:29:10,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},341,100,473000.0,NOT Homogeneous,16,14.42082816362381
+2026-11-28 16:29:24,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},224,100,473000.0,NOT Homogeneous,16,13.625397697091104
+2026-11-28 16:30:02,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},819,100,473000.0,NOT Homogeneous,16,37.85148396342993
+2026-11-28 16:34:53,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},9478,100,473000.0,Homogeneous,16,322.26793961972
+2026-11-28 16:40:21,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},9317,100,473000.0,Homogeneous,16,327.5823624357581
+2026-11-28 16:45:20,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},8073,100,473000.0,Homogeneous,16,298.8532048612833
+2026-11-28 16:30:05,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},452,100,473000.0,NOT Homogeneous,16,19.973927937448025
+2026-11-28 16:30:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},494,100,473000.0,NOT Homogeneous,16,23.42922990769148
+2026-11-28 16:32:41,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},3654,100,473000.0,NOT Homogeneous,16,132.7498045116663
+2026-11-28 16:35:55,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},9920,100,473000.0,Homogeneous,16,363.8768905624747
+2026-11-28 16:41:04,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},9570,100,473000.0,Homogeneous,16,309.74292266368866
+2026-11-28 16:46:27,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},9091,100,473000.0,Homogeneous,16,322.9073110818863
+2026-11-28 16:36:18,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},10059,100,473000.0,Homogeneous,16,377.2706348374486
+2026-11-28 16:41:35,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},9444,100,473000.0,Homogeneous,16,316.79161252081394
+2026-11-28 16:46:14,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},8117,100,473000.0,Homogeneous,16,279.4910844415426
+2026-11-28 16:35:39,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},9318,100,473000.0,Homogeneous,16,338.1233817562461
+2026-11-28 16:40:07,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},7819,100,473000.0,Homogeneous,16,267.6059470102191
+2026-11-28 16:44:38,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},7400,100,473000.0,Homogeneous,16,271.1373493075371
+2026-11-28 16:34:16,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},8065,100,473000.0,Homogeneous,16,245.04946529865265
+2026-11-28 16:39:43,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9121,100,473000.0,Homogeneous,16,326.88110699504614
+2026-11-28 16:44:27,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},8066,100,473000.0,Homogeneous,16,283.7490927502513
+2026-11-28 16:34:15,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6361,100,473000.0,Homogeneous,16,238.7484768256545
+2026-11-28 16:37:57,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6178,100,473000.0,Homogeneous,16,222.0170439407229
+2026-11-28 16:41:45,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6438,100,473000.0,Homogeneous,16,228.3372387588024
+2026-11-28 16:33:52,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},5467,100,473000.0,Homogeneous,16,211.40289989858863
+2026-11-28 16:36:36,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4696,100,473000.0,Homogeneous,16,163.8604971319437
+2026-11-28 16:39:28,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},5437,100,473000.0,Homogeneous,16,172.0574478060007
+2026-11-28 16:34:48,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},6981,100,473000.0,Homogeneous,16,267.15744430571795
+2026-11-28 16:38:23,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},5835,100,473000.0,Homogeneous,16,214.7139276638627
+2026-11-28 16:43:14,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},7879,100,473000.0,Homogeneous,16,291.7573705688119
+2026-11-28 16:31:28,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},294,100,473000.0,NOT Homogeneous,16,16.72969527542591
+2026-11-28 16:31:38,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},154,100,473000.0,NOT Homogeneous,16,10.890468671917915
+2026-11-28 16:32:12,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},748,100,473000.0,NOT Homogeneous,16,33.5375634804368
+2026-11-28 16:35:28,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},7206,100,473000.0,Homogeneous,16,258.7275595292449
+2026-11-28 16:39:59,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},7581,100,473000.0,Homogeneous,16,271.17721735686064
+2026-11-28 16:44:04,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},7484,100,473000.0,Homogeneous,16,244.88023856282237
+2026-11-28 16:33:50,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2592,100,473000.0,NOT Homogeneous,16,103.93879269808532
+2026-11-28 16:36:56,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},5243,100,473000.0,Homogeneous,16,186.05304551124573
+2026-11-28 16:38:13,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},2082,100,473000.0,NOT Homogeneous,16,77.60543197393417
+2026-11-28 16:37:35,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8359,100,473000.0,Homogeneous,16,314.10929933935404
+2026-11-28 16:42:20,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},9259,100,473000.0,Homogeneous,16,285.432657763362
+2026-11-28 16:47:12,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8694,100,473000.0,Homogeneous,16,291.59914611279964
+2026-11-28 16:37:50,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},9372,100,473000.0,Homogeneous,16,329.549036487937
+2026-11-28 16:43:21,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},9669,100,473000.0,Homogeneous,16,330.737791441381
+2026-11-28 16:48:23,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},8963,100,473000.0,Homogeneous,16,301.7487315386534
+2026-11-28 16:37:25,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},9062,100,473000.0,Homogeneous,16,280.4964191615581
+2026-11-28 16:41:42,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},7705,100,473000.0,Homogeneous,16,256.87393263727427
+2026-11-28 16:46:16,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},7886,100,473000.0,Homogeneous,16,273.93867544829845
+2026-11-28 16:39:07,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},10495,100,473000.0,Homogeneous,16,375.8281020745635
+2026-11-28 16:44:31,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9002,100,473000.0,Homogeneous,16,324.1624091863632
+2026-11-28 16:49:12,RW,"{'FormalEducation': 'Bachelor’s degree (BA, BS, B.Eng., etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},9117,100,473000.0,Homogeneous,16,281.07660410553217
+2026-11-28 16:37:32,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},8358,100,473000.0,Homogeneous,16,265.4239716753364
+2026-11-28 16:40:55,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6088,100,473000.0,Homogeneous,16,203.8206031471491
+2026-11-28 16:44:33,RW,{'UndergradMajor': 'Mathematics or statistics'},{'SexualOrientation': 'Straight or heterosexual'},6190,100,473000.0,Homogeneous,16,217.6819279417396
+2026-11-28 16:36:14,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},4477,100,473000.0,Homogeneous,16,164.1799627393484
+2026-11-28 16:38:17,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3499,100,473000.0,NOT Homogeneous,16,122.39238690584898
+2026-11-28 16:40:29,RW,{'DevType': 'Data scientist or machine learning specialist'},{'Student': 'No'},3670,100,473000.0,Homogeneous,16,132.7119529247284
+2026-11-28 16:38:16,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},7474,100,473000.0,Homogeneous,16,260.1194204464555
+2026-11-28 16:42:47,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},8302,100,473000.0,Homogeneous,16,271.31710331887007
+2026-11-28 16:47:33,RW,{'UndergradMajor': 'Mathematics or statistics'},{'Student': 'No'},8545,100,473000.0,Homogeneous,16,285.74010956287384
+2026-11-28 16:35:25,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1968,100,473000.0,Homogeneous,16,83.93994362652302
+2026-11-28 16:36:34,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},1558,100,473000.0,Homogeneous,16,68.86589916050434
+2026-11-28 16:37:59,RW,"{'DevType': 'C-suite executive (CEO, CTO, etc.)'}",{'SexualOrientation': 'Straight or heterosexual'},2063,100,473000.0,Homogeneous,16,84.71483417600393
+2026-11-28 16:36:17,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},3059,100,473000.0,NOT Homogeneous,16,116.66271389275788
+2026-11-28 16:40:22,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},6966,100,473000.0,Homogeneous,16,244.5656249597669
+2026-11-28 16:44:31,RW,"{'FormalEducation': 'Master’s degree (MA, MS, M.Eng., MBA, etc.)'}",{'RaceEthnicity': 'White or of European descent'},6721,100,473000.0,Homogeneous,16,249.09538943320516
+2026-11-28 16:37:50,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},4463,100,473000.0,Homogeneous,16,159.36780693382025
+2026-11-28 16:40:57,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},4777,100,473000.0,Homogeneous,16,186.4385687112808
+2026-11-28 16:44:28,RW,"{'FormalEducation': 'Other doctoral degree (Ph.D, Ed.D., etc.)'}",{'Gender': 'Male'},5895,100,473000.0,Homogeneous,16,210.7245572656393
+2026-11-28 16:40:55,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},10061,100,473000.0,Homogeneous,16,334.23208671063185
+2026-11-28 16:46:43,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},10142,100,473000.0,Homogeneous,16,347.9304242283106
+2026-11-28 16:51:42,RW,{'DevType': 'Back-end developer'},{'RaceEthnicity': 'White or of European descent'},8338,100,473000.0,Homogeneous,16,298.86141727119684
+2026-11-28 16:40:52,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},9077,100,473000.0,Homogeneous,16,310.86438100785017
+2026-11-28 16:45:04,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},8458,100,473000.0,Homogeneous,16,252.34798066318035
+2026-11-28 16:50:39,RW,{'Exercise': '3 - 4 times per week'},{'RaceEthnicity': 'White or of European descent'},9559,100,473000.0,Homogeneous,16,334.70635571330786
+2026-11-28 16:40:54,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},8523,100,473000.0,Homogeneous,16,292.7771187722683
+2026-11-28 16:46:00,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},8989,100,473000.0,Homogeneous,16,305.6350796446204
+2026-11-28 16:50:55,RW,{'DevType': 'Back-end developer'},{'Gender': 'Male'},7724,100,473000.0,Homogeneous,16,295.27391201257706

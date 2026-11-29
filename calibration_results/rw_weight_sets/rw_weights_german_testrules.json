@@ -1,0 +1,156 @@
+{
+ "dataset": "german",
+ "weights": {
+  "status": 0.08201962164580717,
+  "duration": 0.07571854810838448,
+  "property": 0.07442639402828514,
+  "purpose": 0.07411984757509095,
+  "employment_duration": 0.0677088478007276,
+  "age": 0.06529631029106654,
+  "present_residence": 0.06270524808964748,
+  "installment_rate": 0.06026956642209256,
+  "savings": 0.05754712250082737,
+  "credit_history": 0.055899707305382046,
+  "job": 0.05150294882723433,
+  "other_installment_plans": 0.04360216379839584,
+  "personal_status": 0.04142127337253094,
+  "housing": 0.039121785809934244,
+  "number_credits": 0.036891346016736125,
+  "amount": 0.03160811432372151,
+  "people_liable": 0.024799932743560692,
+  "other_debtors": 0.02392469102911873,
+  "gender": 0.01780230873309698,
+  "foreign_worker": 0.013614221578359245
+ },
+ "sum": 1.0,
+ "how": "1/n + mean |effect change|/epsilon per added attribute, normalized to sum 1",
+ "train_rules": [
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "savings": "unknown/no savings account"
+   },
+   "utility": 0.1795419635921803,
+   "coverage": 69.0
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "savings": "unknown/no savings account"
+   },
+   "utility": 0.1515950034640162,
+   "coverage": 96.3
+  },
+  {
+   "condition": {
+    "people_liable": 1
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2682582353399972,
+   "coverage": 84.5
+  },
+  {
+   "condition": {
+    "credit_history": "existing credits paid back duly till now"
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2787104118484897,
+   "coverage": 53.0
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2552140404368636,
+   "coverage": 54.8
+  },
+  {
+   "condition": {
+    "personal_status": "single"
+   },
+   "treatment": {
+    "savings": "unknown/no savings account"
+   },
+   "utility": 0.1917539430941124,
+   "coverage": 54.8
+  },
+  {
+   "condition": {
+    "gender": "male"
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2665580227313248,
+   "coverage": 69.0
+  },
+  {
+   "condition": {
+    "foreign_worker": "yes"
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2683897761524179,
+   "coverage": 96.3
+  },
+  {
+   "condition": {
+    "credit_history": "existing credits paid back duly till now"
+   },
+   "treatment": {
+    "savings": "unknown/no savings account"
+   },
+   "utility": 0.1279565497361209,
+   "coverage": 53.0
+  },
+  {
+   "condition": {
+    "amount": 0
+   },
+   "treatment": {
+    "status": "no checking account"
+   },
+   "utility": 0.2642757242858771,
+   "coverage": 75.4
+  }
+ ],
+ "train_on_test_rules": true,
+ "walks_per_rule": 500,
+ "seed": 0,
+ "delta": 50,
+ "epsilon": 0.5,
+ "times_added": {
+  "status": 565,
+  "duration": 893,
+  "property": 613,
+  "purpose": 813,
+  "employment_duration": 761,
+  "age": 575,
+  "present_residence": 502,
+  "installment_rate": 1109,
+  "savings": 596,
+  "credit_history": 666,
+  "job": 770,
+  "other_installment_plans": 1323,
+  "personal_status": 701,
+  "housing": 966,
+  "number_credits": 1579,
+  "amount": 1356,
+  "people_liable": 1261,
+  "other_debtors": 1983,
+  "gender": 1773,
+  "foreign_worker": 3153
+ }
+}

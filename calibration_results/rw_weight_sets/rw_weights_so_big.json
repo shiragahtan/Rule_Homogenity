@@ -1,0 +1,214 @@
+{
+ "dataset": "so",
+ "weights": {
+  "Exercise": 0.08410207322824732,
+  "FormalEducation": 0.07824473948444487,
+  "HoursComputer": 0.07704860224108653,
+  "DevType": 0.07569096306167747,
+  "YearsCoding": 0.07301169201382586,
+  "Age": 0.07064261454507574,
+  "EducationParents": 0.06813107003720077,
+  "UndergradMajor": 0.060030475192555034,
+  "Country": 0.05642880329600951,
+  "Dependents": 0.04687319399740968,
+  "RaceEthnicity": 0.04304794021868928,
+  "Hobby": 0.04251647077460007,
+  "Student": 0.03786922117667937,
+  "GDP": 0.036122595341157304,
+  "Gender": 0.03520718824500616,
+  "Continent": 0.030800479407189198,
+  "SexualOrientation": 0.030022499067322687,
+  "HDI": 0.027997817521736617,
+  "GINI": 0.02621156115008667
+ },
+ "sum": 1.0,
+ "how": "1/n + mean |effect change|/epsilon per added attribute, normalized to sum 1",
+ "train_rules": [
+  {
+   "condition": {
+    "RaceEthnicity": "White or of European descent"
+   },
+   "treatment": {
+    "UndergradMajor": "A business discipline (ex. accounting, finance, marketing)"
+   }
+  },
+  {
+   "condition": {
+    "RaceEthnicity": "White or of European descent"
+   },
+   "treatment": {
+    "UndergradMajor": "Web development or web design"
+   }
+  },
+  {
+   "condition": {
+    "Gender": "Male"
+   },
+   "treatment": {
+    "UndergradMajor": "Information systems, information technology, or system administration"
+   }
+  },
+  {
+   "condition": {
+    "Age": "25 - 34 years old"
+   },
+   "treatment": {
+    "UndergradMajor": "Web development or web design"
+   }
+  },
+  {
+   "condition": {
+    "Dependents": "No"
+   },
+   "treatment": {
+    "Hobby": "Yes"
+   }
+  },
+  {
+   "condition": {
+    "Dependents": "No"
+   },
+   "treatment": {
+    "HoursComputer": "9 - 12 hours"
+   }
+  },
+  {
+   "condition": {
+    "Student": "No"
+   },
+   "treatment": {
+    "DevType": "QA or test developer"
+   }
+  },
+  {
+   "condition": {
+    "Gender": "Male"
+   },
+   "treatment": {
+    "Hobby": "No"
+   }
+  },
+  {
+   "condition": {
+    "Age": "25 - 34 years old"
+   },
+   "treatment": {
+    "UndergradMajor": "Another engineering discipline (ex. civil, electrical, mechanical)"
+   }
+  },
+  {
+   "condition": {
+    "Student": "No"
+   },
+   "treatment": {
+    "DevType": "Student"
+   }
+  },
+  {
+   "condition": {
+    "Student": "No"
+   },
+   "treatment": {
+    "FormalEducation": "Associate degree"
+   }
+  },
+  {
+   "condition": {
+    "Dependents": "No"
+   },
+   "treatment": {
+    "HoursComputer": "5 - 8 hours"
+   }
+  },
+  {
+   "condition": {
+    "Gender": "Male"
+   },
+   "treatment": {
+    "DevType": "Engineering manager"
+   }
+  },
+  {
+   "condition": {
+    "Gender": "Male"
+   },
+   "treatment": {
+    "DevType": "Student"
+   }
+  },
+  {
+   "condition": {
+    "Age": "25 - 34 years old"
+   },
+   "treatment": {
+    "DevType": "Data scientist or machine learning specialist"
+   }
+  },
+  {
+   "condition": {
+    "SexualOrientation": "Straight or heterosexual"
+   },
+   "treatment": {
+    "UndergradMajor": "Another engineering discipline (ex. civil, electrical, mechanical)"
+   }
+  },
+  {
+   "condition": {
+    "RaceEthnicity": "White or of European descent"
+   },
+   "treatment": {
+    "UndergradMajor": "Fine arts or performing arts (ex. graphic design, music, studio art)"
+   }
+  },
+  {
+   "condition": {
+    "SexualOrientation": "Straight or heterosexual"
+   },
+   "treatment": {
+    "DevType": "Back-end developer"
+   }
+  },
+  {
+   "condition": {
+    "Student": "No"
+   },
+   "treatment": {
+    "Hobby": "Yes"
+   }
+  },
+  {
+   "condition": {
+    "RaceEthnicity": "White or of European descent"
+   },
+   "treatment": {
+    "FormalEducation": "Secondary school (e.g. American high school, German Realschule or Gymnasium, etc.)"
+   }
+  }
+ ],
+ "train_on_test_rules": false,
+ "walks_per_rule": 1000,
+ "seed": 0,
+ "delta": 100,
+ "epsilon": 473000.0,
+ "times_added": {
+  "Exercise": 3706,
+  "FormalEducation": 4057,
+  "HoursComputer": 2789,
+  "DevType": 3932,
+  "YearsCoding": 5545,
+  "Age": 3207,
+  "EducationParents": 4397,
+  "UndergradMajor": 4304,
+  "Country": 6730,
+  "Dependents": 5719,
+  "RaceEthnicity": 4656,
+  "Hobby": 5779,
+  "Student": 7336,
+  "GDP": 7754,
+  "Gender": 8840,
+  "Continent": 8061,
+  "SexualOrientation": 10425,
+  "HDI": 12838,
+  "GINI": 7944
+ }
+}

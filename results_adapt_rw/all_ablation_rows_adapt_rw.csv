@@ -1,0 +1,811 @@
+algorithm,condition,treatment,delta,delta_pct,epsilon,is_homogeneous,num_subgroups_checked,runtime_seconds,dataset_size,experiment,run_number,param_value,rule_idx,job
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,20000.0,False,7,7.070488780736923,612432,varying_epsilon,1,20000.0,1,acs-ablation-00-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,20000.0,False,1,6.019891574978828,612432,varying_epsilon,2,20000.0,1,acs-ablation-00-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,20000.0,False,39,10.371979042887688,612432,varying_epsilon,3,20000.0,1,acs-ablation-00-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,20000.0,False,9,11.955771885812284,998698,varying_epsilon,1,20000.0,2,acs-ablation-00-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,20000.0,False,1,8.067884229123592,998698,varying_epsilon,2,20000.0,2,acs-ablation-00-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,20000.0,False,9,10.64029984921217,998698,varying_epsilon,3,20000.0,2,acs-ablation-00-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,20000.0,False,23,8.74719413369894,612432,varying_epsilon,1,20000.0,3,acs-ablation-00-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,20000.0,False,7,5.590110786259174,612432,varying_epsilon,2,20000.0,3,acs-ablation-00-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,20000.0,False,12,5.4869443997740746,612432,varying_epsilon,3,20000.0,3,acs-ablation-00-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,20000.0,True,224,33.015960581600666,612432,varying_epsilon,1,20000.0,4,acs-ablation-00-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,20000.0,True,218,30.95759835094213,612432,varying_epsilon,2,20000.0,4,acs-ablation-00-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,20000.0,True,224,31.614143289625645,612432,varying_epsilon,3,20000.0,4,acs-ablation-00-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,20000.0,False,1,8.872611723840237,998698,varying_epsilon,1,20000.0,5,acs-ablation-00-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,20000.0,False,1,8.170240677893162,998698,varying_epsilon,2,20000.0,5,acs-ablation-00-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,20000.0,False,9,9.62314949184656,998698,varying_epsilon,3,20000.0,5,acs-ablation-00-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,20000.0,False,1,10.12829364836216,998698,varying_epsilon,1,20000.0,6,acs-ablation-00-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,20000.0,False,1,9.75262550264597,998698,varying_epsilon,2,20000.0,6,acs-ablation-00-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,20000.0,False,5,10.132677406072617,998698,varying_epsilon,3,20000.0,6,acs-ablation-00-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,20000.0,False,6,10.844658501446249,998698,varying_epsilon,1,20000.0,7,acs-ablation-00-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,20000.0,False,18,12.073785968124866,998698,varying_epsilon,2,20000.0,7,acs-ablation-00-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,20000.0,False,1,9.624865114688872,998698,varying_epsilon,3,20000.0,7,acs-ablation-00-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,20000.0,False,1,5.367387130856514,612432,varying_epsilon,1,20000.0,8,acs-ablation-00-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,20000.0,False,8,6.564731605350971,612432,varying_epsilon,2,20000.0,8,acs-ablation-00-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,20000.0,False,9,7.071246415376663,612432,varying_epsilon,3,20000.0,8,acs-ablation-00-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,20000.0,False,1,9.446912609040735,998698,varying_epsilon,1,20000.0,9,acs-ablation-00-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,20000.0,False,9,8.828010194003582,998698,varying_epsilon,2,20000.0,9,acs-ablation-00-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,20000.0,False,9,9.942360050976276,998698,varying_epsilon,3,20000.0,9,acs-ablation-00-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,20000.0,False,1,4.38099367171526,612432,varying_epsilon,1,20000.0,10,acs-ablation-00-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,20000.0,False,5,4.396653406322002,612432,varying_epsilon,2,20000.0,10,acs-ablation-00-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,20000.0,False,5,4.1840949803590775,612432,varying_epsilon,3,20000.0,10,acs-ablation-00-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,40000.0,True,168,27.638950116932392,612432,varying_epsilon,1,40000.0,1,acs-ablation-01-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,40000.0,True,159,19.82133162766695,612432,varying_epsilon,2,40000.0,1,acs-ablation-01-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,40000.0,True,159,22.391967192292213,612432,varying_epsilon,3,40000.0,1,acs-ablation-01-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,40000.0,True,165,41.715013079345226,998698,varying_epsilon,1,40000.0,2,acs-ablation-01-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,40000.0,True,156,37.959005914628506,998698,varying_epsilon,2,40000.0,2,acs-ablation-01-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,40000.0,True,167,42.45218689739704,998698,varying_epsilon,3,40000.0,2,acs-ablation-01-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,40000.0,True,131,24.40093875676393,612432,varying_epsilon,1,40000.0,3,acs-ablation-01-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,40000.0,True,129,30.0071064978838,612432,varying_epsilon,2,40000.0,3,acs-ablation-01-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,40000.0,True,129,31.390068143606182,612432,varying_epsilon,3,40000.0,3,acs-ablation-01-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,40000.0,True,200,29.95332946628332,612432,varying_epsilon,1,40000.0,4,acs-ablation-01-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,40000.0,True,208,31.456306353211403,612432,varying_epsilon,2,40000.0,4,acs-ablation-01-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,40000.0,True,220,38.60621433705092,612432,varying_epsilon,3,40000.0,4,acs-ablation-01-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,40000.0,False,9,11.727364517748356,998698,varying_epsilon,1,40000.0,5,acs-ablation-01-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,40000.0,False,8,12.04645160585642,998698,varying_epsilon,2,40000.0,5,acs-ablation-01-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,40000.0,False,13,14.370948135852814,998698,varying_epsilon,3,40000.0,5,acs-ablation-01-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,40000.0,False,94,37.93877720087767,998698,varying_epsilon,1,40000.0,6,acs-ablation-01-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,40000.0,False,87,32.33967323601246,998698,varying_epsilon,2,40000.0,6,acs-ablation-01-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,40000.0,False,65,24.10570558905601,998698,varying_epsilon,3,40000.0,6,acs-ablation-01-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,40000.0,True,153,39.90616385638714,998698,varying_epsilon,1,40000.0,7,acs-ablation-01-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,40000.0,True,151,42.28454706072807,998698,varying_epsilon,2,40000.0,7,acs-ablation-01-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,40000.0,True,152,37.40106823295355,998698,varying_epsilon,3,40000.0,7,acs-ablation-01-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,40000.0,True,79,16.696140617132187,612432,varying_epsilon,1,40000.0,8,acs-ablation-01-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,40000.0,True,79,25.031001776456836,612432,varying_epsilon,2,40000.0,8,acs-ablation-01-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,40000.0,True,78,26.14032259583473,612432,varying_epsilon,3,40000.0,8,acs-ablation-01-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,40000.0,True,127,44.9175157174468,998698,varying_epsilon,1,40000.0,9,acs-ablation-01-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,40000.0,True,121,41.25641056150198,998698,varying_epsilon,2,40000.0,9,acs-ablation-01-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,40000.0,True,121,28.865891329944134,998698,varying_epsilon,3,40000.0,9,acs-ablation-01-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,40000.0,True,99,30.0633724629879,612432,varying_epsilon,1,40000.0,10,acs-ablation-01-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,40000.0,True,96,27.25331558287144,612432,varying_epsilon,2,40000.0,10,acs-ablation-01-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,40000.0,True,99,18.245004788041115,612432,varying_epsilon,3,40000.0,10,acs-ablation-01-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,159,25.51541999727488,612432,varying_epsilon,1,66000.0,1,acs-ablation-02-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,158,26.08827619254589,612432,varying_epsilon,2,66000.0,1,acs-ablation-02-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,164,28.903802655637264,612432,varying_epsilon,3,66000.0,1,acs-ablation-02-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,171,56.09152511507273,998698,varying_epsilon,1,66000.0,2,acs-ablation-02-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,170,45.79281969368458,998698,varying_epsilon,2,66000.0,2,acs-ablation-02-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,171,40.5400934740901,998698,varying_epsilon,3,66000.0,2,acs-ablation-02-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,127,29.4345717728138,612432,varying_epsilon,1,66000.0,3,acs-ablation-02-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,133,29.7093315795064,612432,varying_epsilon,2,66000.0,3,acs-ablation-02-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,133,25.30109386146069,612432,varying_epsilon,3,66000.0,3,acs-ablation-02-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,225,31.098497547209263,612432,varying_epsilon,1,66000.0,4,acs-ablation-02-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,201,23.65996655076742,612432,varying_epsilon,2,66000.0,4,acs-ablation-02-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,203,23.97975767403841,612432,varying_epsilon,3,66000.0,4,acs-ablation-02-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,29.105200715363026,998698,varying_epsilon,1,66000.0,5,acs-ablation-02-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,30.98623263090849,998698,varying_epsilon,2,66000.0,5,acs-ablation-02-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,39.89734201133251,998698,varying_epsilon,3,66000.0,5,acs-ablation-02-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,99,32.62614669650793,998698,varying_epsilon,1,66000.0,6,acs-ablation-02-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,101,36.58349864184856,998698,varying_epsilon,2,66000.0,6,acs-ablation-02-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,101,42.43001249432564,998698,varying_epsilon,3,66000.0,6,acs-ablation-02-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,156,43.95620930939913,998698,varying_epsilon,1,66000.0,7,acs-ablation-02-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,153,49.90947077423334,998698,varying_epsilon,2,66000.0,7,acs-ablation-02-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,158,52.7467839345336,998698,varying_epsilon,3,66000.0,7,acs-ablation-02-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,79,21.333673641085625,612432,varying_epsilon,1,66000.0,8,acs-ablation-02-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,79,18.39623884111643,612432,varying_epsilon,2,66000.0,8,acs-ablation-02-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,80,20.80720003694296,612432,varying_epsilon,3,66000.0,8,acs-ablation-02-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,126,47.5028131082654,998698,varying_epsilon,1,66000.0,9,acs-ablation-02-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,127,47.425648756325245,998698,varying_epsilon,2,66000.0,9,acs-ablation-02-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,129,47.56521924585104,998698,varying_epsilon,3,66000.0,9,acs-ablation-02-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,98,17.597675494849682,612432,varying_epsilon,1,66000.0,10,acs-ablation-02-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,99,19.39082392305136,612432,varying_epsilon,2,66000.0,10,acs-ablation-02-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,96,24.93372578173876,612432,varying_epsilon,3,66000.0,10,acs-ablation-02-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,90000.0,True,162,35.90804252773523,612432,varying_epsilon,1,90000.0,1,acs-ablation-03-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,90000.0,True,158,39.28903353214264,612432,varying_epsilon,2,90000.0,1,acs-ablation-03-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,90000.0,True,162,37.77961524575949,612432,varying_epsilon,3,90000.0,1,acs-ablation-03-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,90000.0,True,182,62.532059751451015,998698,varying_epsilon,1,90000.0,2,acs-ablation-03-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,90000.0,True,168,57.435324631631374,998698,varying_epsilon,2,90000.0,2,acs-ablation-03-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,90000.0,True,171,60.85191437602043,998698,varying_epsilon,3,90000.0,2,acs-ablation-03-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,90000.0,True,129,24.11368961632252,612432,varying_epsilon,1,90000.0,3,acs-ablation-03-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,90000.0,True,130,23.897150732576847,612432,varying_epsilon,2,90000.0,3,acs-ablation-03-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,90000.0,True,133,26.878001675009727,612432,varying_epsilon,3,90000.0,3,acs-ablation-03-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,90000.0,True,232,34.363973535597324,612432,varying_epsilon,1,90000.0,4,acs-ablation-03-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,90000.0,True,223,43.87571885436773,612432,varying_epsilon,2,90000.0,4,acs-ablation-03-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,90000.0,True,210,48.7993061542511,612432,varying_epsilon,3,90000.0,4,acs-ablation-03-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,90000.0,True,71,37.45993114262819,998698,varying_epsilon,1,90000.0,5,acs-ablation-03-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,90000.0,True,71,35.25001326203346,998698,varying_epsilon,2,90000.0,5,acs-ablation-03-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,90000.0,True,71,39.24522988498211,998698,varying_epsilon,3,90000.0,5,acs-ablation-03-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,90000.0,True,103,41.61541144549847,998698,varying_epsilon,1,90000.0,6,acs-ablation-03-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,90000.0,True,99,37.90342069417238,998698,varying_epsilon,2,90000.0,6,acs-ablation-03-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,90000.0,True,101,33.727922305464745,998698,varying_epsilon,3,90000.0,6,acs-ablation-03-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,90000.0,True,157,50.67931659519672,998698,varying_epsilon,1,90000.0,7,acs-ablation-03-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,90000.0,True,153,59.735250286757946,998698,varying_epsilon,2,90000.0,7,acs-ablation-03-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,90000.0,True,152,49.42029345035553,998698,varying_epsilon,3,90000.0,7,acs-ablation-03-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,90000.0,True,80,18.848359160125256,612432,varying_epsilon,1,90000.0,8,acs-ablation-03-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,90000.0,True,80,15.603363305330276,612432,varying_epsilon,2,90000.0,8,acs-ablation-03-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,90000.0,True,80,18.475548297166824,612432,varying_epsilon,3,90000.0,8,acs-ablation-03-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,90000.0,True,127,32.12825986742973,998698,varying_epsilon,1,90000.0,9,acs-ablation-03-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,90000.0,True,130,36.87664197385311,998698,varying_epsilon,2,90000.0,9,acs-ablation-03-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,90000.0,True,125,37.62565238773823,998698,varying_epsilon,3,90000.0,9,acs-ablation-03-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,90000.0,True,99,20.60451690852642,612432,varying_epsilon,1,90000.0,10,acs-ablation-03-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,90000.0,True,100,23.402555748820305,612432,varying_epsilon,2,90000.0,10,acs-ablation-03-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,90000.0,True,98,22.930557653307915,612432,varying_epsilon,3,90000.0,10,acs-ablation-03-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,120000.0,True,161,34.486085176467896,612432,varying_epsilon,1,120000.0,1,acs-ablation-04-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,120000.0,True,159,38.25991546362639,612432,varying_epsilon,2,120000.0,1,acs-ablation-04-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,120000.0,True,157,33.45508702099323,612432,varying_epsilon,3,120000.0,1,acs-ablation-04-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,120000.0,True,176,56.41069380939007,998698,varying_epsilon,1,120000.0,2,acs-ablation-04-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,120000.0,True,174,51.813318997621536,998698,varying_epsilon,2,120000.0,2,acs-ablation-04-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,120000.0,True,173,40.9175608381629,998698,varying_epsilon,3,120000.0,2,acs-ablation-04-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,120000.0,True,130,20.231541872024536,612432,varying_epsilon,1,120000.0,3,acs-ablation-04-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,120000.0,True,133,29.106579713523388,612432,varying_epsilon,2,120000.0,3,acs-ablation-04-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,120000.0,True,133,27.192559503018856,612432,varying_epsilon,3,120000.0,3,acs-ablation-04-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,120000.0,True,228,35.173186138272285,612432,varying_epsilon,1,120000.0,4,acs-ablation-04-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,120000.0,True,227,30.978815004229546,612432,varying_epsilon,2,120000.0,4,acs-ablation-04-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,120000.0,True,207,24.32093344628811,612432,varying_epsilon,3,120000.0,4,acs-ablation-04-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,120000.0,True,71,35.6527628749609,998698,varying_epsilon,1,120000.0,5,acs-ablation-04-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,120000.0,True,71,30.45865146815777,998698,varying_epsilon,2,120000.0,5,acs-ablation-04-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,120000.0,True,71,31.56991370022297,998698,varying_epsilon,3,120000.0,5,acs-ablation-04-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,120000.0,True,103,29.83427669852972,998698,varying_epsilon,1,120000.0,6,acs-ablation-04-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,120000.0,True,106,25.430184312164783,998698,varying_epsilon,2,120000.0,6,acs-ablation-04-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,120000.0,True,106,29.01966092735529,998698,varying_epsilon,3,120000.0,6,acs-ablation-04-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,120000.0,True,158,47.20294938981533,998698,varying_epsilon,1,120000.0,7,acs-ablation-04-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,120000.0,True,157,30.30267608910799,998698,varying_epsilon,2,120000.0,7,acs-ablation-04-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,120000.0,True,157,32.942450262606144,998698,varying_epsilon,3,120000.0,7,acs-ablation-04-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,120000.0,True,79,25.023697666823864,612432,varying_epsilon,1,120000.0,8,acs-ablation-04-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,120000.0,True,80,22.97114470601082,612432,varying_epsilon,2,120000.0,8,acs-ablation-04-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,120000.0,True,82,20.19602893292904,612432,varying_epsilon,3,120000.0,8,acs-ablation-04-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,120000.0,True,125,36.12304041534662,998698,varying_epsilon,1,120000.0,9,acs-ablation-04-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,120000.0,True,124,29.775838389992717,998698,varying_epsilon,2,120000.0,9,acs-ablation-04-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,120000.0,True,127,36.39879606664181,998698,varying_epsilon,3,120000.0,9,acs-ablation-04-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,120000.0,True,99,22.804600715637207,612432,varying_epsilon,1,120000.0,10,acs-ablation-04-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,120000.0,True,101,27.181942239403725,612432,varying_epsilon,2,120000.0,10,acs-ablation-04-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,120000.0,True,99,21.007850989699364,612432,varying_epsilon,3,120000.0,10,acs-ablation-04-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,6124,1.0,66000.0,True,372,45.06369107961655,612432,varying_delta,1,0.01,1,acs-ablation-10-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,6124,1.0,66000.0,True,372,34.18414031714201,612432,varying_delta,2,0.01,1,acs-ablation-10-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,6124,1.0,66000.0,True,393,26.20972902327776,612432,varying_delta,3,0.01,1,acs-ablation-10-r00
+RW_Direct,With a disability=2,Educational attainment=21,9986,1.0,66000.0,True,353,57.84097202122212,998698,varying_delta,1,0.01,2,acs-ablation-10-r01
+RW_Direct,With a disability=2,Educational attainment=21,9986,1.0,66000.0,True,335,64.60676276683807,998698,varying_delta,2,0.01,2,acs-ablation-10-r01
+RW_Direct,With a disability=2,Educational attainment=21,9986,1.0,66000.0,True,346,73.01560840755701,998698,varying_delta,3,0.01,2,acs-ablation-10-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,6124,1.0,66000.0,True,408,44.66264091432095,612432,varying_delta,1,0.01,3,acs-ablation-10-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,6124,1.0,66000.0,True,402,37.59335905313492,612432,varying_delta,2,0.01,3,acs-ablation-10-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,6124,1.0,66000.0,True,418,43.42641635239124,612432,varying_delta,3,0.01,3,acs-ablation-10-r02
+RW_Direct,Sex=2,Educational attainment=21,6124,1.0,66000.0,True,354,40.38250632584095,612432,varying_delta,1,0.01,4,acs-ablation-10-r03
+RW_Direct,Sex=2,Educational attainment=21,6124,1.0,66000.0,True,372,37.73132371902466,612432,varying_delta,2,0.01,4,acs-ablation-10-r03
+RW_Direct,Sex=2,Educational attainment=21,6124,1.0,66000.0,True,375,38.84375724941492,612432,varying_delta,3,0.01,4,acs-ablation-10-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",9986,1.0,66000.0,False,56,15.63276444375515,998698,varying_delta,1,0.01,5,acs-ablation-10-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",9986,1.0,66000.0,False,101,18.673394419252872,998698,varying_delta,2,0.01,5,acs-ablation-10-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",9986,1.0,66000.0,False,17,10.091319911181929,998698,varying_delta,3,0.01,5,acs-ablation-10-r04
+RW_Direct,With a disability=2,Public health coverage=2,9986,1.0,66000.0,False,177,21.84556982666254,998698,varying_delta,1,0.01,6,acs-ablation-10-r05
+RW_Direct,With a disability=2,Public health coverage=2,9986,1.0,66000.0,False,1,8.275620207190514,998698,varying_delta,2,0.01,6,acs-ablation-10-r05
+RW_Direct,With a disability=2,Public health coverage=2,9986,1.0,66000.0,False,11,8.116056598722935,998698,varying_delta,3,0.01,6,acs-ablation-10-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,9986,1.0,66000.0,True,383,43.966198951005936,998698,varying_delta,1,0.01,7,acs-ablation-10-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,9986,1.0,66000.0,True,375,45.56499294191599,998698,varying_delta,2,0.01,7,acs-ablation-10-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,9986,1.0,66000.0,True,367,63.71628849953413,998698,varying_delta,3,0.01,7,acs-ablation-10-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",6124,1.0,66000.0,True,267,33.49804982542992,612432,varying_delta,1,0.01,8,acs-ablation-10-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",6124,1.0,66000.0,True,261,29.391525752842423,612432,varying_delta,2,0.01,8,acs-ablation-10-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",6124,1.0,66000.0,True,260,28.65581414103508,612432,varying_delta,3,0.01,8,acs-ablation-10-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,9986,1.0,66000.0,False,139,22.43948850780725,998698,varying_delta,1,0.01,9,acs-ablation-10-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,9986,1.0,66000.0,False,17,10.837166912853718,998698,varying_delta,2,0.01,9,acs-ablation-10-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,9986,1.0,66000.0,False,196,29.69460044056177,998698,varying_delta,3,0.01,9,acs-ablation-10-r08
+RW_Direct,Sex=2,Public health coverage=2,6124,1.0,66000.0,False,117,13.506620652973652,612432,varying_delta,1,0.01,10,acs-ablation-10-r09
+RW_Direct,Sex=2,Public health coverage=2,6124,1.0,66000.0,False,7,7.052945725619793,612432,varying_delta,2,0.01,10,acs-ablation-10-r09
+RW_Direct,Sex=2,Public health coverage=2,6124,1.0,66000.0,False,69,11.120389960706234,612432,varying_delta,3,0.01,10,acs-ablation-10-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,12248,2.0,66000.0,True,230,29.07258062064648,612432,varying_delta,1,0.02,1,acs-ablation-11-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,12248,2.0,66000.0,True,242,29.08116999268532,612432,varying_delta,2,0.02,1,acs-ablation-11-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,12248,2.0,66000.0,True,239,23.1718320697546,612432,varying_delta,3,0.02,1,acs-ablation-11-r00
+RW_Direct,With a disability=2,Educational attainment=21,19973,2.0,66000.0,True,288,53.93613355606794,998698,varying_delta,1,0.02,2,acs-ablation-11-r01
+RW_Direct,With a disability=2,Educational attainment=21,19973,2.0,66000.0,True,272,52.24302713572979,998698,varying_delta,2,0.02,2,acs-ablation-11-r01
+RW_Direct,With a disability=2,Educational attainment=21,19973,2.0,66000.0,True,275,63.75846726447344,998698,varying_delta,3,0.02,2,acs-ablation-11-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,12248,2.0,66000.0,True,249,28.487345479428768,612432,varying_delta,1,0.02,3,acs-ablation-11-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,12248,2.0,66000.0,True,254,36.96759946644306,612432,varying_delta,2,0.02,3,acs-ablation-11-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,12248,2.0,66000.0,True,244,38.59202977269888,612432,varying_delta,3,0.02,3,acs-ablation-11-r02
+RW_Direct,Sex=2,Educational attainment=21,12248,2.0,66000.0,True,269,33.47804803401232,612432,varying_delta,1,0.02,4,acs-ablation-11-r03
+RW_Direct,Sex=2,Educational attainment=21,12248,2.0,66000.0,True,277,35.85048172622919,612432,varying_delta,2,0.02,4,acs-ablation-11-r03
+RW_Direct,Sex=2,Educational attainment=21,12248,2.0,66000.0,True,280,35.885646015405655,612432,varying_delta,3,0.02,4,acs-ablation-11-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",19973,2.0,66000.0,False,1,9.230152666568756,998698,varying_delta,1,0.02,5,acs-ablation-11-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",19973,2.0,66000.0,False,33,14.136522337794304,998698,varying_delta,2,0.02,5,acs-ablation-11-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",19973,2.0,66000.0,False,1,8.289131715893745,998698,varying_delta,3,0.02,5,acs-ablation-11-r04
+RW_Direct,With a disability=2,Public health coverage=2,19973,2.0,66000.0,False,107,26.27071876823902,998698,varying_delta,1,0.02,6,acs-ablation-11-r05
+RW_Direct,With a disability=2,Public health coverage=2,19973,2.0,66000.0,False,41,15.56098246574402,998698,varying_delta,2,0.02,6,acs-ablation-11-r05
+RW_Direct,With a disability=2,Public health coverage=2,19973,2.0,66000.0,False,3,10.44602831453085,998698,varying_delta,3,0.02,6,acs-ablation-11-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,19973,2.0,66000.0,True,235,51.02452231943607,998698,varying_delta,1,0.02,7,acs-ablation-11-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,19973,2.0,66000.0,True,214,37.37893240898848,998698,varying_delta,2,0.02,7,acs-ablation-11-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,19973,2.0,66000.0,True,233,39.51261103898287,998698,varying_delta,3,0.02,7,acs-ablation-11-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",12248,2.0,66000.0,True,149,27.98284275829792,612432,varying_delta,1,0.02,8,acs-ablation-11-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",12248,2.0,66000.0,True,151,21.56314056366682,612432,varying_delta,2,0.02,8,acs-ablation-11-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",12248,2.0,66000.0,True,149,30.224845752120014,612432,varying_delta,3,0.02,8,acs-ablation-11-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,19973,2.0,66000.0,True,227,49.388772301375866,998698,varying_delta,1,0.02,9,acs-ablation-11-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,19973,2.0,66000.0,True,218,51.32979417592287,998698,varying_delta,2,0.02,9,acs-ablation-11-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,19973,2.0,66000.0,True,232,49.862011574208736,998698,varying_delta,3,0.02,9,acs-ablation-11-r08
+RW_Direct,Sex=2,Public health coverage=2,12248,2.0,66000.0,True,192,28.736843310296532,612432,varying_delta,1,0.02,10,acs-ablation-11-r09
+RW_Direct,Sex=2,Public health coverage=2,12248,2.0,66000.0,True,186,27.15477028489113,612432,varying_delta,2,0.02,10,acs-ablation-11-r09
+RW_Direct,Sex=2,Public health coverage=2,12248,2.0,66000.0,True,217,37.765493497252464,612432,varying_delta,3,0.02,10,acs-ablation-11-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,171,31.0831800699234,612432,varying_delta,1,0.05,1,acs-ablation-12-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,159,32.82640351355076,612432,varying_delta,2,0.05,1,acs-ablation-12-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,30621,5.0,66000.0,True,167,30.892584159970284,612432,varying_delta,3,0.05,1,acs-ablation-12-r00
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,180,53.98804629594088,998698,varying_delta,1,0.05,2,acs-ablation-12-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,174,53.24376833438873,998698,varying_delta,2,0.05,2,acs-ablation-12-r01
+RW_Direct,With a disability=2,Educational attainment=21,49934,5.0,66000.0,True,163,43.325966849923134,998698,varying_delta,3,0.05,2,acs-ablation-12-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,132,24.79831259697676,612432,varying_delta,1,0.05,3,acs-ablation-12-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,132,27.912133380770683,612432,varying_delta,2,0.05,3,acs-ablation-12-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,30621,5.0,66000.0,True,130,27.101279333233837,612432,varying_delta,3,0.05,3,acs-ablation-12-r02
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,210,34.9047179967165,612432,varying_delta,1,0.05,4,acs-ablation-12-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,237,44.653947331011295,612432,varying_delta,2,0.05,4,acs-ablation-12-r03
+RW_Direct,Sex=2,Educational attainment=21,30621,5.0,66000.0,True,226,36.93194525688887,612432,varying_delta,3,0.05,4,acs-ablation-12-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,29.06104262918234,998698,varying_delta,1,0.05,5,acs-ablation-12-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,32.702531300485134,998698,varying_delta,2,0.05,5,acs-ablation-12-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",49934,5.0,66000.0,True,71,30.417244508862492,998698,varying_delta,3,0.05,5,acs-ablation-12-r04
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,101,35.9583907276392,998698,varying_delta,1,0.05,6,acs-ablation-12-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,101,39.15392656624317,998698,varying_delta,2,0.05,6,acs-ablation-12-r05
+RW_Direct,With a disability=2,Public health coverage=2,49934,5.0,66000.0,True,99,36.25513846427202,998698,varying_delta,3,0.05,6,acs-ablation-12-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,153,39.15344621241093,998698,varying_delta,1,0.05,7,acs-ablation-12-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,153,46.32373167574406,998698,varying_delta,2,0.05,7,acs-ablation-12-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,49934,5.0,66000.0,True,160,42.28985020518303,998698,varying_delta,3,0.05,7,acs-ablation-12-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,80,16.319225624203682,612432,varying_delta,1,0.05,8,acs-ablation-12-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,79,19.193676002323627,612432,varying_delta,2,0.05,8,acs-ablation-12-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",30621,5.0,66000.0,True,79,20.7946015521884,612432,varying_delta,3,0.05,8,acs-ablation-12-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,123,38.063695557415485,998698,varying_delta,1,0.05,9,acs-ablation-12-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,126,38.52282603085041,998698,varying_delta,2,0.05,9,acs-ablation-12-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,49934,5.0,66000.0,True,128,31.34304728358984,998698,varying_delta,3,0.05,9,acs-ablation-12-r08
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,99,29.054141089320183,612432,varying_delta,1,0.05,10,acs-ablation-12-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,99,26.031700268387794,612432,varying_delta,2,0.05,10,acs-ablation-12-r09
+RW_Direct,Sex=2,Public health coverage=2,30621,5.0,66000.0,True,96,24.46341580152512,612432,varying_delta,3,0.05,10,acs-ablation-12-r09
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,61243,10.0,66000.0,True,75,21.251498237252235,612432,varying_delta,1,0.1,1,acs-ablation-13-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,61243,10.0,66000.0,True,77,25.084573417901996,612432,varying_delta,2,0.1,1,acs-ablation-13-r00
+RW_Direct,Sex=2,Insurance through a current or former employer or union=1,61243,10.0,66000.0,True,77,24.955273047089577,612432,varying_delta,3,0.1,1,acs-ablation-13-r00
+RW_Direct,With a disability=2,Educational attainment=21,99869,10.0,66000.0,True,87,40.954089529812336,998698,varying_delta,1,0.1,2,acs-ablation-13-r01
+RW_Direct,With a disability=2,Educational attainment=21,99869,10.0,66000.0,True,87,42.32512304186821,998698,varying_delta,2,0.1,2,acs-ablation-13-r01
+RW_Direct,With a disability=2,Educational attainment=21,99869,10.0,66000.0,True,84,30.600111193954945,998698,varying_delta,3,0.1,2,acs-ablation-13-r01
+RW_Direct,Sex=2,Private health insurance coverage=1,61243,10.0,66000.0,True,74,22.43143679201603,612432,varying_delta,1,0.1,3,acs-ablation-13-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,61243,10.0,66000.0,True,74,20.194940380752087,612432,varying_delta,2,0.1,3,acs-ablation-13-r02
+RW_Direct,Sex=2,Private health insurance coverage=1,61243,10.0,66000.0,True,74,17.479246877133846,612432,varying_delta,3,0.1,3,acs-ablation-13-r02
+RW_Direct,Sex=2,Educational attainment=21,61243,10.0,66000.0,True,93,27.887909598648548,612432,varying_delta,1,0.1,4,acs-ablation-13-r03
+RW_Direct,Sex=2,Educational attainment=21,61243,10.0,66000.0,True,92,24.86576211452484,612432,varying_delta,2,0.1,4,acs-ablation-13-r03
+RW_Direct,Sex=2,Educational attainment=21,61243,10.0,66000.0,True,97,25.00781998038292,612432,varying_delta,3,0.1,4,acs-ablation-13-r03
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",99869,10.0,66000.0,True,41,27.21082904189825,998698,varying_delta,1,0.1,5,acs-ablation-13-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",99869,10.0,66000.0,True,41,25.843719355762005,998698,varying_delta,2,0.1,5,acs-ablation-13-r04
+RW_Direct,With a disability=2,"Medicare, for people 65 and older, or people with certain disabilities=2",99869,10.0,66000.0,True,41,20.80150635540485,998698,varying_delta,3,0.1,5,acs-ablation-13-r04
+RW_Direct,With a disability=2,Public health coverage=2,99869,10.0,66000.0,True,56,35.66071867197752,998698,varying_delta,1,0.1,6,acs-ablation-13-r05
+RW_Direct,With a disability=2,Public health coverage=2,99869,10.0,66000.0,True,57,28.64668201655149,998698,varying_delta,2,0.1,6,acs-ablation-13-r05
+RW_Direct,With a disability=2,Public health coverage=2,99869,10.0,66000.0,True,56,24.262025140225887,998698,varying_delta,3,0.1,6,acs-ablation-13-r05
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,99869,10.0,66000.0,True,77,38.11232074350119,998698,varying_delta,1,0.1,7,acs-ablation-13-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,99869,10.0,66000.0,True,75,28.97360609471798,998698,varying_delta,2,0.1,7,acs-ablation-13-r06
+RW_Direct,With a disability=2,Insurance through a current or former employer or union=1,99869,10.0,66000.0,True,77,25.10664689540863,998698,varying_delta,3,0.1,7,acs-ablation-13-r06
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",61243,10.0,66000.0,True,41,18.591453976929188,612432,varying_delta,1,0.1,8,acs-ablation-13-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",61243,10.0,66000.0,True,41,17.012215301394463,612432,varying_delta,2,0.1,8,acs-ablation-13-r07
+RW_Direct,Sex=2,"Medicare, for people 65 and older, or people with certain disabilities=2",61243,10.0,66000.0,True,41,12.145181134343147,612432,varying_delta,3,0.1,8,acs-ablation-13-r07
+RW_Direct,With a disability=2,Private health insurance coverage=1,99869,10.0,66000.0,True,66,31.770275980234143,998698,varying_delta,1,0.1,9,acs-ablation-13-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,99869,10.0,66000.0,True,62,24.64846516400576,998698,varying_delta,2,0.1,9,acs-ablation-13-r08
+RW_Direct,With a disability=2,Private health insurance coverage=1,99869,10.0,66000.0,True,68,24.36661237478256,998698,varying_delta,3,0.1,9,acs-ablation-13-r08
+RW_Direct,Sex=2,Public health coverage=2,61243,10.0,66000.0,True,66,20.17307224869728,612432,varying_delta,1,0.1,10,acs-ablation-13-r09
+RW_Direct,Sex=2,Public health coverage=2,61243,10.0,66000.0,True,66,15.15988440066576,612432,varying_delta,2,0.1,10,acs-ablation-13-r09
+RW_Direct,Sex=2,Public health coverage=2,61243,10.0,66000.0,True,64,15.0760255753994,612432,varying_delta,3,0.1,10,acs-ablation-13-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.1,False,9,3.808113962411881,963,varying_epsilon,1,0.1,1,german-ablation-00-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.1,False,11,2.29601339250803,963,varying_epsilon,2,0.1,1,german-ablation-00-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.1,False,9,2.334799200296402,963,varying_epsilon,3,0.1,1,german-ablation-00-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.1,False,9,3.628277391195297,845,varying_epsilon,1,0.1,2,german-ablation-00-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.1,False,1,3.034354940056801,845,varying_epsilon,2,0.1,2,german-ablation-00-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.1,False,9,3.622864350676537,845,varying_epsilon,3,0.1,2,german-ablation-00-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.1,False,1,3.325270995497704,690,varying_epsilon,1,0.1,3,german-ablation-00-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.1,False,9,3.62337039411068,690,varying_epsilon,2,0.1,3,german-ablation-00-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.1,False,1,2.80886772274971,690,varying_epsilon,3,0.1,3,german-ablation-00-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.1,False,9,2.37161822617054,548,varying_epsilon,1,0.1,4,german-ablation-00-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.1,False,9,3.1057436019182205,548,varying_epsilon,2,0.1,4,german-ablation-00-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.1,False,9,3.021900057792664,548,varying_epsilon,3,0.1,4,german-ablation-00-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.1,False,9,4.019669741392136,548,varying_epsilon,1,0.1,5,german-ablation-00-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.1,False,9,3.06103340536356,548,varying_epsilon,2,0.1,5,german-ablation-00-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.1,False,20,3.662944301962853,548,varying_epsilon,3,0.1,5,german-ablation-00-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.1,False,9,2.847038447856903,530,varying_epsilon,1,0.1,6,german-ablation-00-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.1,False,9,1.947212070226669,530,varying_epsilon,2,0.1,6,german-ablation-00-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.1,False,9,1.782379798591137,530,varying_epsilon,3,0.1,6,german-ablation-00-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.1,False,1,1.6876000985503197,754,varying_epsilon,1,0.1,7,german-ablation-00-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.1,False,9,1.8249665424227717,754,varying_epsilon,2,0.1,7,german-ablation-00-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.1,False,9,1.8763682916760445,754,varying_epsilon,3,0.1,7,german-ablation-00-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.1,False,9,2.982124961912632,690,varying_epsilon,1,0.1,8,german-ablation-00-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.1,False,9,3.1073961406946182,690,varying_epsilon,2,0.1,8,german-ablation-00-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.1,False,9,3.0071113854646683,690,varying_epsilon,3,0.1,8,german-ablation-00-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.1,False,9,3.683795846998692,963,varying_epsilon,1,0.1,9,german-ablation-00-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.1,False,9,4.035529114305973,963,varying_epsilon,2,0.1,9,german-ablation-00-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.1,False,9,3.648507758975029,963,varying_epsilon,3,0.1,9,german-ablation-00-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.1,False,1,2.176586240530014,530,varying_epsilon,1,0.1,10,german-ablation-00-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.1,False,1,2.657141111791134,530,varying_epsilon,2,0.1,10,german-ablation-00-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.1,False,9,2.8256660252809525,530,varying_epsilon,3,0.1,10,german-ablation-00-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.3,False,27,2.367619425058365,963,varying_epsilon,1,0.3,1,german-ablation-01-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.3,False,77,3.6463524475693694,963,varying_epsilon,2,0.3,1,german-ablation-01-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.3,False,162,9.25038793683052,963,varying_epsilon,3,0.3,1,german-ablation-01-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.3,False,36,3.976962700486183,845,varying_epsilon,1,0.3,2,german-ablation-01-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.3,False,9,3.038441106677056,845,varying_epsilon,2,0.3,2,german-ablation-01-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.3,False,9,2.9809971004724503,845,varying_epsilon,3,0.3,2,german-ablation-01-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.3,False,9,1.817337416112423,690,varying_epsilon,1,0.3,3,german-ablation-01-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.3,False,39,3.082968384027481,690,varying_epsilon,2,0.3,3,german-ablation-01-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.3,False,23,3.5975846871733665,690,varying_epsilon,3,0.3,3,german-ablation-01-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.3,False,1,2.6609957218170166,548,varying_epsilon,1,0.3,4,german-ablation-01-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.3,False,9,2.9713417291641235,548,varying_epsilon,2,0.3,4,german-ablation-01-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.3,False,1,2.6772691532969475,548,varying_epsilon,3,0.3,4,german-ablation-01-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.3,False,17,3.608202122151852,548,varying_epsilon,1,0.3,5,german-ablation-01-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.3,False,9,2.244643457233906,548,varying_epsilon,2,0.3,5,german-ablation-01-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.3,False,28,2.347257137298584,548,varying_epsilon,3,0.3,5,german-ablation-01-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.3,False,21,3.2808867022395134,530,varying_epsilon,1,0.3,6,german-ablation-01-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.3,False,9,2.806447312235832,530,varying_epsilon,2,0.3,6,german-ablation-01-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.3,False,9,2.8484933972358704,530,varying_epsilon,3,0.3,6,german-ablation-01-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.3,False,9,2.854837082326412,754,varying_epsilon,1,0.3,7,german-ablation-01-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.3,False,43,4.509724676609039,754,varying_epsilon,2,0.3,7,german-ablation-01-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.3,False,1,2.6661678180098534,754,varying_epsilon,3,0.3,7,german-ablation-01-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.3,False,9,2.7099147364497185,690,varying_epsilon,1,0.3,8,german-ablation-01-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.3,False,14,3.265143357217312,690,varying_epsilon,2,0.3,8,german-ablation-01-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.3,False,35,3.904693141579628,690,varying_epsilon,3,0.3,8,german-ablation-01-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.3,False,9,3.4768048524856567,963,varying_epsilon,1,0.3,9,german-ablation-01-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.3,False,17,3.7650089785456657,963,varying_epsilon,2,0.3,9,german-ablation-01-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.3,False,42,4.771191120147705,963,varying_epsilon,3,0.3,9,german-ablation-01-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.3,False,9,2.745804838836193,530,varying_epsilon,1,0.3,10,german-ablation-01-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.3,False,9,2.352015420794487,530,varying_epsilon,2,0.3,10,german-ablation-01-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.3,False,9,1.6367365941405296,530,varying_epsilon,3,0.3,10,german-ablation-01-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2598,91.72289389371872,963,varying_epsilon,1,0.5,1,german-ablation-02-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2557,91.9401992931962,963,varying_epsilon,2,0.5,1,german-ablation-02-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2576,100.54134642332792,963,varying_epsilon,3,0.5,1,german-ablation-02-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2563,100.63589849323034,845,varying_epsilon,1,0.5,2,german-ablation-02-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2907,96.85652201622725,845,varying_epsilon,2,0.5,2,german-ablation-02-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2649,90.25429471582174,845,varying_epsilon,3,0.5,2,german-ablation-02-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,85,6.455770216882229,690,varying_epsilon,1,0.5,3,german-ablation-02-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,301,14.912318252027037,690,varying_epsilon,2,0.5,3,german-ablation-02-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,75,5.56392739713192,690,varying_epsilon,3,0.5,3,german-ablation-02-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,28,3.609582766890526,548,varying_epsilon,1,0.5,4,german-ablation-02-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,51,4.429526768624783,548,varying_epsilon,2,0.5,4,german-ablation-02-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,51,4.699987694621086,548,varying_epsilon,3,0.5,4,german-ablation-02-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,13,3.024042196571827,548,varying_epsilon,1,0.5,5,german-ablation-02-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,47,4.693090297281742,548,varying_epsilon,2,0.5,5,german-ablation-02-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,1,2.6267367601394653,548,varying_epsilon,3,0.5,5,german-ablation-02-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,103,6.509241759777069,530,varying_epsilon,1,0.5,6,german-ablation-02-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,287,13.931089244782925,530,varying_epsilon,2,0.5,6,german-ablation-02-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,14,2.745683640241623,530,varying_epsilon,3,0.5,6,german-ablation-02-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,117,5.112291656434536,754,varying_epsilon,1,0.5,7,german-ablation-02-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,40,2.375565104186535,754,varying_epsilon,2,0.5,7,german-ablation-02-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,614,19.17512778937817,754,varying_epsilon,3,0.5,7,german-ablation-02-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,86,5.93813218921423,690,varying_epsilon,1,0.5,8,german-ablation-02-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,14,3.0266779512166977,690,varying_epsilon,2,0.5,8,german-ablation-02-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,289,10.8231430798769,690,varying_epsilon,3,0.5,8,german-ablation-02-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,58,4.943536080420017,963,varying_epsilon,1,0.5,9,german-ablation-02-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,119,7.228494867682457,963,varying_epsilon,2,0.5,9,german-ablation-02-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,44,4.370550222694874,963,varying_epsilon,3,0.5,9,german-ablation-02-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,129,7.584161855280399,530,varying_epsilon,1,0.5,10,german-ablation-02-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,52,4.2738539800047874,530,varying_epsilon,2,0.5,10,german-ablation-02-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,29,2.204333581030369,530,varying_epsilon,3,0.5,10,german-ablation-02-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.7,True,2594,92.75468027591704,963,varying_epsilon,1,0.7,1,german-ablation-03-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.7,True,2510,98.40577927231789,963,varying_epsilon,2,0.7,1,german-ablation-03-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.7,True,2534,91.02062503248452,963,varying_epsilon,3,0.7,1,german-ablation-03-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.7,True,2963,99.68582045286894,845,varying_epsilon,1,0.7,2,german-ablation-03-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.7,True,2885,110.2487351745367,845,varying_epsilon,2,0.7,2,german-ablation-03-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.7,True,2726,106.5120553523302,845,varying_epsilon,3,0.7,2,german-ablation-03-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.7,True,2183,79.70401635020971,690,varying_epsilon,1,0.7,3,german-ablation-03-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.7,True,2694,89.64335089176893,690,varying_epsilon,2,0.7,3,german-ablation-03-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.7,True,2567,81.93689096719027,690,varying_epsilon,3,0.7,3,german-ablation-03-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.7,True,2360,82.65342599153519,548,varying_epsilon,1,0.7,4,german-ablation-03-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.7,True,3225,102.21203685551882,548,varying_epsilon,2,0.7,4,german-ablation-03-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.7,True,1952,70.0370184853673,548,varying_epsilon,3,0.7,4,german-ablation-03-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.7,False,76,5.449402809143066,548,varying_epsilon,1,0.7,5,german-ablation-03-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.7,False,791,32.421854473650455,548,varying_epsilon,2,0.7,5,german-ablation-03-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.7,False,33,3.510174855589866,548,varying_epsilon,3,0.7,5,german-ablation-03-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.7,False,950,33.338816829025745,530,varying_epsilon,1,0.7,6,german-ablation-03-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.7,False,689,22.393803484737877,530,varying_epsilon,2,0.7,6,german-ablation-03-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.7,False,648,25.625673316419125,530,varying_epsilon,3,0.7,6,german-ablation-03-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.7,True,3391,115.5121379867196,754,varying_epsilon,1,0.7,7,german-ablation-03-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.7,True,3193,123.88743210583924,754,varying_epsilon,2,0.7,7,german-ablation-03-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.7,True,3101,119.45072165131567,754,varying_epsilon,3,0.7,7,german-ablation-03-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.7,False,1175,47.71068284660578,690,varying_epsilon,1,0.7,8,german-ablation-03-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.7,False,434,18.589066542685032,690,varying_epsilon,2,0.7,8,german-ablation-03-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.7,False,1157,46.2472884953022,690,varying_epsilon,3,0.7,8,german-ablation-03-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.7,True,2732,92.10536441206932,963,varying_epsilon,1,0.7,9,german-ablation-03-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.7,True,2735,91.33896381407976,963,varying_epsilon,2,0.7,9,german-ablation-03-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.7,True,2808,94.69978304207324,963,varying_epsilon,3,0.7,9,german-ablation-03-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.7,False,87,5.764008104801178,530,varying_epsilon,1,0.7,10,german-ablation-03-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.7,False,74,4.660216294229031,530,varying_epsilon,2,0.7,10,german-ablation-03-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.7,False,33,2.103956088423729,530,varying_epsilon,3,0.7,10,german-ablation-03-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.9,True,2726,92.963544331491,963,varying_epsilon,1,0.9,1,german-ablation-04-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.9,True,2599,99.99136020243168,963,varying_epsilon,2,0.9,1,german-ablation-04-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.9,True,2637,103.2339128255844,963,varying_epsilon,3,0.9,1,german-ablation-04-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.9,True,2933,103.75026313960552,845,varying_epsilon,1,0.9,2,german-ablation-04-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.9,True,2952,114.39198736846448,845,varying_epsilon,2,0.9,2,german-ablation-04-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.9,True,3033,109.69406162202358,845,varying_epsilon,3,0.9,2,german-ablation-04-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.9,True,2428,100.25259242206812,690,varying_epsilon,1,0.9,3,german-ablation-04-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.9,True,2629,108.02068735659122,690,varying_epsilon,2,0.9,3,german-ablation-04-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.9,True,2456,94.47574800252914,690,varying_epsilon,3,0.9,3,german-ablation-04-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.9,True,2833,90.26353146880864,548,varying_epsilon,1,0.9,4,german-ablation-04-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.9,True,3122,120.45363764464857,548,varying_epsilon,2,0.9,4,german-ablation-04-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.9,True,2669,106.40652093291284,548,varying_epsilon,3,0.9,4,german-ablation-04-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.9,False,1040,29.428759917616844,548,varying_epsilon,1,0.9,5,german-ablation-04-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.9,False,356,11.56472823023796,548,varying_epsilon,2,0.9,5,german-ablation-04-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.9,False,1217,41.90969639271498,548,varying_epsilon,3,0.9,5,german-ablation-04-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.9,True,3063,104.3352936655283,530,varying_epsilon,1,0.9,6,german-ablation-04-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.9,True,2991,105.70505787432194,530,varying_epsilon,2,0.9,6,german-ablation-04-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.9,True,2955,104.8730774000287,530,varying_epsilon,3,0.9,6,german-ablation-04-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.9,True,2782,81.50867616385221,754,varying_epsilon,1,0.9,7,german-ablation-04-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.9,True,3250,111.83864149451256,754,varying_epsilon,2,0.9,7,german-ablation-04-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.9,True,3318,113.8580780401826,754,varying_epsilon,3,0.9,7,german-ablation-04-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.9,True,2459,90.94426310807468,690,varying_epsilon,1,0.9,8,german-ablation-04-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.9,True,2654,101.92931468039752,690,varying_epsilon,2,0.9,8,german-ablation-04-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.9,True,2872,109.43833234906197,690,varying_epsilon,3,0.9,8,german-ablation-04-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.9,True,2712,105.11805202811956,963,varying_epsilon,1,0.9,9,german-ablation-04-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.9,True,2828,86.53758304566145,963,varying_epsilon,2,0.9,9,german-ablation-04-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.9,True,2674,90.41943480074406,963,varying_epsilon,3,0.9,9,german-ablation-04-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.9,False,48,3.919949866831303,530,varying_epsilon,1,0.9,10,german-ablation-04-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.9,False,149,7.708032809197903,530,varying_epsilon,2,0.9,10,german-ablation-04-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.9,False,551,23.03144186735153,530,varying_epsilon,3,0.9,10,german-ablation-04-r09
+RW_Direct,foreign_worker=yes,status=no checking account,9,1.0,0.5,False,17,3.500814251601696,963,varying_delta,1,0.01,1,german-ablation-10-r00
+RW_Direct,foreign_worker=yes,status=no checking account,9,1.0,0.5,False,32,4.031267657876015,963,varying_delta,2,0.01,1,german-ablation-10-r00
+RW_Direct,foreign_worker=yes,status=no checking account,9,1.0,0.5,False,16,3.318054512143135,963,varying_delta,3,0.01,1,german-ablation-10-r00
+RW_Direct,people_liable=1,status=no checking account,8,1.0,0.5,False,25,3.56162991374731,845,varying_delta,1,0.01,2,german-ablation-10-r01
+RW_Direct,people_liable=1,status=no checking account,8,1.0,0.5,False,9,3.110775403678417,845,varying_delta,2,0.01,2,german-ablation-10-r01
+RW_Direct,people_liable=1,status=no checking account,8,1.0,0.5,False,35,3.610247023403645,845,varying_delta,3,0.01,2,german-ablation-10-r01
+RW_Direct,gender=male,status=no checking account,6,1.0,0.5,False,17,3.3653087988495827,690,varying_delta,1,0.01,3,german-ablation-10-r02
+RW_Direct,gender=male,status=no checking account,6,1.0,0.5,False,17,3.185921311378479,690,varying_delta,2,0.01,3,german-ablation-10-r02
+RW_Direct,gender=male,status=no checking account,6,1.0,0.5,False,1,2.864971950650215,690,varying_delta,3,0.01,3,german-ablation-10-r02
+RW_Direct,personal_status=single,status=no checking account,5,1.0,0.5,False,133,4.659487955272198,548,varying_delta,1,0.01,4,german-ablation-10-r03
+RW_Direct,personal_status=single,status=no checking account,5,1.0,0.5,False,26,3.1130756959319115,548,varying_delta,2,0.01,4,german-ablation-10-r03
+RW_Direct,personal_status=single,status=no checking account,5,1.0,0.5,False,9,3.019027084112168,548,varying_delta,3,0.01,4,german-ablation-10-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,5,1.0,0.5,False,9,2.9923009127378464,548,varying_delta,1,0.01,5,german-ablation-10-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,5,1.0,0.5,False,17,3.139354020357132,548,varying_delta,2,0.01,5,german-ablation-10-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,5,1.0,0.5,False,9,2.99741443246603,548,varying_delta,3,0.01,5,german-ablation-10-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,5,1.0,0.5,False,1,2.584920272231102,530,varying_delta,1,0.01,6,german-ablation-10-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,5,1.0,0.5,False,1,2.581392250955105,530,varying_delta,2,0.01,6,german-ablation-10-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,5,1.0,0.5,False,1,2.56741102039814,530,varying_delta,3,0.01,6,german-ablation-10-r05
+RW_Direct,amount=0,status=no checking account,7,1.0,0.5,False,17,3.2110006511211395,754,varying_delta,1,0.01,7,german-ablation-10-r06
+RW_Direct,amount=0,status=no checking account,7,1.0,0.5,False,9,3.095622554421425,754,varying_delta,2,0.01,7,german-ablation-10-r06
+RW_Direct,amount=0,status=no checking account,7,1.0,0.5,False,9,2.992844209074974,754,varying_delta,3,0.01,7,german-ablation-10-r06
+RW_Direct,gender=male,savings=unknown/no savings account,6,1.0,0.5,False,17,3.230805106461048,690,varying_delta,1,0.01,8,german-ablation-10-r07
+RW_Direct,gender=male,savings=unknown/no savings account,6,1.0,0.5,False,9,3.132217474281788,690,varying_delta,2,0.01,8,german-ablation-10-r07
+RW_Direct,gender=male,savings=unknown/no savings account,6,1.0,0.5,False,9,3.0867476016283035,690,varying_delta,3,0.01,8,german-ablation-10-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,9,1.0,0.5,False,25,2.7348191514611244,963,varying_delta,1,0.01,9,german-ablation-10-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,9,1.0,0.5,False,17,2.118937119841576,963,varying_delta,2,0.01,9,german-ablation-10-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,9,1.0,0.5,False,17,2.345135293900966,963,varying_delta,3,0.01,9,german-ablation-10-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,5,1.0,0.5,False,9,2.8755902722477917,530,varying_delta,1,0.01,10,german-ablation-10-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,5,1.0,0.5,False,1,2.604138322174549,530,varying_delta,2,0.01,10,german-ablation-10-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,5,1.0,0.5,False,9,2.7128635346889496,530,varying_delta,3,0.01,10,german-ablation-10-r09
+RW_Direct,foreign_worker=yes,status=no checking account,19,2.0,0.5,False,9,3.086658701300621,963,varying_delta,1,0.02,1,german-ablation-11-r00
+RW_Direct,foreign_worker=yes,status=no checking account,19,2.0,0.5,False,16,3.341977059841156,963,varying_delta,2,0.02,1,german-ablation-11-r00
+RW_Direct,foreign_worker=yes,status=no checking account,19,2.0,0.5,False,13,3.23646879196167,963,varying_delta,3,0.02,1,german-ablation-11-r00
+RW_Direct,people_liable=1,status=no checking account,16,2.0,0.5,False,69,5.4130731746554375,845,varying_delta,1,0.02,2,german-ablation-11-r01
+RW_Direct,people_liable=1,status=no checking account,16,2.0,0.5,False,36,4.147117011249065,845,varying_delta,2,0.02,2,german-ablation-11-r01
+RW_Direct,people_liable=1,status=no checking account,16,2.0,0.5,False,17,3.5963989347219467,845,varying_delta,3,0.02,2,german-ablation-11-r01
+RW_Direct,gender=male,status=no checking account,13,2.0,0.5,False,9,3.083360731601715,690,varying_delta,1,0.02,3,german-ablation-11-r02
+RW_Direct,gender=male,status=no checking account,13,2.0,0.5,False,17,3.3785899579524994,690,varying_delta,2,0.02,3,german-ablation-11-r02
+RW_Direct,gender=male,status=no checking account,13,2.0,0.5,False,9,3.065311022102833,690,varying_delta,3,0.02,3,german-ablation-11-r02
+RW_Direct,personal_status=single,status=no checking account,10,2.0,0.5,False,1,2.7049555853009224,548,varying_delta,1,0.02,4,german-ablation-11-r03
+RW_Direct,personal_status=single,status=no checking account,10,2.0,0.5,False,16,3.249913029372692,548,varying_delta,2,0.02,4,german-ablation-11-r03
+RW_Direct,personal_status=single,status=no checking account,10,2.0,0.5,False,1,2.7215849682688718,548,varying_delta,3,0.02,4,german-ablation-11-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,10,2.0,0.5,False,17,3.378555603325367,548,varying_delta,1,0.02,5,german-ablation-11-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,10,2.0,0.5,False,9,3.0154388397932053,548,varying_delta,2,0.02,5,german-ablation-11-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,10,2.0,0.5,False,17,3.31136416643858,548,varying_delta,3,0.02,5,german-ablation-11-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,10,2.0,0.5,False,9,2.8867516294121742,530,varying_delta,1,0.02,6,german-ablation-11-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,10,2.0,0.5,False,1,2.573309972882271,530,varying_delta,2,0.02,6,german-ablation-11-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,10,2.0,0.5,False,9,2.8627008870244026,530,varying_delta,3,0.02,6,german-ablation-11-r05
+RW_Direct,amount=0,status=no checking account,15,2.0,0.5,False,9,3.0980568900704384,754,varying_delta,1,0.02,7,german-ablation-11-r06
+RW_Direct,amount=0,status=no checking account,15,2.0,0.5,False,47,4.5183819606900215,754,varying_delta,2,0.02,7,german-ablation-11-r06
+RW_Direct,amount=0,status=no checking account,15,2.0,0.5,False,33,3.9677577689290047,754,varying_delta,3,0.02,7,german-ablation-11-r06
+RW_Direct,gender=male,savings=unknown/no savings account,13,2.0,0.5,False,9,3.0230788066983223,690,varying_delta,1,0.02,8,german-ablation-11-r07
+RW_Direct,gender=male,savings=unknown/no savings account,13,2.0,0.5,False,13,3.1549746468663216,690,varying_delta,2,0.02,8,german-ablation-11-r07
+RW_Direct,gender=male,savings=unknown/no savings account,13,2.0,0.5,False,9,2.9935821294784546,690,varying_delta,3,0.02,8,german-ablation-11-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,19,2.0,0.5,False,47,4.473358929157257,963,varying_delta,1,0.02,9,german-ablation-11-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,19,2.0,0.5,False,21,3.511232189834118,963,varying_delta,2,0.02,9,german-ablation-11-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,19,2.0,0.5,False,9,3.069543719291687,963,varying_delta,3,0.02,9,german-ablation-11-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,10,2.0,0.5,False,1,1.5560804605484009,530,varying_delta,1,0.02,10,german-ablation-11-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,10,2.0,0.5,False,17,2.3510309159755707,530,varying_delta,2,0.02,10,german-ablation-11-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,10,2.0,0.5,False,1,1.521064966917038,530,varying_delta,3,0.02,10,german-ablation-11-r09
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2688,102.95273311436176,963,varying_delta,1,0.05,1,german-ablation-12-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2507,82.21857208013535,963,varying_delta,2,0.05,1,german-ablation-12-r00
+RW_Direct,foreign_worker=yes,status=no checking account,48,5.0,0.5,True,2525,96.87697537988424,963,varying_delta,3,0.05,1,german-ablation-12-r00
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2571,99.63561452180149,845,varying_delta,1,0.05,2,german-ablation-12-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2514,92.98904518038034,845,varying_delta,2,0.05,2,german-ablation-12-r01
+RW_Direct,people_liable=1,status=no checking account,42,5.0,0.5,True,2706,109.41821376234292,845,varying_delta,3,0.05,2,german-ablation-12-r01
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,378,16.208716467022896,690,varying_delta,1,0.05,3,german-ablation-12-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,156,7.945298783481121,690,varying_delta,2,0.05,3,german-ablation-12-r02
+RW_Direct,gender=male,status=no checking account,34,5.0,0.5,False,481,19.97266875207424,690,varying_delta,3,0.05,3,german-ablation-12-r02
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,69,4.829683892428875,548,varying_delta,1,0.05,4,german-ablation-12-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,68,4.7891679629683495,548,varying_delta,2,0.05,4,german-ablation-12-r03
+RW_Direct,personal_status=single,status=no checking account,27,5.0,0.5,False,5,2.5952892154455185,548,varying_delta,3,0.05,4,german-ablation-12-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,8,2.5822569876909256,548,varying_delta,1,0.05,5,german-ablation-12-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,24,3.1565600782632828,548,varying_delta,2,0.05,5,german-ablation-12-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,27,5.0,0.5,False,13,2.7565674632787704,548,varying_delta,3,0.05,5,german-ablation-12-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,9,2.524498648941517,530,varying_delta,1,0.05,6,german-ablation-12-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,9,2.506604664027691,530,varying_delta,2,0.05,6,german-ablation-12-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,26,5.0,0.5,False,14,2.693380020558834,530,varying_delta,3,0.05,6,german-ablation-12-r05
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,51,4.238028965890408,754,varying_delta,1,0.05,7,german-ablation-12-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,256,9.770171254873276,754,varying_delta,2,0.05,7,german-ablation-12-r06
+RW_Direct,amount=0,status=no checking account,37,5.0,0.5,False,438,11.435938127338886,754,varying_delta,3,0.05,7,german-ablation-12-r06
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,32,3.481821410357952,690,varying_delta,1,0.05,8,german-ablation-12-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,1,2.3470146358013158,690,varying_delta,2,0.05,8,german-ablation-12-r07
+RW_Direct,gender=male,savings=unknown/no savings account,34,5.0,0.5,False,32,3.4656512662768364,690,varying_delta,3,0.05,8,german-ablation-12-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,10,2.747746661305428,963,varying_delta,1,0.05,9,german-ablation-12-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,113,6.543177969753742,963,varying_delta,2,0.05,9,german-ablation-12-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,48,5.0,0.5,False,113,6.838558383285999,963,varying_delta,3,0.05,9,german-ablation-12-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,31,3.2563415318727493,530,varying_delta,1,0.05,10,german-ablation-12-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,42,3.673847146332264,530,varying_delta,2,0.05,10,german-ablation-12-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,26,5.0,0.5,False,9,2.421891748905182,530,varying_delta,3,0.05,10,german-ablation-12-r09
+RW_Direct,foreign_worker=yes,status=no checking account,96,10.0,0.5,True,1032,41.430346608161926,963,varying_delta,1,0.1,1,german-ablation-13-r00
+RW_Direct,foreign_worker=yes,status=no checking account,96,10.0,0.5,True,909,36.26784674078226,963,varying_delta,2,0.1,1,german-ablation-13-r00
+RW_Direct,foreign_worker=yes,status=no checking account,96,10.0,0.5,True,1104,35.69755194336176,963,varying_delta,3,0.1,1,german-ablation-13-r00
+RW_Direct,people_liable=1,status=no checking account,84,10.0,0.5,True,1166,39.63005509227514,845,varying_delta,1,0.1,2,german-ablation-13-r01
+RW_Direct,people_liable=1,status=no checking account,84,10.0,0.5,True,1263,49.85545257478952,845,varying_delta,2,0.1,2,german-ablation-13-r01
+RW_Direct,people_liable=1,status=no checking account,84,10.0,0.5,True,1159,44.19621716439724,845,varying_delta,3,0.1,2,german-ablation-13-r01
+RW_Direct,gender=male,status=no checking account,69,10.0,0.5,True,1371,53.51285224407911,690,varying_delta,1,0.1,3,german-ablation-13-r02
+RW_Direct,gender=male,status=no checking account,69,10.0,0.5,True,1257,49.68615019321442,690,varying_delta,2,0.1,3,german-ablation-13-r02
+RW_Direct,gender=male,status=no checking account,69,10.0,0.5,True,1390,43.28519339114428,690,varying_delta,3,0.1,3,german-ablation-13-r02
+RW_Direct,personal_status=single,status=no checking account,54,10.0,0.5,True,1511,55.79158165305853,548,varying_delta,1,0.1,4,german-ablation-13-r03
+RW_Direct,personal_status=single,status=no checking account,54,10.0,0.5,True,1425,42.01160630583763,548,varying_delta,2,0.1,4,german-ablation-13-r03
+RW_Direct,personal_status=single,status=no checking account,54,10.0,0.5,True,1619,37.88626951724291,548,varying_delta,3,0.1,4,german-ablation-13-r03
+RW_Direct,personal_status=single,savings=unknown/no savings account,54,10.0,0.5,True,1599,41.11326027661562,548,varying_delta,1,0.1,5,german-ablation-13-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,54,10.0,0.5,True,1620,58.37381307780743,548,varying_delta,2,0.1,5,german-ablation-13-r04
+RW_Direct,personal_status=single,savings=unknown/no savings account,54,10.0,0.5,True,1586,63.05734420567751,548,varying_delta,3,0.1,5,german-ablation-13-r04
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,53,10.0,0.5,False,305,8.145749725401402,530,varying_delta,1,0.1,6,german-ablation-13-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,53,10.0,0.5,False,284,7.520259849727154,530,varying_delta,2,0.1,6,german-ablation-13-r05
+RW_Direct,credit_history=existing credits paid back duly till now,status=no checking account,53,10.0,0.5,False,824,19.97053807228804,530,varying_delta,3,0.1,6,german-ablation-13-r05
+RW_Direct,amount=0,status=no checking account,75,10.0,0.5,True,1335,53.25007256120443,754,varying_delta,1,0.1,7,german-ablation-13-r06
+RW_Direct,amount=0,status=no checking account,75,10.0,0.5,True,1407,55.83439847826958,754,varying_delta,2,0.1,7,german-ablation-13-r06
+RW_Direct,amount=0,status=no checking account,75,10.0,0.5,True,1388,38.69460316747427,754,varying_delta,3,0.1,7,german-ablation-13-r06
+RW_Direct,gender=male,savings=unknown/no savings account,69,10.0,0.5,True,1326,49.243439204990864,690,varying_delta,1,0.1,8,german-ablation-13-r07
+RW_Direct,gender=male,savings=unknown/no savings account,69,10.0,0.5,True,1244,35.85196612775326,690,varying_delta,2,0.1,8,german-ablation-13-r07
+RW_Direct,gender=male,savings=unknown/no savings account,69,10.0,0.5,True,1279,30.223701022565365,690,varying_delta,3,0.1,8,german-ablation-13-r07
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,96,10.0,0.5,True,1250,44.90507054328919,963,varying_delta,1,0.1,9,german-ablation-13-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,96,10.0,0.5,True,1300,44.06335334479809,963,varying_delta,2,0.1,9,german-ablation-13-r08
+RW_Direct,foreign_worker=yes,savings=unknown/no savings account,96,10.0,0.5,True,1189,46.2462941929698,963,varying_delta,3,0.1,9,german-ablation-13-r08
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,53,10.0,0.5,False,57,3.878788836300373,530,varying_delta,1,0.1,10,german-ablation-13-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,53,10.0,0.5,False,133,6.653748996555805,530,varying_delta,2,0.1,10,german-ablation-13-r09
+RW_Direct,credit_history=existing credits paid back duly till now,savings=unknown/no savings account,53,10.0,0.5,False,1396,52.96399401128292,530,varying_delta,3,0.1,10,german-ablation-13-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,20000.0,False,19,2.6096117347478867,35296,varying_epsilon,1,20000.0,1,so-ablation-00-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,20000.0,False,45,3.2860102429986,35296,varying_epsilon,2,20000.0,1,so-ablation-00-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,20000.0,False,61,5.210103124380112,35296,varying_epsilon,3,20000.0,1,so-ablation-00-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,20000.0,False,9,2.9660405591130257,35296,varying_epsilon,1,20000.0,2,so-ablation-00-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,20000.0,False,9,2.9606666788458824,35296,varying_epsilon,2,20000.0,2,so-ablation-00-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,20000.0,False,21,3.5006174072623253,35296,varying_epsilon,3,20000.0,2,so-ablation-00-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,20000.0,False,9,2.4056359380483627,31715,varying_epsilon,1,20000.0,3,so-ablation-00-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,20000.0,False,24,3.347253061830997,31715,varying_epsilon,2,20000.0,3,so-ablation-00-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,20000.0,False,1,1.908940628170967,31715,varying_epsilon,3,20000.0,3,so-ablation-00-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,20000.0,False,1,2.4244394451379776,31715,varying_epsilon,1,20000.0,4,so-ablation-00-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,20000.0,False,39,4.29585612565279,31715,varying_epsilon,2,20000.0,4,so-ablation-00-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,20000.0,False,18,3.1122768595814705,31715,varying_epsilon,3,20000.0,4,so-ablation-00-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,20000.0,False,21,2.853547252714634,35296,varying_epsilon,1,20000.0,5,so-ablation-00-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,20000.0,False,1,1.1548548564314842,35296,varying_epsilon,2,20000.0,5,so-ablation-00-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,20000.0,False,1,1.1627165004611015,35296,varying_epsilon,3,20000.0,5,so-ablation-00-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,20000.0,False,49,4.94211108982563,29496,varying_epsilon,1,20000.0,6,so-ablation-00-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,20000.0,False,9,3.381037756800652,29496,varying_epsilon,2,20000.0,6,so-ablation-00-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,20000.0,False,39,4.676972806453705,29496,varying_epsilon,3,20000.0,6,so-ablation-00-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,20000.0,False,1,1.39133008569479,35112,varying_epsilon,1,20000.0,7,so-ablation-00-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,20000.0,False,30,2.469950146973133,35112,varying_epsilon,2,20000.0,7,so-ablation-00-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,20000.0,False,21,2.397460579872132,35112,varying_epsilon,3,20000.0,7,so-ablation-00-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,20000.0,False,45,4.965030759572983,29496,varying_epsilon,1,20000.0,8,so-ablation-00-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,20000.0,False,19,2.8991997092962265,29496,varying_epsilon,2,20000.0,8,so-ablation-00-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,20000.0,False,33,3.855408892035484,29496,varying_epsilon,3,20000.0,8,so-ablation-00-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,20000.0,False,1,3.1308843716979027,29496,varying_epsilon,1,20000.0,9,so-ablation-00-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,20000.0,False,16,3.777929984033108,29496,varying_epsilon,2,20000.0,9,so-ablation-00-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,20000.0,False,1,3.099116802215576,29496,varying_epsilon,3,20000.0,9,so-ablation-00-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,20000.0,False,31,4.872790262103081,35112,varying_epsilon,1,20000.0,10,so-ablation-00-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,20000.0,False,9,3.775488667190075,35112,varying_epsilon,2,20000.0,10,so-ablation-00-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,20000.0,False,6,3.61039574444294,35112,varying_epsilon,3,20000.0,10,so-ablation-00-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,30000.0,False,268,13.24766281992197,35296,varying_epsilon,1,30000.0,1,so-ablation-01-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,30000.0,False,65,6.747606843709946,35296,varying_epsilon,2,30000.0,1,so-ablation-01-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,30000.0,False,84,5.565229453146458,35296,varying_epsilon,3,30000.0,1,so-ablation-01-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,30000.0,False,60,5.568302884697914,35296,varying_epsilon,1,30000.0,2,so-ablation-01-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,30000.0,False,39,4.104198679327965,35296,varying_epsilon,2,30000.0,2,so-ablation-01-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,30000.0,False,128,8.741504721343517,35296,varying_epsilon,3,30000.0,2,so-ablation-01-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,30000.0,False,9,2.483515925705433,31715,varying_epsilon,1,30000.0,3,so-ablation-01-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,30000.0,False,17,2.981891453266144,31715,varying_epsilon,2,30000.0,3,so-ablation-01-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,30000.0,False,14,2.8311547935009003,31715,varying_epsilon,3,30000.0,3,so-ablation-01-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,30000.0,False,126,8.613365277647972,31715,varying_epsilon,1,30000.0,4,so-ablation-01-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,30000.0,False,25,3.6280413046479225,31715,varying_epsilon,2,30000.0,4,so-ablation-01-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,30000.0,False,196,7.840130120515823,31715,varying_epsilon,3,30000.0,4,so-ablation-01-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,30000.0,True,29,3.872789509594441,35296,varying_epsilon,1,30000.0,5,so-ablation-01-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,30000.0,True,35,4.3942907601594925,35296,varying_epsilon,2,30000.0,5,so-ablation-01-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,30000.0,True,35,4.374385230243206,35296,varying_epsilon,3,30000.0,5,so-ablation-01-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,30000.0,False,60,5.801540330052376,29496,varying_epsilon,1,30000.0,6,so-ablation-01-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,30000.0,False,14,3.799316808581352,29496,varying_epsilon,2,30000.0,6,so-ablation-01-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,30000.0,False,62,4.308427065610886,29496,varying_epsilon,3,30000.0,6,so-ablation-01-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,30000.0,False,21,3.08942299336195,35112,varying_epsilon,1,30000.0,7,so-ablation-01-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,30000.0,False,41,4.17609428614378,35112,varying_epsilon,2,30000.0,7,so-ablation-01-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,30000.0,False,9,2.557815492153168,35112,varying_epsilon,3,30000.0,7,so-ablation-01-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,30000.0,True,1354,61.606249906122684,29496,varying_epsilon,1,30000.0,8,so-ablation-01-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,30000.0,True,1512,67.68025026470423,29496,varying_epsilon,2,30000.0,8,so-ablation-01-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,30000.0,True,1489,59.83768647909165,29496,varying_epsilon,3,30000.0,8,so-ablation-01-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,30000.0,False,29,4.465938054025173,29496,varying_epsilon,1,30000.0,9,so-ablation-01-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,30000.0,False,17,3.8740087673068047,29496,varying_epsilon,2,30000.0,9,so-ablation-01-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,30000.0,False,25,4.213322691619396,29496,varying_epsilon,3,30000.0,9,so-ablation-01-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,30000.0,False,305,17.159539945423603,35112,varying_epsilon,1,30000.0,10,so-ablation-01-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,30000.0,False,143,9.688953079283236,35112,varying_epsilon,2,30000.0,10,so-ablation-01-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,30000.0,False,59,5.97299849241972,35112,varying_epsilon,3,30000.0,10,so-ablation-01-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,40000.0,False,1213,51.610062561929226,35296,varying_epsilon,1,40000.0,1,so-ablation-02-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,40000.0,False,135,9.350628934800625,35296,varying_epsilon,2,40000.0,1,so-ablation-02-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,40000.0,False,17,2.5946416780352592,35296,varying_epsilon,3,40000.0,1,so-ablation-02-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,40000.0,True,988,54.422928631305695,35296,varying_epsilon,1,40000.0,2,so-ablation-02-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,40000.0,True,896,47.40047612041235,35296,varying_epsilon,2,40000.0,2,so-ablation-02-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,40000.0,True,971,51.975226521492,35296,varying_epsilon,3,40000.0,2,so-ablation-02-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,40000.0,False,34,3.8304483890533447,31715,varying_epsilon,1,40000.0,3,so-ablation-02-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,40000.0,False,77,6.334872715175152,31715,varying_epsilon,2,40000.0,3,so-ablation-02-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,40000.0,False,27,3.461700521409512,31715,varying_epsilon,3,40000.0,3,so-ablation-02-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,40000.0,False,584,31.267720207571983,31715,varying_epsilon,1,40000.0,4,so-ablation-02-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,40000.0,False,305,17.6272199600935,31715,varying_epsilon,2,40000.0,4,so-ablation-02-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,40000.0,False,535,30.10157049447298,31715,varying_epsilon,3,40000.0,4,so-ablation-02-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,40000.0,True,35,2.9516793936491013,35296,varying_epsilon,1,40000.0,5,so-ablation-02-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,40000.0,True,35,2.890257053077221,35296,varying_epsilon,2,40000.0,5,so-ablation-02-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,40000.0,True,35,3.400700978934765,35296,varying_epsilon,3,40000.0,5,so-ablation-02-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,40000.0,False,16,3.909791976213455,29496,varying_epsilon,1,40000.0,6,so-ablation-02-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,40000.0,False,48,5.330857656896114,29496,varying_epsilon,2,40000.0,6,so-ablation-02-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,40000.0,False,54,5.520669750869274,29496,varying_epsilon,3,40000.0,6,so-ablation-02-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,40000.0,False,51,4.941958747804165,35112,varying_epsilon,1,40000.0,7,so-ablation-02-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,40000.0,False,15,2.79025861620903,35112,varying_epsilon,2,40000.0,7,so-ablation-02-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,40000.0,False,59,5.0542440339922905,35112,varying_epsilon,3,40000.0,7,so-ablation-02-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,40000.0,True,1985,88.83827466517687,29496,varying_epsilon,1,40000.0,8,so-ablation-02-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,40000.0,True,1750,76.96389519423246,29496,varying_epsilon,2,40000.0,8,so-ablation-02-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,40000.0,True,1582,71.78858882933855,29496,varying_epsilon,3,40000.0,8,so-ablation-02-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,40000.0,False,154,9.5551171079278,29496,varying_epsilon,1,40000.0,9,so-ablation-02-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,40000.0,False,19,4.269784763455391,29496,varying_epsilon,2,40000.0,9,so-ablation-02-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,40000.0,False,169,11.151186786592008,29496,varying_epsilon,3,40000.0,9,so-ablation-02-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,40000.0,True,1638,72.46752218157053,35112,varying_epsilon,1,40000.0,10,so-ablation-02-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,40000.0,True,1864,58.87012772262096,35112,varying_epsilon,2,40000.0,10,so-ablation-02-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,40000.0,True,1233,48.23290619254112,35112,varying_epsilon,3,40000.0,10,so-ablation-02-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,50000.0,False,134,9.393631674349308,35296,varying_epsilon,1,50000.0,1,so-ablation-03-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,50000.0,False,274,15.819880530238152,35296,varying_epsilon,2,50000.0,1,so-ablation-03-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,50000.0,False,61,5.992866173386574,35296,varying_epsilon,3,50000.0,1,so-ablation-03-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,50000.0,True,978,55.09801934659481,35296,varying_epsilon,1,50000.0,2,so-ablation-03-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,50000.0,True,1034,49.3355814665556,35296,varying_epsilon,2,50000.0,2,so-ablation-03-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,50000.0,True,1008,46.19136703759432,35296,varying_epsilon,3,50000.0,2,so-ablation-03-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,50000.0,True,390,23.19145891070366,31715,varying_epsilon,1,50000.0,3,so-ablation-03-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,50000.0,True,412,26.13557344675064,31715,varying_epsilon,2,50000.0,3,so-ablation-03-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,50000.0,True,389,24.219261087477207,31715,varying_epsilon,3,50000.0,3,so-ablation-03-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,50000.0,True,1125,57.70349430292845,31715,varying_epsilon,1,50000.0,4,so-ablation-03-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,50000.0,True,1104,58.31734461337328,31715,varying_epsilon,2,50000.0,4,so-ablation-03-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,50000.0,True,867,46.05742286890745,31715,varying_epsilon,3,50000.0,4,so-ablation-03-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,50000.0,True,35,4.635599337518215,35296,varying_epsilon,1,50000.0,5,so-ablation-03-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,50000.0,True,35,4.547574132680893,35296,varying_epsilon,2,50000.0,5,so-ablation-03-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,50000.0,True,35,4.5054736956954,35296,varying_epsilon,3,50000.0,5,so-ablation-03-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,50000.0,False,23,4.1673810333013535,29496,varying_epsilon,1,50000.0,6,so-ablation-03-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,50000.0,False,73,5.913811095058918,29496,varying_epsilon,2,50000.0,6,so-ablation-03-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,50000.0,False,67,5.863784089684486,29496,varying_epsilon,3,50000.0,6,so-ablation-03-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,50000.0,True,416,19.32575698941946,35112,varying_epsilon,1,50000.0,7,so-ablation-03-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,50000.0,True,445,27.11001349240541,35112,varying_epsilon,2,50000.0,7,so-ablation-03-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,50000.0,True,401,24.48330247402191,35112,varying_epsilon,3,50000.0,7,so-ablation-03-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,50000.0,True,1671,71.00240969657898,29496,varying_epsilon,1,50000.0,8,so-ablation-03-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,50000.0,True,1672,74.34305907785892,29496,varying_epsilon,2,50000.0,8,so-ablation-03-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,50000.0,True,1865,86.16702142357826,29496,varying_epsilon,3,50000.0,8,so-ablation-03-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,50000.0,True,1966,86.27251314371824,29496,varying_epsilon,1,50000.0,9,so-ablation-03-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,50000.0,True,2223,97.50561793148518,29496,varying_epsilon,2,50000.0,9,so-ablation-03-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,50000.0,True,1958,86.68012867867947,29496,varying_epsilon,3,50000.0,9,so-ablation-03-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,50000.0,True,1934,92.01788628846408,35112,varying_epsilon,1,50000.0,10,so-ablation-03-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,50000.0,True,1720,77.27802876383066,35112,varying_epsilon,2,50000.0,10,so-ablation-03-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,50000.0,True,1667,79.8262841552496,35112,varying_epsilon,3,50000.0,10,so-ablation-03-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,75000.0,True,1995,91.88351069390774,35296,varying_epsilon,1,75000.0,1,so-ablation-04-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,75000.0,True,2010,91.96490275114776,35296,varying_epsilon,2,75000.0,1,so-ablation-04-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,75000.0,True,2342,106.77768360078336,35296,varying_epsilon,3,75000.0,1,so-ablation-04-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,75000.0,True,1155,62.39294471591711,35296,varying_epsilon,1,75000.0,2,so-ablation-04-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,75000.0,True,1122,58.2609241232276,35296,varying_epsilon,2,75000.0,2,so-ablation-04-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,75000.0,True,1069,58.82167709618807,35296,varying_epsilon,3,75000.0,2,so-ablation-04-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,75000.0,True,431,27.236513502895832,31715,varying_epsilon,1,75000.0,3,so-ablation-04-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,75000.0,True,377,24.59355878084898,31715,varying_epsilon,2,75000.0,3,so-ablation-04-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,75000.0,True,377,24.131324410438538,31715,varying_epsilon,3,75000.0,3,so-ablation-04-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,75000.0,True,954,37.19313786178827,31715,varying_epsilon,1,75000.0,4,so-ablation-04-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,75000.0,True,1120,55.98075748980045,31715,varying_epsilon,2,75000.0,4,so-ablation-04-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,75000.0,True,1053,54.67814312130213,31715,varying_epsilon,3,75000.0,4,so-ablation-04-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,75000.0,True,35,4.388243794441223,35296,varying_epsilon,1,75000.0,5,so-ablation-04-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,75000.0,True,35,4.381349012255669,35296,varying_epsilon,2,75000.0,5,so-ablation-04-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,75000.0,True,35,4.396308109164238,35296,varying_epsilon,3,75000.0,5,so-ablation-04-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,75000.0,True,2578,85.87884817272425,29496,varying_epsilon,1,75000.0,6,so-ablation-04-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,75000.0,True,2364,101.40524861961605,29496,varying_epsilon,2,75000.0,6,so-ablation-04-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,75000.0,True,2827,125.31013095378876,29496,varying_epsilon,3,75000.0,6,so-ablation-04-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,75000.0,True,422,25.65532261878252,35112,varying_epsilon,1,75000.0,7,so-ablation-04-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,75000.0,True,504,30.025704585015774,35112,varying_epsilon,2,75000.0,7,so-ablation-04-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,75000.0,True,457,27.45632819086313,35112,varying_epsilon,3,75000.0,7,so-ablation-04-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,75000.0,True,1996,92.46783310174942,29496,varying_epsilon,1,75000.0,8,so-ablation-04-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,75000.0,True,1812,81.55075363069773,29496,varying_epsilon,2,75000.0,8,so-ablation-04-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,75000.0,True,2070,94.90055233985186,29496,varying_epsilon,3,75000.0,8,so-ablation-04-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,75000.0,True,2763,108.84001483768223,29496,varying_epsilon,1,75000.0,9,so-ablation-04-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,75000.0,True,2236,97.12154684215784,29496,varying_epsilon,2,75000.0,9,so-ablation-04-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,75000.0,True,2003,65.10334320366383,29496,varying_epsilon,3,75000.0,9,so-ablation-04-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,75000.0,True,1616,77.08634942770004,35112,varying_epsilon,1,75000.0,10,so-ablation-04-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,75000.0,True,1557,65.10709012299776,35112,varying_epsilon,2,75000.0,10,so-ablation-04-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,75000.0,True,2176,100.76920047402382,35112,varying_epsilon,3,75000.0,10,so-ablation-04-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",352,1.0,150000.0,True,6839,258.3005877882242,35296,varying_delta,1,0.01,1,so-ablation-10-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",352,1.0,150000.0,True,6220,245.292800180614,35296,varying_delta,2,0.01,1,so-ablation-10-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",352,1.0,150000.0,True,6111,245.6018442362547,35296,varying_delta,3,0.01,1,so-ablation-10-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,352,1.0,150000.0,True,2871,111.26936711370944,35296,varying_delta,1,0.01,2,so-ablation-10-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,352,1.0,150000.0,True,2907,124.59731291234492,35296,varying_delta,2,0.01,2,so-ablation-10-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,352,1.0,150000.0,True,3323,115.46198651194572,35296,varying_delta,3,0.01,2,so-ablation-10-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,317,1.0,150000.0,True,2172,90.00199282169342,31715,varying_delta,1,0.01,3,so-ablation-10-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,317,1.0,150000.0,True,1938,71.49467987567186,31715,varying_delta,2,0.01,3,so-ablation-10-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,317,1.0,150000.0,True,2017,79.39318911731243,31715,varying_delta,3,0.01,3,so-ablation-10-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,317,1.0,150000.0,False,845,39.76515856385231,31715,varying_delta,1,0.01,4,so-ablation-10-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,317,1.0,150000.0,False,287,15.791003756225107,31715,varying_delta,2,0.01,4,so-ablation-10-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,317,1.0,150000.0,False,1605,70.6366411820054,31715,varying_delta,3,0.01,4,so-ablation-10-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",352,1.0,150000.0,True,866,35.835688546299934,35296,varying_delta,1,0.01,5,so-ablation-10-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",352,1.0,150000.0,True,829,28.9225402623415,35296,varying_delta,2,0.01,5,so-ablation-10-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",352,1.0,150000.0,True,781,36.57332929223776,35296,varying_delta,3,0.01,5,so-ablation-10-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",294,1.0,150000.0,False,326,17.994167767465115,29496,varying_delta,1,0.01,6,so-ablation-10-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",294,1.0,150000.0,False,1447,48.59573458880186,29496,varying_delta,2,0.01,6,so-ablation-10-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",294,1.0,150000.0,False,1097,40.89126294851303,29496,varying_delta,3,0.01,6,so-ablation-10-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",351,1.0,150000.0,False,147,9.975181102752686,35112,varying_delta,1,0.01,7,so-ablation-10-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",351,1.0,150000.0,False,792,36.92083815485239,35112,varying_delta,2,0.01,7,so-ablation-10-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",351,1.0,150000.0,False,359,18.72599823027849,35112,varying_delta,3,0.01,7,so-ablation-10-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,294,1.0,150000.0,True,5382,213.2344319969416,29496,varying_delta,1,0.01,8,so-ablation-10-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,294,1.0,150000.0,True,4653,189.56367284059525,29496,varying_delta,2,0.01,8,so-ablation-10-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,294,1.0,150000.0,True,6094,246.36125225573775,29496,varying_delta,3,0.01,8,so-ablation-10-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,294,1.0,150000.0,False,4514,183.69778984040025,29496,varying_delta,1,0.01,9,so-ablation-10-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,294,1.0,150000.0,False,1216,53.521212212741375,29496,varying_delta,2,0.01,9,so-ablation-10-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,294,1.0,150000.0,False,387,20.485391564667225,29496,varying_delta,3,0.01,9,so-ablation-10-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,351,1.0,150000.0,True,5238,214.0108013227582,35112,varying_delta,1,0.01,10,so-ablation-10-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,351,1.0,150000.0,True,5788,229.7914287894964,35112,varying_delta,2,0.01,10,so-ablation-10-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,351,1.0,150000.0,True,4637,175.93176121264696,35112,varying_delta,3,0.01,10,so-ablation-10-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",705,2.0,150000.0,True,3626,153.68769995123148,35296,varying_delta,1,0.02,1,so-ablation-11-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",705,2.0,150000.0,True,4414,179.0508254095912,35296,varying_delta,2,0.02,1,so-ablation-11-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",705,2.0,150000.0,True,4104,163.05735061317682,35296,varying_delta,3,0.02,1,so-ablation-11-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,705,2.0,150000.0,True,2787,111.53938187658788,35296,varying_delta,1,0.02,2,so-ablation-11-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,705,2.0,150000.0,True,2261,101.07632517069578,35296,varying_delta,2,0.02,2,so-ablation-11-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,705,2.0,150000.0,True,2439,109.4116116091609,35296,varying_delta,3,0.02,2,so-ablation-11-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,634,2.0,150000.0,True,1592,75.9883462190628,31715,varying_delta,1,0.02,3,so-ablation-11-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,634,2.0,150000.0,True,1446,68.37107925862074,31715,varying_delta,2,0.02,3,so-ablation-11-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,634,2.0,150000.0,True,1388,66.03407973051071,31715,varying_delta,3,0.02,3,so-ablation-11-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,634,2.0,150000.0,True,1708,79.34071123600006,31715,varying_delta,1,0.02,4,so-ablation-11-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,634,2.0,150000.0,True,1676,68.25292004644871,31715,varying_delta,2,0.02,4,so-ablation-11-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,634,2.0,150000.0,True,2091,94.11276776343584,31715,varying_delta,3,0.02,4,so-ablation-11-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",705,2.0,150000.0,True,337,22.83537319302559,35296,varying_delta,1,0.02,5,so-ablation-11-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",705,2.0,150000.0,True,364,23.883601635694504,35296,varying_delta,2,0.02,5,so-ablation-11-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",705,2.0,150000.0,True,353,23.167817518115044,35296,varying_delta,3,0.02,5,so-ablation-11-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",589,2.0,150000.0,False,2761,114.48915049433708,29496,varying_delta,1,0.02,6,so-ablation-11-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",589,2.0,150000.0,False,2175,82.0209730938077,29496,varying_delta,2,0.02,6,so-ablation-11-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",589,2.0,150000.0,False,2912,115.19009365141392,29496,varying_delta,3,0.02,6,so-ablation-11-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",702,2.0,150000.0,True,1142,49.91882625222206,35112,varying_delta,1,0.02,7,so-ablation-11-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",702,2.0,150000.0,True,1481,74.8527302518487,35112,varying_delta,2,0.02,7,so-ablation-11-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",702,2.0,150000.0,True,1309,66.25814044475555,35112,varying_delta,3,0.02,7,so-ablation-11-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,589,2.0,150000.0,True,3544,145.59193117916584,29496,varying_delta,1,0.02,8,so-ablation-11-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,589,2.0,150000.0,True,3696,149.2004486322403,29496,varying_delta,2,0.02,8,so-ablation-11-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,589,2.0,150000.0,True,4053,163.98372408002615,29496,varying_delta,3,0.02,8,so-ablation-11-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,589,2.0,150000.0,True,4843,142.36030093580484,29496,varying_delta,1,0.02,9,so-ablation-11-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,589,2.0,150000.0,True,3086,100.13971036672592,29496,varying_delta,2,0.02,9,so-ablation-11-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,589,2.0,150000.0,True,4103,174.5656818896532,29496,varying_delta,3,0.02,9,so-ablation-11-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,702,2.0,150000.0,True,4538,172.47632460296154,35112,varying_delta,1,0.02,10,so-ablation-11-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,702,2.0,150000.0,True,3893,143.17821998894215,35112,varying_delta,2,0.02,10,so-ablation-11-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,702,2.0,150000.0,True,3592,149.90814458578825,35112,varying_delta,3,0.02,10,so-ablation-11-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,150000.0,True,2545,116.9768561720848,35296,varying_delta,1,0.05,1,so-ablation-12-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,150000.0,True,2549,107.20642094314098,35296,varying_delta,2,0.05,1,so-ablation-12-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",1764,5.0,150000.0,True,2128,97.90270396322012,35296,varying_delta,3,0.05,1,so-ablation-12-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,150000.0,True,1228,62.56976676732302,35296,varying_delta,1,0.05,2,so-ablation-12-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,150000.0,True,1069,57.856833569705486,35296,varying_delta,2,0.05,2,so-ablation-12-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,1764,5.0,150000.0,True,1067,53.77093569934368,35296,varying_delta,3,0.05,2,so-ablation-12-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,150000.0,True,444,27.160403333604336,31715,varying_delta,1,0.05,3,so-ablation-12-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,150000.0,True,453,27.539537958800796,31715,varying_delta,2,0.05,3,so-ablation-12-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,1585,5.0,150000.0,True,455,27.51223799586296,31715,varying_delta,3,0.05,3,so-ablation-12-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,150000.0,True,1215,62.67202896624804,31715,varying_delta,1,0.05,4,so-ablation-12-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,150000.0,True,1148,55.42983651906252,31715,varying_delta,2,0.05,4,so-ablation-12-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,1585,5.0,150000.0,True,1181,60.27429213374853,31715,varying_delta,3,0.05,4,so-ablation-12-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,150000.0,True,35,4.442652702331543,35296,varying_delta,1,0.05,5,so-ablation-12-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,150000.0,True,35,4.325853228569031,35296,varying_delta,2,0.05,5,so-ablation-12-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",1764,5.0,150000.0,True,35,4.308578625321388,35296,varying_delta,3,0.05,5,so-ablation-12-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,150000.0,True,3415,146.87481717020273,29496,varying_delta,1,0.05,6,so-ablation-12-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,150000.0,True,2947,133.1347430050373,29496,varying_delta,2,0.05,6,so-ablation-12-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",1474,5.0,150000.0,True,3338,141.59051244705915,29496,varying_delta,3,0.05,6,so-ablation-12-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,150000.0,True,470,28.11216629296541,35112,varying_delta,1,0.05,7,so-ablation-12-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,150000.0,True,429,26.0523541495204,35112,varying_delta,2,0.05,7,so-ablation-12-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",1755,5.0,150000.0,True,473,28.286288797855377,35112,varying_delta,3,0.05,7,so-ablation-12-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,150000.0,True,2128,102.53993999958038,29496,varying_delta,1,0.05,8,so-ablation-12-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,150000.0,True,2145,94.81016424298286,29496,varying_delta,2,0.05,8,so-ablation-12-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,1474,5.0,150000.0,True,2096,91.16240882873537,29496,varying_delta,3,0.05,8,so-ablation-12-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,150000.0,True,2318,104.59763618558644,29496,varying_delta,1,0.05,9,so-ablation-12-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,150000.0,True,2386,105.86742044985294,29496,varying_delta,2,0.05,9,so-ablation-12-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,1474,5.0,150000.0,True,2402,113.13361546397208,29496,varying_delta,3,0.05,9,so-ablation-12-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,150000.0,True,2039,94.3218983411789,35112,varying_delta,1,0.05,10,so-ablation-12-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,150000.0,True,2234,87.07679417729378,35112,varying_delta,2,0.05,10,so-ablation-12-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,1755,5.0,150000.0,True,2085,74.94733440130949,35112,varying_delta,3,0.05,10,so-ablation-12-r09
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",3529,10.0,150000.0,True,1085,55.80538282543421,35296,varying_delta,1,0.1,1,so-ablation-13-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",3529,10.0,150000.0,True,1173,60.53480563312769,35296,varying_delta,2,0.1,1,so-ablation-13-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,"FormalEducation=Bachelor’s degree (BA, BS, B.Eng., etc.)",3529,10.0,150000.0,True,1038,51.88187150657177,35296,varying_delta,3,0.1,1,so-ablation-13-r00
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,3529,10.0,150000.0,True,316,21.150945998728275,35296,varying_delta,1,0.1,2,so-ablation-13-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,3529,10.0,150000.0,True,341,22.38861683756113,35296,varying_delta,2,0.1,2,so-ablation-13-r01
+RW_Direct,SexualOrientation=Straight or heterosexual,UndergradMajor=Mathematics or statistics,3529,10.0,150000.0,True,306,20.61043904721737,35296,varying_delta,3,0.1,2,so-ablation-13-r01
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,3171,10.0,150000.0,True,52,5.793861582875252,31715,varying_delta,1,0.1,3,so-ablation-13-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,3171,10.0,150000.0,True,52,5.395740516483784,31715,varying_delta,2,0.1,3,so-ablation-13-r02
+RW_Direct,Student=No,DevType=Data scientist or machine learning specialist,3171,10.0,150000.0,True,52,5.390379622578621,31715,varying_delta,3,0.1,3,so-ablation-13-r02
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,3171,10.0,150000.0,True,393,25.48148448765278,31715,varying_delta,1,0.1,4,so-ablation-13-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,3171,10.0,150000.0,True,428,26.68569851666689,31715,varying_delta,2,0.1,4,so-ablation-13-r03
+RW_Direct,Student=No,UndergradMajor=Mathematics or statistics,3171,10.0,150000.0,True,369,18.674612514674664,31715,varying_delta,3,0.1,4,so-ablation-13-r03
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",3529,10.0,150000.0,True,0,0.3339225351810455,35296,varying_delta,1,0.1,5,so-ablation-13-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",3529,10.0,150000.0,True,0,0.3366125524044037,35296,varying_delta,2,0.1,5,so-ablation-13-r04
+RW_Direct,SexualOrientation=Straight or heterosexual,"DevType=C-suite executive (CEO, CTO, etc.)",3529,10.0,150000.0,True,0,0.3372721299529075,35296,varying_delta,3,0.1,5,so-ablation-13-r04
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",2949,10.0,150000.0,True,1552,73.03035820275545,29496,varying_delta,1,0.1,6,so-ablation-13-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",2949,10.0,150000.0,True,1637,70.6170804798603,29496,varying_delta,2,0.1,6,so-ablation-13-r05
+RW_Direct,RaceEthnicity=White or of European descent,"FormalEducation=Master’s degree (MA, MS, M.Eng., MBA, etc.)",2949,10.0,150000.0,True,1554,75.15305069833994,29496,varying_delta,3,0.1,6,so-ablation-13-r05
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",3511,10.0,150000.0,True,134,7.963547378778458,35112,varying_delta,1,0.1,7,so-ablation-13-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",3511,10.0,150000.0,True,151,7.777230463922024,35112,varying_delta,2,0.1,7,so-ablation-13-r06
+RW_Direct,Gender=Male,"FormalEducation=Other doctoral degree (Ph.D, Ed.D., etc.)",3511,10.0,150000.0,True,134,7.176643259823322,35112,varying_delta,3,0.1,7,so-ablation-13-r06
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,2949,10.0,150000.0,True,1256,63.47961413115263,29496,varying_delta,1,0.1,8,so-ablation-13-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,2949,10.0,150000.0,True,1284,64.80874219536781,29496,varying_delta,2,0.1,8,so-ablation-13-r07
+RW_Direct,RaceEthnicity=White or of European descent,DevType=Back-end developer,2949,10.0,150000.0,True,1519,81.34903884679079,29496,varying_delta,3,0.1,8,so-ablation-13-r07
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,2949,10.0,150000.0,True,1417,68.51693970710039,29496,varying_delta,1,0.1,9,so-ablation-13-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,2949,10.0,150000.0,True,1462,70.85026896744967,29496,varying_delta,2,0.1,9,so-ablation-13-r08
+RW_Direct,RaceEthnicity=White or of European descent,Exercise=3 - 4 times per week,2949,10.0,150000.0,True,1295,67.27465241402388,29496,varying_delta,3,0.1,9,so-ablation-13-r08
+RW_Direct,Gender=Male,DevType=Back-end developer,3511,10.0,150000.0,True,1453,74.94460003077984,35112,varying_delta,1,0.1,10,so-ablation-13-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,3511,10.0,150000.0,True,1451,75.71936947107315,35112,varying_delta,2,0.1,10,so-ablation-13-r09
+RW_Direct,Gender=Male,DevType=Back-end developer,3511,10.0,150000.0,True,1316,67.36805983632803,35112,varying_delta,3,0.1,10,so-ablation-13-r09
