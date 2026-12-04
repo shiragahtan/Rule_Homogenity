@@ -101,6 +101,19 @@ stays binary at 4,000 DM). Details in
   330-350 s instead of 200 s (old RW 248 s); German/ACS stay 100% and about as fast as the old RW. Suggested to Brit:
   drop revisit (needs one more full rerun, about a day).
 
+- 1 Dec 2026 (decided with the user): the SO benchmarks (Problems 2-3) are dropped and were stopped. Revisit stays on
+  (full rerun without revisit, `calibration_results/rw_old_adapt_norev_full_runs.csv`: SO main 7 of 12 non-H found
+  against 8 with revisit, SO ablation 100% against 98.9%, mean SO check 403 s against 287 s, so about even). **The only
+  open decision is the weights method: frozen (one set per dataset, learned once) or learned from scratch in every
+  check.** Full reruns of both with the current code and prefilter + revisit + depth 10 run on the machine in
+  `~/rw_cmp_frozen` and `~/rw_cmp_learned` (RW_OPTIONS `{"weights": "learned", ...}` and `{"learned_weights": true, ...}`);
+  compare with `experiments/compare_old_new_rw.py --runs old=~/Rule_Homogenity frozen=~/rw_cmp_frozen learned=~/rw_cmp_learned`.
+
+- 4 Dec 2026, weights-method reruns done (`calibration_results/rw_weights_methods_full_runs.csv`, all 1,830 runs each,
+  0 failed): frozen vs learned for every rule are almost tied. SO main 6 vs 7 of 12 non-H found (old RW 1, frozen + adapt
+  8), SO ablation 99.6% vs 99.3%, German rows 99.8% vs 99.2%, ACS 100% both, 0 false alarms; mean SO check 358 s vs
+  257 s. Figures for both on the machine in `~/figs/frozen_new`, `~/figs/learned`. The choice is still open.
+
 ## Working rules
 - Run heavy experiments (exact SO, runtimes) on the lab machine in a tmux session, not locally.
 - Ask before any outward action (push, force push, email). Never touch or pop the existing git stash
