@@ -64,7 +64,7 @@ VARIANTS = {
 
 
 def run_one(job):
-    dataset, rule_idx, seed, variant, weights_file = job
+    dataset, rule_idx, seed, variant, weights_file, k_walks = job
     from preprocessing import clean_dataset, prepare_rule_df
     from ATE_update import calculate_ate_safe
     from RW import calc_utility_for_subgroups as rw
@@ -78,7 +78,7 @@ def run_one(job):
     df = prepare_rule_df(full_df, rule, treat, encode=(dataset != "acs"))
     overall = calculate_ate_safe(df, treat, outcome, delta)
     opts = dict(VARIANTS[variant])
-    k = opts.pop("k_walks", 2000)
+    k = opts.pop("k_walks", 2000) if k_walks is None else k_walks
     weights = ds.get("ATTRIBUTE_WEIGHTS", {})
     if opts.pop("frozen_weights", False):
         weights = json.load(open(weights_file))["weights"]
@@ -87,7 +87,7 @@ def run_one(job):
                               epsilon=eps, utility_all=overall, k_walks=k, size_stop=0.8,
                               rng=random.Random(seed), attribute_weights=weights,
                               extension="weighted8", **opts)
-    return dict(dataset=dataset, variant=variant, rule=rule_idx, seed=seed,
+    return dict(dataset=dataset, variant=variant, rule=rule_idx, seed=seed, k_walks=k,
                 rw_homogeneous=bool(homogeneous), subgroups_checked=checked, seconds=time.time() - t0)
 
 
@@ -100,6 +100,8 @@ def main():
     ap.add_argument("--rules", default="all", help="comma separated rule numbers or all")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--out", default=None)
+    ap.add_argument("--k-walks", default=None,
+                    help="comma separated numbers of walks (e.g. 500,1500,2500); default: the variant's own (2000)")
     ap.add_argument("--weights", default=None,
                     help="frozen weights file for the frozen variants (default configs/rw_learned_weights_<ds>.json)")
     args = ap.parse_args()
@@ -115,8 +117,9 @@ def main():
     unknown = [v for v in variants if v not in VARIANTS]
     if unknown:
         raise SystemExit(f"unknown variants: {unknown}")
-    jobs = [(args.dataset, r, s, v, weights_file) for v in variants for s in range(args.seed_start, args.seed_start + args.seeds)
-            for r in rules]
+    ks = [int(x) for x in args.k_walks.split(",")] if args.k_walks else [None]
+    jobs = [(args.dataset, r, s, v, weights_file, k) for k in ks for v in variants
+            for s in range(args.seed_start, args.seed_start + args.seeds) for r in rules]
     out = Path(args.out or REPO / "calibration_results" / f"rw_fix_{args.dataset}.csv")
     rows = []
     with Pool(args.workers) as pool:
@@ -133,9 +136,11 @@ def main():
     print("\nper variant:")
     for v in variants:
         g = res[res.variant == v]
-        nonh = g[~g.exact_homogeneous]
-        print(f"  {v:12s} accuracy {g.correct.mean():.0%}  found non-homogeneous {(~nonh.rw_homogeneous).mean():.0%}  "
-              f"mean time {g.seconds.mean():.0f}s  mean subgroups {g.subgroups_checked.mean():.0f}")
+        for k, gk in g.groupby("k_walks"):
+            nonh = gk[~gk.exact_homogeneous]
+            print(f"  {v:12s} k={k:5d} accuracy {gk.correct.mean():.0%}  found non-homogeneous "
+                  f"{(~nonh.rw_homogeneous).mean():.0%}  mean time {gk.seconds.mean():.0f}s  "
+                  f"mean subgroups {gk.subgroups_checked.mean():.0f}")
     print("->", out)
 
 
