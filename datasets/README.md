@@ -1,13 +1,33 @@
-# Dataset directory
+# Datasets
 
-Datasets used for the experiments live under `../datasets/`.
+These three files are the current datasets of the project (from branch `dowhy-cate-estimator`). They are already filtered, so they can be used
+as they are (also outside this code):
 
-Dataset to be run is chosen in `configs/config.json` under the property `CHOSEN_DATASET` and the options are :"so/german/acs".
+| File | Rows | Outcome |
+|---|---|---|
+| `datasets/german.csv` | 1,000 | `credit_risk` (1 = good) |
+| `datasets/stackoverflow.csv` | 37,998 | `ConvertedSalary` |
+| `datasets/acs.csv` | 1,188,308 | `Wages or salary income past 12 months` |
 
-repo:
+They are made by `python scripts/prepare_datasets.py` (the only place where data is filtered):
 
-- **german:** `datasets/german_not_encoded.csv`
-- **so:** `datasets/stackoverflow_not_encoded.csv`
-- **acs:** `datasets/acs_encoded.csv`
+1. **No missing values.** Every row with an empty cell or `UNKNOWN` is removed
+   (German 0, Stack Overflow 92, ACS 0).
+2. **10 equal-width bins for every continuous attribute** (the range min..max is cut into 10 intervals of the
+   same length; bins can hold very different numbers of rows). Outcomes are not binned; categorical
+   attributes are kept as they are.
+   - German `age` (years) and `duration` (months): binned from the real numbers of the original UCI
+     German Credit data. Labels are the value range:
+     age 19-24, 25-30, 31-35, 36-41, 42-47, 48-52, 53-58, 59-63, 64-69, 70-75;
+     duration 4-10, 11-17, 18-24, 25-31, 32-38, 39-44, 45-51, 52-58, 59-65, 66-72.
+   - German `amount` stays binary, as the instructor asked: 0 = below 4,000 DM (754 rows),
+     1 = 4,000 DM or more (246 rows), the same split as the earlier file.
+   - ACS `Age`: bin numbers 1-10 in age order:
+     1 = 15-23, 2 = 24-31, 3 = 32-39, 4 = 40-47, 5 = 48-55, 6 = 56-63, 7 = 64-71, 8 = 72-79, 9 = 80-87, 10 = 88-95.
+   - Stack Overflow: every attribute is a survey category or a survey range (e.g. `25 - 34 years old`);
+     there are no raw numbers, so nothing is re-binned.
 
-Rules files (e.g. `GermanChosen10Treatments.json`, `Chosen10Treatments.json`) live in `configs/` and are already in the repo.
+The older files in this folder (`german_not_encoded.csv`, `german_data_encoded.csv`, `stackoverflow_not_encoded.csv`,
+`stackoverflow_data_encoded.csv`, `acs_encoded.csv`) are the earlier, unfiltered versions and are no longer used.
+
+The script `scripts/prepare_datasets.py` and the code that uses these files are on branch `dowhy-cate-estimator`.
