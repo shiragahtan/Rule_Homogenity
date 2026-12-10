@@ -505,7 +505,7 @@ def generate_visualizations(results_df, results_dir):
     
     fig2.update_layout(
         title=f"RW Correctness vs Delta (FPGrowth = Ground Truth)<br><sub>Fixed Epsilon = 350k</sub>",
-        xaxis_title="Delta (% of Dataset)",
+        xaxis_title="δ (% of the rule's tuples)",
         yaxis_title="Agreement with FPGrowth (%)",
         yaxis=dict(range=[0, 105]),
         # NOTE: delta_pct is stored in *percent units* (e.g., 5, 10, 15, 20),
@@ -554,7 +554,7 @@ def generate_visualizations(results_df, results_dir):
     
     fig4.update_layout(
         title=f"Runtime: FPGrowth vs RW - Varying Delta<br><sub>Shows RW speedup</sub>",
-        xaxis_title="Delta (% of Dataset)",
+        xaxis_title="δ (% of the rule's tuples)",
         yaxis_title="Average Runtime (seconds)",
         # delta_pct is already in percent units (5, 10, 15, 20)
         xaxis=dict(tickformat='.0f', ticksuffix='%'),
