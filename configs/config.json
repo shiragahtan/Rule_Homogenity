@@ -193,6 +193,12 @@
   ],
   "TREATMENT_COL": "TempTreatment",
   "MIN_ARM_DELTA_DIVISOR": 10,
+  "RW_OPTIONS": {
+    "learned_weights": true,
+    "arm_prefilter": true,
+    "revisit": true,
+    "max_depth": 10
+  },
   "OPTIMIZATION_MODES": [
     "direct",
     "hybrid"

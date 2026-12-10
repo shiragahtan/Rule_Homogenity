@@ -114,6 +114,12 @@ stays binary at 4,000 DM). Details in
   8), SO ablation 99.6% vs 99.3%, German rows 99.8% vs 99.2%, ACS 100% both, 0 false alarms; mean SO check 358 s vs
   257 s. Figures for both on the machine in `~/figs/frozen_new`, `~/figs/learned`. The choice is still open.
 
+- 6 Dec 2026, Brit chose the weights **learned in every check** (Sean's method). Frozen weights get one sentence in the
+  paper ("we tried it; it was not more useful"). `configs/config.json` now sets `RW_OPTIONS`
+  `{"learned_weights": true, "arm_prefilter": true, "revisit": true, "max_depth": 10}`, so a plain run uses the chosen
+  RW. Its results are the `learned` rows of `rw_weights_methods_full_runs.csv`; figures in `~/figs/learned`. The paper
+  is updated to match the code (not the other way round).
+
 ## Working rules
 - Run heavy experiments (exact SO, runtimes) on the lab machine in a tmux session, not locally.
 - Ask before any outward action (push, force push, email). Never touch or pop the existing git stash
