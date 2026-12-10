@@ -1,0 +1,4 @@
+ds,train_rules,walks_per_rule,compute_sec,wall_sec,workers
+german,10,500,1087.4,167.9,8
+so,10,500,3317.9,502.2,8
+acs,10,500,2037.4,356.5,8
