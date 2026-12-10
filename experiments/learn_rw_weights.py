@@ -118,10 +118,13 @@ def main():
     # draw until --train-rules usable rules (a candidate may be unusable for this data, e.g. too few rows)
     jobs = [(args.dataset, rule, args.walks, args.seed * 1000 + i) for i, rule in enumerate(pool_rules)]
     stats, used = {}, []
+    t_wall = time.time()
+    compute_sec = 0.0  # sum of the per-rule learning times (= the time with one worker)
     with Pool(args.workers) as pool:
         for rule, st, checked, sec in pool.imap(learn_one, jobs):
             if len(used) >= args.train_rules:
                 continue  # finish the jobs already started but ignore them, so the result is deterministic
+            compute_sec += sec
             if st is None or checked == 0:  # no data for the rule, or no subgroup passes the size filter
                 print(f"  skip (not usable): {rule}", flush=True)
                 continue
@@ -135,6 +138,10 @@ def main():
                 pool.terminate()
                 break
 
+    wall_sec = time.time() - t_wall
+    print(f"learning time: {compute_sec:.0f} s of compute (one worker), {wall_sec:.0f} s wall with "
+          f"{args.workers} workers", flush=True)
+
     outcome = ds["TARGET_COLUMN"]
     full_cols = pd.read_csv(REPO / ds["FULL_DATASET_PATH"], nrows=1).columns
     attributes = sorted({re.sub(r'[,:\[\]\{\}"]', '_', c) for c in full_cols if c != outcome} | set(stats))
@@ -145,7 +152,8 @@ def main():
                    how="1/n + mean |effect change|/epsilon per added attribute, normalized to sum 1",
                    train_rules=used, train_on_test_rules=args.use_test_rules, walks_per_rule=args.walks, seed=args.seed,
                    delta=ds["DELTAS"][0], epsilon=ds["EPSILONS"][0],
-                   times_added={a: stats.get(a, [0, 0])[1] for a in weights}),
+                   times_added={a: stats.get(a, [0, 0])[1] for a in weights},
+                   learning_seconds=dict(compute=round(compute_sec, 1), wall=round(wall_sec, 1), workers=args.workers)),
               open(out, "w"), indent=1, ensure_ascii=False)
     print("\nweights (sum %.6f):" % sum(weights.values()))
     for a, w in weights.items():
