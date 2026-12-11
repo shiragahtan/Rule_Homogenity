@@ -15,10 +15,16 @@ own settings). Each finished task is appended to <output>/tasks_done.jsonl, so a
 """
 import argparse
 import json
+import os
 import sys
 import time
 from multiprocessing import Pool
 from pathlib import Path
+
+# The confounders are fixed when utils/ATE_update.py is imported, from HOMOGENEITY_DATASET (else the config's
+# CHOSEN_DATASET). Set it from --dataset before anything imports it, or an ACS run uses the SO confounders.
+if "--dataset" in sys.argv[:-1]:
+    os.environ["HOMOGENEITY_DATASET"] = sys.argv[sys.argv.index("--dataset") + 1]
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
