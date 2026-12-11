@@ -1,8 +1,11 @@
 """Prevalence per rule from exact per-subgroup files: share of the subgroups the current estimator keeps
-import glob, re, sys
+(size >= delta, estimable, both arms >= delta/10) whose |effect - rule effect| > epsilon.
 
     python experiments/count_prevalence.py <dataset> <delta> <epsilon> "<exact dir>/exact/<dataset>_rule*_delta<delta>.csv"
-Input: the per-subgroup files of experiments/exact_min_epsilon.py. Output: calibration_results/prevalence_current.csv."""
+
+Input: the per-subgroup files of experiments/exact_min_epsilon.py. Output (stdout): one CSV row per rule,
+collected in calibration_results/prevalence_current.csv."""
+import glob, re, sys
 import pandas as pd
 ds, delta, eps, pattern = sys.argv[1], float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]
 rows = []
