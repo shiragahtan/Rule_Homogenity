@@ -1,0 +1,417 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Largest Delta - Benchmark Results</title>
+        <style>
+            * { margin: 0; padding: 0; box-sizing: border-box; }
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                padding: 20px;
+                min-height: 100vh;
+            }
+            .container {
+                max-width: 1400px;
+                margin: 0 auto;
+                background: white;
+                border-radius: 15px;
+                box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+                overflow: hidden;
+            }
+            header {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 40px;
+                text-align: center;
+            }
+            h1 { font-size: 2.5em; margin-bottom: 10px; }
+            .subtitle { font-size: 1.2em; opacity: 0.9; }
+            .content { padding: 40px; }
+            h2 {
+                color: #667eea;
+                border-bottom: 3px solid #667eea;
+                padding-bottom: 10px;
+                margin: 30px 0 20px 0;
+            }
+            .table-scroll {
+                width: 100%;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                margin: 20px 0;
+            }
+            .table-scroll table {
+                width: max-content;
+                min-width: 100%;
+                margin: 0;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 20px 0;
+                box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+                border-radius: 8px;
+                overflow: visible;
+            }
+            thead {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+            }
+            th {
+                padding: 15px;
+                text-align: left;
+                font-weight: 600;
+                text-transform: uppercase;
+                font-size: 0.9em;
+                letter-spacing: 0.5px;
+            }
+            tbody tr { transition: background 0.3s; }
+            tbody tr:nth-child(even) { background: #f8f9fa; }
+            tbody tr:hover {
+                background: #e3f2fd;
+                /* Avoid clipping wide tables on hover */
+                transform: none;
+            }
+            td {
+                padding: 12px 15px;
+                border-bottom: 1px solid #dee2e6;
+            }
+            .metric-value {
+                font-weight: bold;
+                color: #667eea;
+                font-size: 1.1em;
+            }
+            .badge {
+                display: inline-block;
+                padding: 5px 10px;
+                border-radius: 20px;
+                font-size: 0.85em;
+                font-weight: 600;
+            }
+            .badge-success {
+                background: #d4edda;
+                color: #155724;
+            }
+            .badge-info {
+                background: #d1ecf1;
+                color: #0c5460;
+            }
+            .badge-warning {
+                background: #fff3cd;
+                color: #856404;
+            }
+            .summary-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+                margin: 30px 0;
+            }
+            .summary-card {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 25px;
+                border-radius: 10px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            }
+            .summary-card h3 {
+                font-size: 0.9em;
+                opacity: 0.9;
+                margin-bottom: 10px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+            .summary-card .value {
+                font-size: 2.5em;
+                font-weight: bold;
+            }
+            .note {
+                background: #fff3cd;
+                border-left: 4px solid #ffc107;
+                padding: 15px;
+                margin: 20px 0;
+                border-radius: 5px;
+            }
+            .note strong { color: #856404; }
+            footer {
+                background: #f8f9fa;
+                padding: 20px;
+                text-align: center;
+                color: #6c757d;
+                font-size: 0.9em;
+            }
+            .highlight { background: #ffe066; padding: 2px 5px; border-radius: 3px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>🔍 Find Largest Delta - Benchmark Results</h1>
+                <p class="subtitle">Binary Search Algorithm Performance Analysis</p>
+            </header>
+            
+            <div class="content">
+                <div class="note">
+                    <strong>📌 Key Insight:</strong> If δ* = <span class="highlight">largest heterogeneous</span>, 
+                    then δ* + 1 = <span class="highlight">smallest homogeneous</span>. 
+                    Below δ*, violations exist. At δ* + 1 and above, the rule becomes homogeneous.
+                </div>
+                
+                <h2>📊 Summary Statistics</h2>
+                <div class="summary-grid">
+                    
+        <div class="summary-card">
+            <h3>Total Experiments</h3>
+            <div class="value">50.0</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Avg Runtime (seconds)</h3>
+            <div class="value">3158.571</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Avg Oracle Calls</h3>
+            <div class="value">17.42</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Min Oracle Calls</h3>
+            <div class="value">16.0</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Max Oracle Calls</h3>
+            <div class="value">18.0</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Avg Efficiency Ratio</h3>
+            <div class="value">0.995</div>
+        </div>
+        
+        <div class="summary-card">
+            <h3>Total Runtime (minutes)</h3>
+            <div class="value">2632.142</div>
+        </div>
+        
+                </div>
+                
+                <h2>📋 Detailed Results</h2>
+                <div class='table-scroll'><table><thead><tr><th>Rule ID</th><th>Condition</th><th>Treatment</th><th>Epsilon</th><th>Largest Delta Heterogeneous</th><th>Oracle Calls</th><th>Runtime Seconds</th><th>Runtime Minutes</th><th>Theoretical Max Iterations</th><th>Efficiency Ratio</th><th>Dataset Size</th><th>Population Utility</th><th>Violating Subgroup</th><th>Subgroup Size</th><th>Subgroup Utility</th><th>Utility Difference</th><th>Abs Utility Difference</th></tr></thead><tbody><tr><td>1</td><td>{'Sex': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>5000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1273.329</span></td><td><span class="badge badge-info">21.222</span></td><td>17</td><td>1.0</td><td>612432</td><td>25376.55</td><td>{'Public health coverage': '1', 'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>4523.671926490193</td><td>-20852.87437830955</td><td>20852.87437830955</td></tr><tr><td>1</td><td>{'Sex': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>10000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1178.86</span></td><td><span class="badge badge-info">19.648</span></td><td>17</td><td>1.0</td><td>612432</td><td>25376.55</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>4523.671926490193</td><td>-20852.87437830955</td><td>20852.87437830955</td></tr><tr><td>1</td><td>{'Sex': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>15000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1244.6</span></td><td><span class="badge badge-info">20.743</span></td><td>17</td><td>1.0</td><td>612432</td><td>25376.55</td><td>{'Public health coverage': '1', 'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>4523.671926490193</td><td>-20852.87437830955</td><td>20852.87437830955</td></tr><tr><td>1</td><td>{'Sex': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>17500.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1279.296</span></td><td><span class="badge badge-info">21.322</span></td><td>17</td><td>1.0</td><td>612432</td><td>25376.55</td><td>{'Public health coverage': '1', 'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>4523.671926490193</td><td>-20852.87437830955</td><td>20852.87437830955</td></tr><tr><td>1</td><td>{'Sex': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>20000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1297.725</span></td><td><span class="badge badge-info">21.629</span></td><td>17</td><td>1.0</td><td>612432</td><td>25376.55</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>4523.671926490193</td><td>-20852.87437830955</td><td>20852.87437830955</td></tr><tr><td>2</td><td>{'With a disability': 2}</td><td>{'Educational attainment': 21}</td><td>5000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">5907.573</span></td><td><span class="badge badge-info">98.46</span></td><td>18</td><td>1.0</td><td>998698</td><td>23902.18</td><td>{'Public health coverage': '1'}</td><td>299011</td><td>6877.556569317978</td><td>-17024.618455261334</td><td>17024.618455261334</td></tr><tr><td>2</td><td>{'With a disability': 2}</td><td>{'Educational attainment': 21}</td><td>10000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">5887.888</span></td><td><span class="badge badge-info">98.131</span></td><td>18</td><td>1.0</td><td>998698</td><td>23902.18</td><td>{'Insurance through a current or former employer or union': '2'}</td><td>408823</td><td>10130.891507785933</td><td>-13771.283516793379</td><td>13771.283516793379</td></tr><tr><td>2</td><td>{'With a disability': 2}</td><td>{'Educational attainment': 21}</td><td>15000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">5831.247</span></td><td><span class="badge badge-info">97.187</span></td><td>18</td><td>1.0</td><td>998698</td><td>23902.18</td><td>{'Insurance through a current or former employer or union': '2', 'Sex': '2'}</td><td>211226</td><td>7515.394028510365</td><td>-16386.78099606895</td><td>16386.78099606895</td></tr><tr><td>2</td><td>{'With a disability': 2}</td><td>{'Educational attainment': 21}</td><td>17500.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">6151.925</span></td><td><span class="badge badge-info">102.532</span></td><td>18</td><td>1.0</td><td>998698</td><td>23902.18</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2'}</td><td>224706</td><td>5151.6383048017815</td><td>-18750.53671977753</td><td>18750.53671977753</td></tr><tr><td>2</td><td>{'With a disability': 2}</td><td>{'Educational attainment': 21}</td><td>20000.0</td><td><span class="badge badge-warning">123632</span></td><td class="metric-value">17</td><td><span class="badge badge-info">8750.007</span></td><td><span class="badge badge-info">145.833</span></td><td>18</td><td>0.944</td><td>998698</td><td>23902.18</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2', 'Sex': '2'}</td><td>123632</td><td>3591.1406944738483</td><td>-20311.034330105464</td><td>20311.034330105464</td></tr><tr><td>3</td><td>{'Sex': 2}</td><td>{'Private health insurance coverage': 1}</td><td>5000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1433.33</span></td><td><span class="badge badge-info">23.889</span></td><td>17</td><td>1.0</td><td>612432</td><td>21357.97</td><td>{'Educational attainment': '16.0'}</td><td>133103</td><td>9074.39188101967</td><td>-12283.577818425372</td><td>12283.577818425372</td></tr><tr><td>3</td><td>{'Sex': 2}</td><td>{'Private health insurance coverage': 1}</td><td>10000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1353.512</span></td><td><span class="badge badge-info">22.559</span></td><td>17</td><td>1.0</td><td>612432</td><td>21357.97</td><td>{'Educational attainment': '16.0'}</td><td>133103</td><td>9074.39188101967</td><td>-12283.577818425372</td><td>12283.577818425372</td></tr><tr><td>3</td><td>{'Sex': 2}</td><td>{'Private health insurance coverage': 1}</td><td>15000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1383.266</span></td><td><span class="badge badge-info">23.054</span></td><td>17</td><td>1.0</td><td>612432</td><td>21357.97</td><td>{'Public health coverage': '1', 'With a disability': '2'}</td><td>161314</td><td>3850.3753741510845</td><td>-17507.594325293958</td><td>17507.594325293958</td></tr><tr><td>3</td><td>{'Sex': 2}</td><td>{'Private health insurance coverage': 1}</td><td>17500.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1338.817</span></td><td><span class="badge badge-info">22.314</span></td><td>17</td><td>1.0</td><td>612432</td><td>21357.97</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>123632</td><td>-549.0</td><td>-21906.969699445042</td><td>21906.969699445042</td></tr><tr><td>3</td><td>{'Sex': 2}</td><td>{'Private health insurance coverage': 1}</td><td>20000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1448.719</span></td><td><span class="badge badge-info">24.145</span></td><td>17</td><td>1.0</td><td>612432</td><td>21357.97</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>123632</td><td>-549.0</td><td>-21906.969699445042</td><td>21906.969699445042</td></tr><tr><td>4</td><td>{'Sex': 2}</td><td>{'Educational attainment': 21}</td><td>5000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">2674.183</span></td><td><span class="badge badge-info">44.57</span></td><td>17</td><td>1.0</td><td>612432</td><td>16316.96</td><td>{'Insurance through a current or former employer or union': '2', 'Medicare_ for people 65 and older_ or people with certain disabilities': '2', 'With a disability': '2'}</td><td>142664</td><td>9502.500000000002</td><td>-6814.459251788192</td><td>6814.459251788192</td></tr><tr><td>4</td><td>{'Sex': 2}</td><td>{'Educational attainment': 21}</td><td>10000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">2746.23</span></td><td><span class="badge badge-info">45.77</span></td><td>17</td><td>1.0</td><td>612432</td><td>16316.96</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '1'}</td><td>164208</td><td>2047.0372247073292</td><td>-14269.922027080866</td><td>14269.922027080866</td></tr><tr><td>4</td><td>{'Sex': 2}</td><td>{'Educational attainment': 21}</td><td>15000.0</td><td><span class="badge badge-warning">62600</span></td><td class="metric-value">16</td><td><span class="badge badge-info">7073.617</span></td><td><span class="badge badge-info">117.894</span></td><td>17</td><td>0.941</td><td>612432</td><td>16316.96</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '1', 'With a disability': '1'}</td><td>63611</td><td>1054.0985769031222</td><td>-15262.860674885073</td><td>15262.860674885073</td></tr><tr><td>4</td><td>{'Sex': 2}</td><td>{'Educational attainment': 21}</td><td>17500.0</td><td><span class="badge badge-success">None</span></td><td class="metric-value">16</td><td><span class="badge badge-info">15603.583</span></td><td><span class="badge badge-info">260.06</span></td><td>17</td><td>0.941</td><td>612432</td><td>16316.96</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>4</td><td>{'Sex': 2}</td><td>{'Educational attainment': 21}</td><td>20000.0</td><td><span class="badge badge-success">None</span></td><td class="metric-value">16</td><td><span class="badge badge-info">15802.079</span></td><td><span class="badge badge-info">263.368</span></td><td>17</td><td>0.941</td><td>612432</td><td>16316.96</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td>5</td><td>{'With a disability': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>5000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2639.753</span></td><td><span class="badge badge-info">43.996</span></td><td>18</td><td>1.0</td><td>998698</td><td>56975.14</td><td>{'Insurance through a current or former employer or union': '1', 'Private health insurance coverage': '1', 'Sex': '1'}</td><td>288132</td><td>88811.80299128217</td><td>31836.65813607598</td><td>31836.65813607598</td></tr><tr><td>5</td><td>{'With a disability': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>10000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2702.56</span></td><td><span class="badge badge-info">45.043</span></td><td>18</td><td>1.0</td><td>998698</td><td>56975.14</td><td>{'Insurance through a current or former employer or union': '2', 'Sex': '2'}</td><td>211226</td><td>12676.98635095027</td><td>-44298.158504255916</td><td>44298.158504255916</td></tr><tr><td>5</td><td>{'With a disability': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>15000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2713.713</span></td><td><span class="badge badge-info">45.229</span></td><td>18</td><td>1.0</td><td>998698</td><td>56975.14</td><td>{'Public health coverage': '1'}</td><td>299011</td><td>5034.35827782263</td><td>-51940.78657738355</td><td>51940.78657738355</td></tr><tr><td>5</td><td>{'With a disability': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>17500.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2734.967</span></td><td><span class="badge badge-info">45.583</span></td><td>18</td><td>1.0</td><td>998698</td><td>56975.14</td><td>{'Insurance through a current or former employer or union': '1', 'Sex': '1'}</td><td>288132</td><td>88811.80299128217</td><td>31836.65813607598</td><td>31836.65813607598</td></tr><tr><td>5</td><td>{'With a disability': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>20000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2676.875</span></td><td><span class="badge badge-info">44.615</span></td><td>18</td><td>1.0</td><td>998698</td><td>56975.14</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2'}</td><td>224706</td><td>5126.595976449712</td><td>-51848.548878756475</td><td>51848.548878756475</td></tr><tr><td>6</td><td>{'With a disability': 2}</td><td>{'Public health coverage': 2}</td><td>5000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2792.315</span></td><td><span class="badge badge-info">46.539</span></td><td>18</td><td>1.0</td><td>998698</td><td>42073.82</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '2', 'Sex': '1'}</td><td>402760</td><td>33951.08530060293</td><td>-8122.7337584538545</td><td>8122.7337584538545</td></tr><tr><td>6</td><td>{'With a disability': 2}</td><td>{'Public health coverage': 2}</td><td>10000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2752.634</span></td><td><span class="badge badge-info">45.877</span></td><td>18</td><td>1.0</td><td>998698</td><td>42073.82</td><td>{'Insurance through a current or former employer or union': '1', 'Sex': '1'}</td><td>288132</td><td>69677.31824307238</td><td>27603.4991840156</td><td>27603.4991840156</td></tr><tr><td>6</td><td>{'With a disability': 2}</td><td>{'Public health coverage': 2}</td><td>15000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2742.036</span></td><td><span class="badge badge-info">45.701</span></td><td>18</td><td>1.0</td><td>998698</td><td>42073.82</td><td>{'Educational attainment': '16.0'}</td><td>207655</td><td>22731.489071474585</td><td>-19342.329987582198</td><td>19342.329987582198</td></tr><tr><td>6</td><td>{'With a disability': 2}</td><td>{'Public health coverage': 2}</td><td>17500.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2764.062</span></td><td><span class="badge badge-info">46.068</span></td><td>18</td><td>1.0</td><td>998698</td><td>42073.82</td><td>{'Insurance through a current or former employer or union': '1', 'Private health insurance coverage': '1', 'Sex': '1'}</td><td>288132</td><td>69677.31824307238</td><td>27603.4991840156</td><td>27603.4991840156</td></tr><tr><td>6</td><td>{'With a disability': 2}</td><td>{'Public health coverage': 2}</td><td>20000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2824.192</span></td><td><span class="badge badge-info">47.07</span></td><td>18</td><td>1.0</td><td>998698</td><td>42073.82</td><td>{'Private health insurance coverage': '1', 'Sex': '1'}</td><td>351170</td><td>69151.00469423422</td><td>27077.185635177433</td><td>27077.185635177433</td></tr><tr><td>7</td><td>{'With a disability': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>5000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2377.866</span></td><td><span class="badge badge-info">39.631</span></td><td>18</td><td>1.0</td><td>998698</td><td>35617.85</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '2', 'Public health coverage': '2', 'Sex': '2'}</td><td>351655</td><td>25186.886894877603</td><td>-10430.967255484004</td><td>10430.967255484004</td></tr><tr><td>7</td><td>{'With a disability': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>10000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2496.31</span></td><td><span class="badge badge-info">41.605</span></td><td>18</td><td>1.0</td><td>998698</td><td>35617.85</td><td>{'Educational attainment': '16.0'}</td><td>207655</td><td>18261.77601159554</td><td>-17356.078138766068</td><td>17356.078138766068</td></tr><tr><td>7</td><td>{'With a disability': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>15000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2464.218</span></td><td><span class="badge badge-info">41.07</span></td><td>18</td><td>1.0</td><td>998698</td><td>35617.85</td><td>{'Public health coverage': '1'}</td><td>299011</td><td>11321.217115342328</td><td>-24296.63703501928</td><td>24296.63703501928</td></tr><tr><td>7</td><td>{'With a disability': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>17500.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2587.178</span></td><td><span class="badge badge-info">43.12</span></td><td>18</td><td>1.0</td><td>998698</td><td>35617.85</td><td>{'Public health coverage': '1'}</td><td>299011</td><td>11321.217115342328</td><td>-24296.63703501928</td><td>24296.63703501928</td></tr><tr><td>7</td><td>{'With a disability': 2}</td><td>{'Insurance through a current or former employer or union': 1}</td><td>20000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2561.388</span></td><td><span class="badge badge-info">42.69</span></td><td>18</td><td>1.0</td><td>998698</td><td>35617.85</td><td>{'Public health coverage': '1'}</td><td>299011</td><td>11321.217115342328</td><td>-24296.63703501928</td><td>24296.63703501928</td></tr><tr><td>8</td><td>{'Sex': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>5000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1475.395</span></td><td><span class="badge badge-info">24.59</span></td><td>17</td><td>1.0</td><td>612432</td><td>35606.49</td><td>{'Private health insurance coverage': '2'}</td><td>190802</td><td>5886.0159839536955</td><td>-29720.477520780536</td><td>29720.477520780536</td></tr><tr><td>8</td><td>{'Sex': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>10000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1357.469</span></td><td><span class="badge badge-info">22.624</span></td><td>17</td><td>1.0</td><td>612432</td><td>35606.49</td><td>{'Private health insurance coverage': '2', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>138038</td><td>7598.468957512676</td><td>-28008.024547221554</td><td>28008.024547221554</td></tr><tr><td>8</td><td>{'Sex': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>15000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1522.254</span></td><td><span class="badge badge-info">25.371</span></td><td>17</td><td>1.0</td><td>612432</td><td>35606.49</td><td>{'Public health coverage': '1', 'Private health insurance coverage': '2', 'Insurance through a current or former employer or union': '2'}</td><td>143996</td><td>3291.9528664372933</td><td>-32314.540638296938</td><td>32314.540638296938</td></tr><tr><td>8</td><td>{'Sex': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>17500.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1482.258</span></td><td><span class="badge badge-info">24.704</span></td><td>17</td><td>1.0</td><td>612432</td><td>35606.49</td><td>{'Public health coverage': '1'}</td><td>239619</td><td>2053.0978036466104</td><td>-33553.39570108762</td><td>33553.39570108762</td></tr><tr><td>8</td><td>{'Sex': 2}</td><td>{'Medicare, for people 65 and older, or people with certain disabilities': 2}</td><td>20000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1448.906</span></td><td><span class="badge badge-info">24.148</span></td><td>17</td><td>1.0</td><td>612432</td><td>35606.49</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>123632</td><td>4191.5</td><td>-31414.99350473423</td><td>31414.99350473423</td></tr><tr><td>9</td><td>{'With a disability': 2}</td><td>{'Private health insurance coverage': 1}</td><td>5000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2891.917</span></td><td><span class="badge badge-info">48.199</span></td><td>18</td><td>1.0</td><td>998698</td><td>32910.75</td><td>{'Medicare_ for people 65 and older_ or people with certain disabilities': '2', 'Public health coverage': '2', 'Sex': '1'}</td><td>348032</td><td>39151.82145577122</td><td>6241.066537656101</td><td>6241.066537656101</td></tr><tr><td>9</td><td>{'With a disability': 2}</td><td>{'Private health insurance coverage': 1}</td><td>10000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2798.98</span></td><td><span class="badge badge-info">46.65</span></td><td>18</td><td>1.0</td><td>998698</td><td>32910.75</td><td>{'Insurance through a current or former employer or union': '2', 'Sex': '2'}</td><td>211226</td><td>5694.870240022341</td><td>-27215.884678092778</td><td>27215.884678092778</td></tr><tr><td>9</td><td>{'With a disability': 2}</td><td>{'Private health insurance coverage': 1}</td><td>15000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2842.728</span></td><td><span class="badge badge-info">47.379</span></td><td>18</td><td>1.0</td><td>998698</td><td>32910.75</td><td>{'Educational attainment': '16.0'}</td><td>207655</td><td>15575.70194156723</td><td>-17335.05297654789</td><td>17335.05297654789</td></tr><tr><td>9</td><td>{'With a disability': 2}</td><td>{'Private health insurance coverage': 1}</td><td>17500.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2783.806</span></td><td><span class="badge badge-info">46.397</span></td><td>18</td><td>1.0</td><td>998698</td><td>32910.75</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2'}</td><td>224706</td><td>444.50226816466056</td><td>-32466.25264995046</td><td>32466.25264995046</td></tr><tr><td>9</td><td>{'With a disability': 2}</td><td>{'Private health insurance coverage': 1}</td><td>20000.0</td><td><span class="badge badge-warning">199739</span></td><td class="metric-value">18</td><td><span class="badge badge-info">2952.207</span></td><td><span class="badge badge-info">49.203</span></td><td>18</td><td>1.0</td><td>998698</td><td>32910.75</td><td>{'Public health coverage': '1', 'Insurance through a current or former employer or union': '2'}</td><td>224706</td><td>444.50226816466056</td><td>-32466.25264995046</td><td>32466.25264995046</td></tr><tr><td>10</td><td>{'Sex': 2}</td><td>{'Public health coverage': 2}</td><td>5000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1363.089</span></td><td><span class="badge badge-info">22.718</span></td><td>17</td><td>1.0</td><td>612432</td><td>30190.22</td><td>{'Insurance through a current or former employer or union': '1', 'With a disability': '2'}</td><td>301743</td><td>43554.0</td><td>13363.781239711512</td><td>13363.781239711512</td></tr><tr><td>10</td><td>{'Sex': 2}</td><td>{'Public health coverage': 2}</td><td>10000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1391.599</span></td><td><span class="badge badge-info">23.193</span></td><td>17</td><td>1.0</td><td>612432</td><td>30190.22</td><td>{'Private health insurance coverage': '2', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>138038</td><td>5373.379623606233</td><td>-24816.839136682254</td><td>24816.839136682254</td></tr><tr><td>10</td><td>{'Sex': 2}</td><td>{'Public health coverage': 2}</td><td>15000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1381.843</span></td><td><span class="badge badge-info">23.031</span></td><td>17</td><td>1.0</td><td>612432</td><td>30190.22</td><td>{'Insurance through a current or former employer or union': '2', 'Medicare_ for people 65 and older_ or people with certain disabilities': '2'}</td><td>163587</td><td>6650.752990191828</td><td>-23539.46577009666</td><td>23539.46577009666</td></tr><tr><td>10</td><td>{'Sex': 2}</td><td>{'Public health coverage': 2}</td><td>17500.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1384.629</span></td><td><span class="badge badge-info">23.077</span></td><td>17</td><td>1.0</td><td>612432</td><td>30190.22</td><td>{'Private health insurance coverage': '2', 'Insurance through a current or former employer or union': '2', 'With a disability': '2'}</td><td>138038</td><td>5373.379623606233</td><td>-24816.839136682254</td><td>24816.839136682254</td></tr><tr><td>10</td><td>{'Sex': 2}</td><td>{'Public health coverage': 2}</td><td>20000.0</td><td><span class="badge badge-warning">122486</span></td><td class="metric-value">17</td><td><span class="badge badge-info">1361.597</span></td><td><span class="badge badge-info">22.693</span></td><td>17</td><td>1.0</td><td>612432</td><td>30190.22</td><td>{'Insurance through a current or former employer or union': '2', 'Medicare_ for people 65 and older_ or people with certain disabilities': '2'}</td><td>163587</td><td>6650.752990191828</td><td>-23539.46577009666</td><td>23539.46577009666</td></tr></tbody></table></div>
+                
+                <h2>📈 Analysis by Rule</h2>
+                <h3>Oracle Calls by Rule × Epsilon</h3><div class='table-scroll'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Epsilon</th>
+      <th>5000.0</th>
+      <th>10000.0</th>
+      <th>15000.0</th>
+      <th>17500.0</th>
+      <th>20000.0</th>
+    </tr>
+    <tr>
+      <th>Rule_ID</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1</th>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>17</td>
+      <td>17</td>
+      <td>16</td>
+      <td>16</td>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+      <td>18</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+      <td>17</td>
+    </tr>
+  </tbody>
+</table></div><h3 style='margin-top: 30px;'>Runtime (seconds) by Rule × Epsilon</h3><div class='table-scroll'><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Epsilon</th>
+      <th>5000.0</th>
+      <th>10000.0</th>
+      <th>15000.0</th>
+      <th>17500.0</th>
+      <th>20000.0</th>
+    </tr>
+    <tr>
+      <th>Rule_ID</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1</th>
+      <td>1273.329</td>
+      <td>1178.860</td>
+      <td>1244.600</td>
+      <td>1279.296</td>
+      <td>1297.725</td>
+    </tr>
+    <tr>
+      <th>2</th>
+      <td>5907.573</td>
+      <td>5887.888</td>
+      <td>5831.247</td>
+      <td>6151.925</td>
+      <td>8750.007</td>
+    </tr>
+    <tr>
+      <th>3</th>
+      <td>1433.330</td>
+      <td>1353.512</td>
+      <td>1383.266</td>
+      <td>1338.817</td>
+      <td>1448.719</td>
+    </tr>
+    <tr>
+      <th>4</th>
+      <td>2674.183</td>
+      <td>2746.230</td>
+      <td>7073.617</td>
+      <td>15603.583</td>
+      <td>15802.079</td>
+    </tr>
+    <tr>
+      <th>5</th>
+      <td>2639.753</td>
+      <td>2702.560</td>
+      <td>2713.713</td>
+      <td>2734.967</td>
+      <td>2676.875</td>
+    </tr>
+    <tr>
+      <th>6</th>
+      <td>2792.315</td>
+      <td>2752.634</td>
+      <td>2742.036</td>
+      <td>2764.062</td>
+      <td>2824.192</td>
+    </tr>
+    <tr>
+      <th>7</th>
+      <td>2377.866</td>
+      <td>2496.310</td>
+      <td>2464.218</td>
+      <td>2587.178</td>
+      <td>2561.388</td>
+    </tr>
+    <tr>
+      <th>8</th>
+      <td>1475.395</td>
+      <td>1357.469</td>
+      <td>1522.254</td>
+      <td>1482.258</td>
+      <td>1448.906</td>
+    </tr>
+    <tr>
+      <th>9</th>
+      <td>2891.917</td>
+      <td>2798.980</td>
+      <td>2842.728</td>
+      <td>2783.806</td>
+      <td>2952.207</td>
+    </tr>
+    <tr>
+      <th>10</th>
+      <td>1363.089</td>
+      <td>1391.599</td>
+      <td>1381.843</td>
+      <td>1384.629</td>
+      <td>1361.597</td>
+    </tr>
+  </tbody>
+</table></div>
+            </div>
+            
+            <footer>
+                <p>Generated on 2026-12-11 16:31:37</p>
+                <p>Algorithm: Binary Search with FPGrowth Oracle</p>
+            </footer>
+        </div>
+    </body>
+    </html>
+    
