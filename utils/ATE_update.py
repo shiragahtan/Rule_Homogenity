@@ -59,11 +59,15 @@ def get_adjustment_columns(df, treatment_col, outcome_col, confounders=None):
     The single place that decides which columns the regression adjusts for: the configured
     confounders, minus the names that are not columns of this data (a rule's condition and
     treatment columns are removed from it, and DoWhy raises an error on a missing column).
-    Nothing else is dropped: DoWhy copes with a column that is constant inside a subgroup (the
-    estimate is identical). The same rule is applied to the rule population and to every subgroup.
+    Columns that are constant in these rows are dropped as well (Sean, Dec 2026): a constant column
+    duplicates the intercept, so the regression is rank-deficient and the pseudo-inverse made the
+    treatment coefficient vary between processes (Stack Overflow, constant GDP: 5,301.78 vs 5,436.81
+    for the same input). Dropping it gives the same effect in exact arithmetic, without the noise.
+    The same rule is applied to the rule population and to every subgroup.
     """
     confounders = CONFOUNDERS if confounders is None else confounders
-    return [c for c in confounders if c in df.columns and c not in (treatment_col, outcome_col)]
+    return [c for c in confounders if c in df.columns and c not in (treatment_col, outcome_col)
+            and df[c].nunique(dropna=False) > 1]
 
 
 def _check_estimable(df, treatment_col, outcome_col, adjustment, min_arm=0):

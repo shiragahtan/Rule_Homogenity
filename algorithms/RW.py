@@ -16,6 +16,7 @@ with open(CONFIG_PATH, "r", encoding="utf-8") as fp:
 BINARY_TREATMENT: str = _CFG["TREATMENT_COL"]
 # How a walk is extended (see _homog_rw_direct). Default "weighted8" (instructor's decision): the original
 # "top8" gave low-weight attributes probability 0, so violations that need them were never found.
+# (8 = RW_OPTIONS "n_candidates", default 8)
 #   "top8"            the 8 candidate predicates with the highest weights, greedy pick (original code)
 #   "weighted8"       8 candidates drawn at random with probability proportional to their weight
 #                     (every predicate has a chance > 0), then the same greedy pick
@@ -56,6 +57,7 @@ def _homog_rw_direct(
         learned_weights: bool = False,
         learn_stats: Optional[Dict[str, List[float]]] = None,
         warm_start: bool = False,
+        n_candidates: int = 8,
         **_: object,                     # ← swallow future params safely
 ) -> Tuple[bool, int]:
     # Options tested for the Stack Overflow misses (all off by default = the behavior used in the paper so far):
@@ -76,6 +78,9 @@ def _homog_rw_direct(
     #                  predicate of that attribute is added to a walk (the root: change from the overall effect).
     #                  The walks do not stop at a violation. weights_from_stats() turns the dict into the frozen,
     #                  normalized per-dataset weights that a check then gets as attribute_weights.
+    #   n_candidates   how many candidate predicates are looked at when a walk is extended (default 8; config
+    #                  RW_OPTIONS "n_candidates"). "top8" takes the n_candidates highest weights, "weighted8" draws
+    #                  n_candidates by weight; the one that moves the effect most is added.
     #   warm_start     with learned_weights: start from attribute_weights (e.g. the frozen per-dataset weights)
     #                  instead of 1/n, and keep adapting during the check (base weight + mean change).
 
@@ -84,6 +89,8 @@ def _homog_rw_direct(
     extension = extension or RW_EXTENSION
     if extension not in ("top8", "weighted8", "weighted_single"):
         raise ValueError(f"unknown RW extension {extension!r}")
+    if n_candidates < 1:
+        raise ValueError(f"n_candidates must be >= 1, got {n_candidates}")
 
     # ------------------ SETUP ------------------
     excl = {treatment_col, BINARY_TREATMENT, outcome_col}
@@ -235,11 +242,11 @@ def _homog_rw_direct(
                     candidates,
                     key=lambda i: col_weights[i],
                     reverse=True
-                )[:8]
+                )[:n_candidates]
             else:
                 # weighted sampling without replacement (Efraimidis-Spirakis keys u^(1/w)):
                 # every candidate with a positive weight can be drawn
-                n_draw = 1 if extension == "weighted_single" else 8
+                n_draw = 1 if extension == "weighted_single" else n_candidates
                 pos = [i for i in candidates if col_weights[i] > 0]
                 # log form of the key u^(1/w) (same order, no underflow for small learned weights)
                 candidates = sorted(pos, key=lambda i: np.log(rng.random() or 1e-300) / col_weights[i],
@@ -350,6 +357,7 @@ def calc_utility_for_subgroups(
             learned_weights=bool(kwargs.get("learned_weights", False)),
             learn_stats=kwargs.get("learn_stats"),
             warm_start=bool(kwargs.get("warm_start", False)),
+            n_candidates=int(kwargs.get("n_candidates", 8)),
             **({"max_depth": int(kwargs["max_depth"])} if kwargs.get("max_depth") else {}),
         )
     return [], 0

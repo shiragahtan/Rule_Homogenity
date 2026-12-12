@@ -197,7 +197,8 @@
     "learned_weights": true,
     "arm_prefilter": true,
     "revisit": true,
-    "max_depth": 10
+    "max_depth": 10,
+    "n_candidates": 8
   },
   "OPTIMIZATION_MODES": [
     "direct",
