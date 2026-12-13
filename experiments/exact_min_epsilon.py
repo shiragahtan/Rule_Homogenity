@@ -65,11 +65,11 @@ def mine(df, delta, exclude):
     return out
 
 
-def _init(dataset, treat, outcome, delta, df, confounders):
+def _init(dataset, treat, outcome, delta, df, confounders, with_old=True):
     from ATE_update import estimate_cate_with_p, EstimationError
     _G.update(df=df, treat=treat, outcome=outcome, delta=delta, confounders=confounders,
               estimate_cate_with_p=estimate_cate_with_p, EstimationError=EstimationError,
-              old=load_old_estimator(dataset))
+              old=load_old_estimator(dataset) if with_old else None)
 
 
 def _estimate(masks_items):
@@ -84,7 +84,7 @@ def _estimate(masks_items):
             new, p_value = _G["estimate_cate_with_p"](sub, treat, outcome, _G["confounders"])
         except _G["EstimationError"]:
             new, p_value = np.nan, np.nan
-        old = _G["old"].calculate_ate_safe(sub, treat, outcome, _G["delta"])
+        old = _G["old"].calculate_ate_safe(sub, treat, outcome, _G["delta"]) if _G["old"] is not None else np.nan
         treated = int(sub[treat].sum())
         res.append((" & ".join(f"{c}={v}" for c, v in preds), int(len(sub)), old, new, p_value, treated, len(sub) - treated))
     return res
@@ -100,6 +100,9 @@ def main():
     ap.add_argument("--rules-file", default=None, help="rules file (default: the dataset's RULES_FILE of configs/config.json)")
     ap.add_argument("--tag", default="", help="added to the output file names, e.g. _table11, to keep two rule sets apart")
     ap.add_argument("--skip-existing", action="store_true", help="skip rules whose output file already exists (resume a long run)")
+    ap.add_argument("--no-old", action="store_true",
+                    help="skip the previous (pre-DoWhy) estimator: cate_old / dev_old are left empty. Needed since text "
+                         "values are no longer replaced by numbers (the old estimator expects numbers); also twice as fast")
     ap.add_argument("--out", default=str(REPO / "calibration_results"))
     args = ap.parse_args()
 
@@ -130,10 +133,11 @@ def main():
             continue
         chunks = [groups[i:i + 200] for i in range(0, len(groups), 200)]
         t0 = time.time()
-        with Pool(args.workers, initializer=_init, initargs=(args.dataset, treat, outcome, delta, df, confounders)) as pool:
+        with Pool(args.workers, initializer=_init, initargs=(args.dataset, treat, outcome, delta, df, confounders,
+                                                                    not args.no_old)) as pool:
             rows = [x for part in pool.imap_unordered(_estimate, chunks) for x in part]
-        _init(args.dataset, treat, outcome, delta, df, confounders)
-        all_old = _G["old"].calculate_ate_safe(df, treat, outcome, delta)
+        _init(args.dataset, treat, outcome, delta, df, confounders, not args.no_old)
+        all_old = _G["old"].calculate_ate_safe(df, treat, outcome, delta) if _G["old"] is not None else np.nan
         all_new, p_all = _G["estimate_cate_with_p"](df, treat, outcome, confounders, min_arm=delta / 10)  # size filter on the rule too
         out = pd.DataFrame(rows, columns=["subgroup", "size", "cate_old", "cate_new", "p_new", "treated", "control"])
         out["dev_old"] = (out.cate_old - all_old).abs()
