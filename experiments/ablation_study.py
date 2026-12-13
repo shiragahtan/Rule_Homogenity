@@ -86,15 +86,9 @@ def timer() -> callable:
 
 
 def encode_dataframe_local(df):
-    """Encode dataframe with local unique values."""
+    """Booleans as 0/1. Text columns keep their values (never replaced by made-up numbers; see
+    utils/preprocessing.as_numeric): DoWhy one-hot encodes them in the regression."""
     df_encoded = df.copy()
-    categorical_columns = df_encoded.select_dtypes(include=['object']).columns.tolist()
-    
-    for column in categorical_columns:
-        unique_values = df_encoded[column].unique()
-        column_mapping = {val: idx + 1 for idx, val in enumerate(unique_values)}
-        df_encoded[column] = df_encoded[column].map(column_mapping)
-    
     bool_columns = df_encoded.select_dtypes(include=['bool']).columns
     for col in bool_columns:
         df_encoded[col] = df_encoded[col].astype(int)

@@ -10,6 +10,9 @@ from .calculate import wte
 from .models import model
 from .params import args_nhis
 
+sys.path.append(str(Path(__file__).resolve().parents[3] / "utils"))
+from preprocessing import as_numeric
+
 # --- CONFIG LOADING ---
 try:
     current_dir = Path(__file__).resolve().parent
@@ -46,6 +49,13 @@ def run_wte_homogeneity_baseline(
     x_cols = [c for c in x_cols if df[c].nunique() > 1]  # Remove constants
 
     alpha_val = delta / len(df)
+
+    # WTE's models need numbers: text columns one-hot encoded (never made-up category codes)
+    # (plain names x0, x1, ...: XGBoost rejects names with "<", "[" or "]", e.g. "status_... < 100 DM")
+    x_num = as_numeric(df, x_cols)
+    x_num.columns = [f"x{j}" for j in range(x_num.shape[1])]
+    x_cols = list(x_num.columns)
+    df = pd.concat([x_num, df[[tgtO, treatment_col]]], axis=1)
 
     # 2. Configure Models (Fast & Silent)
     params = args_nhis

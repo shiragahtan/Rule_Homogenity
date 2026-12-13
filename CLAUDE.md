@@ -30,7 +30,9 @@ stays binary at 4,000 DM). Details in
 ## Estimator and code map
 - `utils/ATE_update.py`: the estimator (`calculate_ate_safe`, `estimate_cate`, `estimate_cate_with_p`).
 - `utils/preprocessing.py`: `clean_dataset`, `prepare_rule_df` (binary treatment = attribute equals the prescribed
-  value; text columns are integer-coded, ACS is already numeric).
+  value; text columns KEEP their values: never replaced by made-up numbers, Brit Dec 2026; DoWhy one-hot encodes
+  them in the regression; `preprocessing.as_numeric` one-hot encodes for code that needs numbers: rank check, Causal
+  Forest, WTE). Confounders that are constant in a subgroup are dropped before the regression.
 - `algorithms/`: BruteForce, RW (random walks, attribute weights from `ATTRIBUTE_WEIGHTS` in the config; RW is a
   lower bound), greedy, random, causal forest. `algorithms/main.py` is the main runner.
 - `experiments/exact_min_epsilon.py` + `analyze_exact.py`: exact per-subgroup effects and exact smallest ε.
@@ -125,5 +127,11 @@ stays binary at 4,000 DM). Details in
 - Ask before any outward action (push, force push, email). Never touch or pop the existing git stash
   `cate-dowhy-changes` on `master`.
 - Explain things simply, in English, and keep answers short.
-- Commit message trailer: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>`.
+- Commit message trailer: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - Big result folders are git-ignored (`calibration_results/exact_so/`, `logs/`).
+
+- 13 Dec 2026: Brit decided that category (text) values are used as they are, not as made-up numbers (the old
+  first-appearance codes made the CATE depend on the numbering, e.g. German rule 10: 0.128 vs 0.114). Every German
+  and SO effect changes (German rule 1: 0.268 -> 0.225; SO rule 3 becomes negative), so the rule lists, the exact
+  verdicts and all German/SO experiments must be redone. ACS is numeric and unchanged. Figures: bigger fonts,
+  y axis "Precision", no T/O in Fig. 2 (timed-out bars are left out, 0% shown as a short stub).

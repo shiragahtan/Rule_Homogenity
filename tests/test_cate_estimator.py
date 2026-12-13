@@ -103,7 +103,7 @@ def test_confounder_list_passed_unchanged_except_missing_columns():
     df = make_df(n=100)
     df["constant_col"] = 1
     cols = get_adjustment_columns(df, "TempTreatment", "y", CONF + ["constant_col", "not_a_column"])
-    assert cols == CONF + ["constant_col"]  # constants are kept (DoWhy copes), missing names are removed
+    assert cols == CONF  # constant columns and missing names are removed
 
 
 def test_too_few_rows_is_skipped_not_garbage():
@@ -124,13 +124,42 @@ def test_only_configured_confounders_are_used():
     assert get_adjustment_columns(df, "TempTreatment", "y", ["age", "missing_col"]) == ["age"]
 
 
-def test_constant_confounder_inside_subgroup_is_passed_to_dowhy():
+def test_constant_confounder_inside_subgroup_is_dropped():
     from ATE_update import get_adjustment_columns
     df = make_df()
     without = estimate_cate(df, "TempTreatment", "y", ["age"])
-    df["edu"] = 2  # constant within this subgroup: kept in the list, DoWhy copes with it
-    assert get_adjustment_columns(df, "TempTreatment", "y", CONF) == CONF
+    df["edu"] = 2  # constant within this subgroup: dropped (it duplicates the intercept)
+    assert get_adjustment_columns(df, "TempTreatment", "y", CONF) == ["age"]
     assert abs(estimate_cate(df, "TempTreatment", "y", CONF) - without) < 1e-6
+
+
+def make_text_df(n=3000, seed=0):
+    """A text confounder with 4 unordered values whose effects on y are not on a line."""
+    rng = np.random.default_rng(seed)
+    purpose = rng.choice(["car", "tv", "business", "education"], n)
+    shift = pd.Series(purpose).map({"car": 0.0, "tv": 9.0, "business": 1.0, "education": 4.0}).to_numpy()
+    t = (rng.random(n) < np.where(np.isin(purpose, ["tv", "education"]), 0.7, 0.3)).astype(int)
+    y = TRUE_EFFECT * t + shift + rng.normal(0, 1, n)
+    return pd.DataFrame({"purpose": purpose, "TempTreatment": t, "y": y})
+
+
+def test_text_confounder_is_used_as_categories():
+    df = make_text_df()
+    est = estimate_cate(df, "TempTreatment", "y", ["purpose"])
+    assert abs(est - TRUE_EFFECT) < 0.15, est  # one-hot adjustment recovers the effect
+    renamed = df.assign(purpose=df.purpose.map(lambda v: "zz_" + v[::-1]))
+    assert abs(estimate_cate(renamed, "TempTreatment", "y", ["purpose"]) - est) < 1e-9  # names do not matter
+    codes = df.assign(purpose=df.purpose.map({"car": 1, "tv": 2, "business": 3, "education": 4}))
+    assert abs(estimate_cate(codes, "TempTreatment", "y", ["purpose"]) - TRUE_EFFECT) > 0.3  # made-up codes are biased
+
+
+def test_prepare_rule_df_keeps_text_values():
+    from preprocessing import prepare_rule_df
+    full = pd.DataFrame({"cond": ["a"] * 6, "treat": ["x", "y"] * 3, "purpose": ["car", "tv", "car", "tv", "bus", "bus"],
+                         "flag": [True, False] * 3, "y": range(6)})
+    out = prepare_rule_df(full, {"condition": {"cond": "a"}, "treatment": {"treat": "x"}})
+    assert list(out.purpose) == ["car", "tv", "car", "tv", "bus", "bus"]
+    assert out.flag.tolist() == [1, 0] * 3 and out.TempTreatment.tolist() == [1, 0] * 3
 
 
 def test_no_confounders_is_a_plain_difference_in_means():

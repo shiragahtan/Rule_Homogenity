@@ -1,6 +1,25 @@
 import pandas as pd
 
 
+def as_numeric(df, columns=None, drop_first=False):
+    """
+    A numeric copy of `columns` for code that needs numbers (the rank check of the estimator, Causal
+    Forest, WTE): text (category) columns become one yes/no column per value (one-hot), numeric and
+    boolean columns stay as they are (booleans as 0/1). The data itself keeps the text values: per the
+    instructor (Dec 2026) category values are never replaced by made-up numbers, because a regression
+    would read such numbers as amounts (car = 1, TV = 2 would make TV "twice" car). DoWhy one-hot
+    encodes text common causes by itself; drop_first=True mirrors that (one value per column is the
+    baseline), which a regression with an intercept needs.
+    """
+    columns = list(df.columns) if columns is None else list(columns)
+    x = df[columns]
+    text = [c for c in columns if x[c].dtype == object or str(x[c].dtype) == "category"]
+    out = pd.get_dummies(x, columns=text, drop_first=drop_first, dtype=float) if text else x.copy()
+    for c in out.select_dtypes(include=["bool"]).columns:
+        out[c] = out[c].astype(int)
+    return out.astype(float)
+
+
 def clean_dataset(df, outcome_col=None):
     """
     Prepare a raw dataset for the algorithms. Call it ONCE, right after reading the CSV and
@@ -37,8 +56,9 @@ def prepare_rule_df(full_df, rule, treatment_col='TempTreatment', encode=True):
     """
     The population of one rule, prepared exactly as algorithms/main.py does it: rows matching the
     rule's condition, condition column dropped, binary `treatment_col` (1 where the treatment
-    attribute equals the prescribed value), treatment attribute dropped, object columns
-    integer-coded (skipped for ACS, encode=False), column names sanitized.
+    attribute equals the prescribed value), treatment attribute dropped, boolean columns as 0/1, column names sanitized.
+    Text (category) columns keep their values: they are NOT replaced by numbers (instructor, Dec 2026;
+    see as_numeric). `encode` only controls the 0/1 conversion of boolean columns (kept for the callers).
     Returns None when the rule matches nothing or nobody is treated.
     """
     import re
@@ -54,9 +74,6 @@ def prepare_rule_df(full_df, rule, treatment_col='TempTreatment', encode=True):
     if sub_df[treatment_col].sum() == 0:
         return None
     if encode:
-        for column in sub_df.select_dtypes(include=['object']).columns:
-            codes = {val: idx + 1 for idx, val in enumerate(sub_df[column].unique())}
-            sub_df[column] = sub_df[column].map(codes)
         for column in sub_df.select_dtypes(include=['bool']).columns:
             sub_df[column] = sub_df[column].astype(int)
     return sub_df.rename(columns=lambda x: re.sub(r'[,:\[\]\{\}"]', '_', x))

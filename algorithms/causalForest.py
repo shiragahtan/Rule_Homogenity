@@ -28,6 +28,7 @@ BINARY_TREATMENT: str = _CFG["TREATMENT_COL"]
 # Import ATE calculation helper
 sys.path.append(str(Path(__file__).resolve().parent.parent / "utils"))
 from ATE_update import calculate_ate_safe
+from preprocessing import as_numeric
 
 
 def _discretize_cate_predictions(
@@ -72,7 +73,8 @@ def _fit_causal_forest(
         raise ValueError("No valid feature columns found for CausalForest")
 
     # Prepare data
-    X = df[feature_cols].copy()
+    # the forest needs numbers: text columns one-hot encoded (never made-up category codes)
+    X = as_numeric(df, feature_cols)
     T = df[treatment_col].values
     Y = df[outcome_col].values
 

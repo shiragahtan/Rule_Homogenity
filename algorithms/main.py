@@ -321,10 +321,9 @@ def run_experiments(chosen_mode, chosen_algorithm_name, delta, df, tgtO, attr_va
 
 
 def encode_dataframe_local(df):
+    """Booleans as 0/1. Text columns keep their values (never replaced by made-up numbers; see
+    utils/preprocessing.as_numeric): DoWhy one-hot encodes them in the regression."""
     df_encoded = df.copy()
-    for column in df_encoded.select_dtypes(include=['object']).columns:
-        unique_values = df_encoded[column].unique()
-        df_encoded[column] = df_encoded[column].map({val: idx + 1 for idx, val in enumerate(unique_values)})
     for col in df_encoded.select_dtypes(include=['bool']).columns:
         df_encoded[col] = df_encoded[col].astype(int)
     return df_encoded

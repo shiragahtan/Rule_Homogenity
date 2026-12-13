@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy import stats
+from preprocessing import as_numeric
 from linear_model_unlearning import CertifiableUnlearningLogisticRegression, BaseLinearRegression
 from sklearn.linear_model import LogisticRegression
 from dowhy import CausalModel
@@ -78,7 +79,9 @@ def _check_estimable(df, treatment_col, outcome_col, adjustment, min_arm=0):
     arm_sizes = df[treatment_col].value_counts()
     if arm_sizes.min() < min_arm:
         raise EstimationError("too_few_in_arm", f"smallest treatment arm has {arm_sizes.min()} of {n} rows (< {min_arm:g})")
-    covariates = np.column_stack([np.ones(n)] + [df[c].to_numpy(dtype=float) for c in adjustment])
+    # the same design matrix as DoWhy's regression: text columns one-hot encoded with a baseline value
+    covariates = np.column_stack([np.ones(n), as_numeric(df, adjustment, drop_first=True).to_numpy()]) \
+        if adjustment else np.ones((n, 1))
     rank_without_t = np.linalg.matrix_rank(covariates)
     rank_with_t = np.linalg.matrix_rank(np.column_stack([covariates, df[treatment_col].to_numpy(dtype=float)]))
     if rank_with_t == rank_without_t:
