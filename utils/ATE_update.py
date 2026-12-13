@@ -6,6 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 from scipy import stats
+from scipy import linalg as scipy_linalg
 from preprocessing import as_numeric
 from linear_model_unlearning import CertifiableUnlearningLogisticRegression, BaseLinearRegression
 from sklearn.linear_model import LogisticRegression
@@ -71,35 +72,77 @@ def get_adjustment_columns(df, treatment_col, outcome_col, confounders=None):
             and df[c].nunique(dropna=False) > 1]
 
 
+# Relative size below which a column of the adjustment design counts as a linear combination of the others
+# (diagonal of the pivoted QR of the centred, unit-norm columns). Exact duplicates give ~1e-15; a genuine column
+# that differs from the others in a single row of n gives about 1/sqrt(n) (>= 2e-3 here).
+RANK_TOL = 1e-10
+
+
+def _independent_design(df, treatment_col, adjustment):
+    """
+    The numeric adjustment columns of the regression, all linearly independent (with the intercept): text columns
+    one-hot encoded with one value as the baseline (what DoWhy does with text), then a pivoted QR keeps a largest
+    independent subset. Confounders can duplicate each other exactly once they are one-hot encoded (Stack Overflow:
+    each Country has one GDP group, so the GDP columns are sums of Country columns; German: gender is fixed by
+    personal_status); the regression is then rank-deficient, and the pseudo-inverse occasionally returned a slightly
+    different treatment effect for the same input (up to 0.2% in a test, depending on the process). Dropping the
+    duplicated columns spans the same space, so the effect is unchanged in exact arithmetic and now reproducible.
+    Returns (kept columns as a DataFrame, centred projection basis for the identifiability check).
+    """
+    n = len(df)
+    if not adjustment:
+        return pd.DataFrame(index=df.index), np.zeros((n, 0))
+    X = as_numeric(df, adjustment, drop_first=True)
+    A = X.to_numpy(dtype=float)
+    A = A - A.mean(axis=0)  # centring = working modulo the intercept, which the regression always contains
+    norms = np.linalg.norm(A, axis=0)
+    usable = norms > 0
+    if not usable.any():
+        return X.iloc[:, []], np.zeros((n, 0))
+    A = A[:, usable] / norms[usable]
+    q, r, piv = scipy_linalg.qr(A, mode="economic", pivoting=True)
+    d = np.abs(np.diag(r))
+    rank = int((d > d[0] * RANK_TOL).sum()) if len(d) and d[0] > 0 else 0
+    cols = np.flatnonzero(usable)[np.sort(piv[:rank])]
+    return X.iloc[:, cols], q[:, :rank]
+
+
 def _check_estimable(df, treatment_col, outcome_col, adjustment, min_arm=0):
-    """Raise EstimationError when the treatment effect is not identifiable from this data."""
+    """Raise EstimationError when the treatment effect is not identifiable from this data; else return the
+    independent adjustment columns to give to the regression (see _independent_design)."""
     n = len(df)
     if df[treatment_col].nunique() < 2:
         raise EstimationError("single_arm", f"only one treatment arm among {n} rows")
     arm_sizes = df[treatment_col].value_counts()
     if arm_sizes.min() < min_arm:
         raise EstimationError("too_few_in_arm", f"smallest treatment arm has {arm_sizes.min()} of {n} rows (< {min_arm:g})")
-    # the same design matrix as DoWhy's regression: text columns one-hot encoded with a baseline value
-    covariates = np.column_stack([np.ones(n), as_numeric(df, adjustment, drop_first=True).to_numpy()]) \
-        if adjustment else np.ones((n, 1))
-    rank_without_t = np.linalg.matrix_rank(covariates)
-    rank_with_t = np.linalg.matrix_rank(np.column_stack([covariates, df[treatment_col].to_numpy(dtype=float)]))
-    if rank_with_t == rank_without_t:
+    X, basis = _independent_design(df, treatment_col, adjustment)
+    t = df[treatment_col].to_numpy(dtype=float)
+    t = t - t.mean()
+    resid = t - basis @ (basis.T @ t) if basis.shape[1] else t
+    if np.linalg.norm(resid) <= RANK_TOL * np.linalg.norm(t):
         raise EstimationError("treatment_not_identifiable",
                               f"treatment is a linear combination of the adjustment columns in {n} rows")
-    if n <= rank_with_t:
-        raise EstimationError("too_few_rows", f"{n} rows for {rank_with_t} regression terms")
+    terms = X.shape[1] + 2  # intercept + kept adjustment columns + treatment
+    if n <= terms:
+        raise EstimationError("too_few_rows", f"{n} rows for {terms} regression terms")
+    return X
 
 
 def _run_dowhy(df, treatment_col, outcome_col, confounders, min_arm, want_p):
     adjustment = get_adjustment_columns(df, treatment_col, outcome_col, confounders)
-    _check_estimable(df, treatment_col, outcome_col, adjustment, min_arm)
+    X = _check_estimable(df, treatment_col, outcome_col, adjustment, min_arm)
+    # DoWhy gets the independent numeric columns (plain names: one-hot names can contain "<" or "[")
+    names = [f"_adj{i}" for i in range(X.shape[1])]
+    data = pd.DataFrame(X.to_numpy(dtype=float), columns=names, index=df.index)
+    data[treatment_col] = df[treatment_col].to_numpy()
+    data[outcome_col] = df[outcome_col].to_numpy()
     try:
         model = CausalModel(
-            data=df,
+            data=data,
             treatment=treatment_col,
             outcome=outcome_col,
-            common_causes=adjustment or None,
+            common_causes=names or None,
         )
         # "maximal-adjustment" = adjust for all the columns given as common causes. DoWhy's default
         # search enumerates candidate adjustment sets (~9 s per call on 18 columns, 0.02 s here);

@@ -153,6 +153,20 @@ def test_text_confounder_is_used_as_categories():
     assert abs(estimate_cate(codes, "TempTreatment", "y", ["purpose"]) - TRUE_EFFECT) > 0.3  # made-up codes are biased
 
 
+def test_duplicated_one_hot_columns_give_a_stable_full_rank_regression():
+    import warnings
+    from ATE_update import _independent_design
+    df = make_text_df()
+    # "sector" is a function of "purpose" (like GDP of Country): its one-hot columns are sums of purpose's
+    df["sector"] = df.purpose.map({"car": "private", "tv": "private", "business": "work", "education": "work"})
+    X, _ = _independent_design(df, "TempTreatment", ["purpose", "sector"])
+    assert X.shape[1] == 3  # 4 purposes - 1 baseline; sector adds nothing
+    with warnings.catch_warnings():
+        warnings.simplefilter("error")  # no rank-deficiency warning from statsmodels
+        both = estimate_cate(df, "TempTreatment", "y", ["purpose", "sector"])
+    assert abs(both - estimate_cate(df, "TempTreatment", "y", ["purpose"])) < 1e-9
+
+
 def test_prepare_rule_df_keeps_text_values():
     from preprocessing import prepare_rule_df
     full = pd.DataFrame({"cond": ["a"] * 6, "treat": ["x", "y"] * 3, "purpose": ["car", "tv", "car", "tv", "bus", "bus"],
