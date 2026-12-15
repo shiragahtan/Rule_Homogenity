@@ -76,6 +76,16 @@ def test_details_keep_numeric_value_types():
         assert isinstance(d["breaking_subgroup"]["a"], int)
 
 
+def test_details_with_underscores_in_column_names_and_values():
+    df = make_rule_df().rename(columns={"a": "personal_status", "b": "b_x_y"})
+    df["personal_status"] = df["personal_status"].map({"a1": "x_1", "a2": "x_2", "a3": "x_3"})
+    d = {}
+    passed, _ = run(df, 2.0, seed=1, details=d)
+    assert not passed
+    for k, v in d["breaking_subgroup"].items():
+        assert k in df.columns and (df[k] == v).any()
+
+
 def test_explicit_settings_equal_the_config_defaults():
     df = make_rule_df()
     plain = run(df, 2.0, seed=5)
