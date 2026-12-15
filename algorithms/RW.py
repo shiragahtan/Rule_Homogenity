@@ -23,7 +23,10 @@ BINARY_TREATMENT: str = _CFG["TREATMENT_COL"]
 #   "weighted_single" one candidate drawn with probability proportional to its weight and added (article text)
 RW_EXTENSION: str = _CFG.get("RW_EXTENSION", "weighted8")
 sys.path.append(str(Path(__file__).resolve().parent.parent / "utils"))
-from ATE_update import calculate_ate_safe
+from ATE_update import calculate_ate_safe  # noqa: E402
+from homog_log import get_logger  # noqa: E402
+
+_log = get_logger()  # "Breaking Subgroup" / "Total checked" lines; logging.getLogger("homogeneity") silences them
 
 
 def _onehot_lookup(df: pd.DataFrame) -> Tuple[pd.DataFrame, Dict[str, Tuple[str, str]]]:
@@ -58,6 +61,11 @@ def _homog_rw_direct(
         learn_stats: Optional[Dict[str, List[float]]] = None,
         warm_start: bool = False,
         n_candidates: int = 8,
+        seed: Optional[int] = None,
+        details: Optional[Dict[str, object]] = None,
+        confounders: Optional[List[str]] = None,
+        min_arm_divisor: Optional[float] = None,
+        binary_treatment_col: Optional[str] = None,
         **_: object,                     # ← swallow future params safely
 ) -> Tuple[bool, int]:
     # Options tested for the Stack Overflow misses (all off by default = the behavior used in the paper so far):
@@ -83,9 +91,16 @@ def _homog_rw_direct(
     #                  n_candidates by weight; the one that moves the effect most is added.
     #   warm_start     with learned_weights: start from attribute_weights (e.g. the frozen per-dataset weights)
     #                  instead of 1/n, and keep adapting during the check (base weight + mean change).
+    # For callers (all None by default = the behavior so far):
+    #   seed           seeds the walks when no rng is given (rng=None and seed=None: not seeded, as before).
+    #   details        a dict, filled with breaking_subgroup ({attribute: value} of the counterexample, None if the
+    #                  rule passed), breaking_cate, breaking_rows, walks_done (walks started) and checked.
+    #   confounders, min_arm_divisor   passed on to calculate_ate_safe (None = the config of HOMOGENEITY_DATASET).
+    #   binary_treatment_col           the 0/1 treatment column to leave out of the predicates (None = the
+    #                  config's TREATMENT_COL; treatment_col is always left out).
 
-
-    rng = rng or random.Random()
+    if rng is None:
+        rng = random.Random(seed)  # seed None: seeded from the system, as before
     extension = extension or RW_EXTENSION
     if extension not in ("top8", "weighted8", "weighted_single"):
         raise ValueError(f"unknown RW extension {extension!r}")
@@ -93,15 +108,41 @@ def _homog_rw_direct(
         raise ValueError(f"n_candidates must be >= 1, got {n_candidates}")
 
     # ------------------ SETUP ------------------
-    excl = {treatment_col, BINARY_TREATMENT, outcome_col}
+    excl = {treatment_col, binary_treatment_col or BINARY_TREATMENT, outcome_col}
     mining_df = df.drop(columns=[c for c in excl if c in df], errors="ignore")
 
     onehot, lookup = _onehot_lookup(mining_df)
     X = onehot.values
     Y = df[outcome_col].values
     T = df[treatment_col].values.astype(bool)
-    _div = _CFG.get("MIN_ARM_DELTA_DIVISOR")
+    _div = _CFG.get("MIN_ARM_DELTA_DIVISOR") if min_arm_divisor is None else min_arm_divisor
     min_arm = delta / _div if (arm_prefilter and delta and _div) else 0
+
+    def cate_of(rows):
+        return calculate_ate_safe(rows, treatment_col, outcome_col, delta,
+                                  confounders=confounders, min_arm_divisor=min_arm_divisor)
+
+    walks = 0
+    if details is not None:
+        details.update(breaking_subgroup=None, breaking_cate=None, breaking_rows=None, walks_done=0, checked=0)
+
+    def subgroup_values(idxs):
+        """{attribute: value} of a subgroup, with the column's own value types (the predicates hold strings)."""
+        out = {}
+        for i in sorted(idxs):
+            attr, text = lookup[col_names[i]]
+            col = mining_df[attr]
+            v = col[col.astype(str) == text].iloc[0]
+            out[attr] = v.item() if hasattr(v, "item") else v
+        return out
+
+    def broken(idxs, cate, mask):
+        _log.info(f"Breaking Subgroup: "
+                  f"{ {lookup[col_names[i]][0]: lookup[col_names[i]][1] for i in idxs} }")
+        if details is not None:
+            details.update(breaking_subgroup=subgroup_values(idxs), breaking_cate=float(cate),
+                           breaking_rows=int(mask.sum()), walks_done=walks, checked=checked)
+        return False, checked
 
     def arms_ok(m):
         if not min_arm:
@@ -142,7 +183,7 @@ def _homog_rw_direct(
 
         try:
             sub_df = df[mask]
-            cate = calculate_ate_safe(sub_df, treatment_col, outcome_col, delta)
+            cate = cate_of(sub_df)
             if not np.isfinite(cate):
                 continue  # skip NaN/Inf
             diff = abs(cate - ate_all)
@@ -160,7 +201,7 @@ def _homog_rw_direct(
         root_diffs.append(diff)
 
     if not root_indices:
-        return True, 0  # nothing valid to explore
+        return True, 0  # nothing valid to explore (details: no walk, nothing checked)
 
     root_scores = np.array(root_scores, dtype=float)
     root_probs = root_scores / np.sum(root_scores)  # guaranteed finite now
@@ -185,7 +226,7 @@ def _homog_rw_direct(
             return cate_cache[key]
 
         try:
-            val = calculate_ate_safe(df[mask], treatment_col, outcome_col, delta)
+            val = cate_of(df[mask])
             cate_cache[key] = val
             return val
         except LinAlgError:
@@ -196,6 +237,7 @@ def _homog_rw_direct(
     root_diffs = np.array(root_diffs, dtype=float)
 
     for r in chosen_roots:
+        walks += 1
         if learned_weights:  # the root is drawn with the weights learned so far
             r = rng.choices(range(len(root_indices)),
                             weights=col_weights[root_indices] * (1.0 + root_diffs * 10.0))[0]
@@ -209,9 +251,7 @@ def _homog_rw_direct(
         if cur_cate is not None:
             learn(start_idx, cur_cate - ate_all)
         if learn_stats is None and cate is not None and abs(cate - ate_all) > epsilon:
-            print(f"Breaking Subgroup: "
-                  f"{ {lookup[col_names[i]][0]: lookup[col_names[i]][1] for i in idxs} }")
-            return False, checked
+            return broken(idxs, cate, mask)
 
         # ---------- GREEDY EXPANSION ----------
         for _ in range(max_depth):
@@ -286,12 +326,51 @@ def _homog_rw_direct(
             attrs_used.add(lookup[col_names[best_i]][0])
 
             if learn_stats is None and best_gain > epsilon:
-                print(f"Breaking Subgroup: "
-                      f"{ {lookup[col_names[i]][0]: lookup[col_names[i]][1] for i in idxs} }")
-                return False, checked
+                return broken(idxs, best_cate, mask)
 
-    print(f"Total checked: {checked}")
+    _log.info(f"Total checked: {checked}")
+    if details is not None:
+        details.update(walks_done=walks, checked=checked)
     return True, checked
+
+
+_RW_OPTIONS = {"k_walks", "max_depth", "attribute_weights", "extension", "revisit", "arm_prefilter",
+               "learned_weights", "warm_start", "n_candidates"}
+
+
+def check_homogeneity_rw(
+        df: pd.DataFrame,
+        *,
+        treatment_col: str,
+        outcome_col: str,
+        delta: int,
+        epsilon: float,
+        ate_all: float,
+        seed: Optional[int] = None,
+        rng: Optional[random.Random] = None,
+        details: Optional[Dict[str, object]] = None,
+        confounders: Optional[List[str]] = None,
+        min_arm_divisor: Optional[float] = None,
+        binary_treatment_col: Optional[str] = None,
+        **options: object,
+) -> Tuple[bool, int]:
+    """The random-walk homogeneity check of one rule's population: (passed, subgroups checked).
+
+    df: the rule's rows, with the 0/1 treatment_col and outcome_col; every other column is an attribute that the
+    subgroup predicates use. ate_all: the rule's overall effect. passed=False means a subgroup with >= delta rows was
+    found whose effect is more than epsilon away from ate_all (see `details`).
+    options (all optional; RW.rw_settings(dataset, ds_config, config) gives the ones of the paper's experiments):
+    k_walks (default 2000), max_depth, attribute_weights, extension, revisit, arm_prefilter, learned_weights,
+    warm_start, n_candidates. seed / rng / details / confounders / min_arm_divisor / binary_treatment_col: as in
+    _homog_rw_direct. An unknown option name raises TypeError (it would be ignored silently otherwise).
+    """
+    unknown = set(options) - _RW_OPTIONS
+    if unknown:
+        raise TypeError(f"unknown RW options: {sorted(unknown)} (known: {sorted(_RW_OPTIONS)})")
+    options.setdefault("k_walks", 2000)  # article default (Parameter Rationale, section 6.1)
+    return _homog_rw_direct(df, treatment_col=treatment_col, outcome_col=outcome_col, delta=delta, epsilon=epsilon,
+                            ate_all=ate_all, seed=seed, rng=rng, details=details, confounders=confounders,
+                            min_arm_divisor=min_arm_divisor, binary_treatment_col=binary_treatment_col, **options)
 
 
 def rw_settings(dataset: str, ds_config: dict, cfg: dict) -> Dict[str, object]:
@@ -358,6 +437,11 @@ def calc_utility_for_subgroups(
             learn_stats=kwargs.get("learn_stats"),
             warm_start=bool(kwargs.get("warm_start", False)),
             n_candidates=int(kwargs.get("n_candidates", 8)),
+            seed=kwargs.get("seed"),
+            details=kwargs.get("details"),
+            confounders=kwargs.get("confounders"),
+            min_arm_divisor=kwargs.get("min_arm_divisor"),
+            binary_treatment_col=kwargs.get("binary_treatment_col"),
             **({"max_depth": int(kwargs["max_depth"])} if kwargs.get("max_depth") else {}),
         )
     return [], 0

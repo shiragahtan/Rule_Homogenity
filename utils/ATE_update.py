@@ -8,6 +8,7 @@ import pandas as pd
 from scipy import stats
 from scipy import linalg as scipy_linalg
 from preprocessing import as_numeric
+from homog_log import get_logger
 from linear_model_unlearning import CertifiableUnlearningLogisticRegression, BaseLinearRegression
 from sklearn.linear_model import LogisticRegression
 from dowhy import CausalModel
@@ -42,7 +43,10 @@ CONFOUNDERS = [sanitize_column_name(c) for c in
 # treatment arm (outliers) are ignored. Applies to subgroups, not to the overall effect of a rule's
 # population (the reference value). 0 or null = no requirement.
 MIN_ARM_DELTA_DIVISOR = config.get('MIN_ARM_DELTA_DIVISOR', 10)
-print(f"🔹 Confounders for {CHOSEN_DS}: {CONFOUNDERS} | each treatment arm >= delta/{MIN_ARM_DELTA_DIVISOR} rows")
+# These module values are the defaults; calculate_ate_safe, estimate_cate and the RW also take the confounders and
+# the divisor as arguments, so a caller does not depend on HOMOGENEITY_DATASET or the config's CHOSEN_DATASET.
+_log = get_logger()
+_log.info(f"🔹 Confounders for {CHOSEN_DS}: {CONFOUNDERS} | each treatment arm >= delta/{MIN_ARM_DELTA_DIVISOR} rows")
 
 
 # ---------------------------------------------------------
@@ -192,7 +196,7 @@ def get_skip_summary():
     return dict(_skip_counts)
 
 
-def calculate_ate_safe(df, treatment_col, outcome_col, delta=None):
+def calculate_ate_safe(df, treatment_col, outcome_col, delta=None, confounders=None, min_arm_divisor=None):
     """
     Used by all algorithms: returns the CATE, or NaN when it cannot be computed or is unreliable.
     Per the instructor, such a subgroup is ignored: it is not a counterexample to homogeneity. It is
@@ -201,14 +205,16 @@ def calculate_ate_safe(df, treatment_col, outcome_col, delta=None):
       * the treated or the control rows are fewer than delta / MIN_ARM_DELTA_DIVISOR. This applies
         to subgroups AND to the overall effect of a rule's population: a rule whose own population
         fails it cannot be evaluated (the callers skip it, never report it as homogeneous).
-    Every skip is counted (see get_skip_summary) and the first one of each reason is printed.
+    confounders / min_arm_divisor: None = the module's values (the config of the dataset in HOMOGENEITY_DATASET).
+    Every skip is counted (see get_skip_summary) and the first one of each reason is logged as a warning.
     """
-    min_arm = delta / MIN_ARM_DELTA_DIVISOR if (delta and MIN_ARM_DELTA_DIVISOR) else 0
+    divisor = MIN_ARM_DELTA_DIVISOR if min_arm_divisor is None else min_arm_divisor
+    min_arm = delta / divisor if (delta and divisor) else 0
     try:
-        return estimate_cate(df, treatment_col, outcome_col, min_arm=min_arm)
+        return estimate_cate(df, treatment_col, outcome_col, confounders=confounders, min_arm=min_arm)
     except EstimationError as e:
         if _skip_counts[e.reason] == 0:
-            print(f"⚠️ CATE skipped ({e.reason}): {e}  [further '{e.reason}' skips are counted, not printed]")
+            _log.warning(f"⚠️ CATE skipped ({e.reason}): {e}  [further '{e.reason}' skips are counted, not printed]")
         _skip_counts[e.reason] += 1
         return np.nan
 
