@@ -1,43 +1,51 @@
 """
-LaTeX rows for the article's appendix rule tables (Tables 10 and 12: German Credit and ACS) from the
-current rules files (condition, treatment, coverage, utility = overall effect with the current CATE)
-and the prevalence computed by experiments/analyze_exact.py (calibration_results/prevalence_*.csv).
+LaTeX rows of the article's appendix rule tables (German Credit, Stack Overflow, ACS) from the current rules files
+(condition, treatment, coverage, utility = the rule's overall effect) and the prevalence computed by
+experiments/count_prevalence.py (calibration_results/prevalence_current.csv: violating subgroups / all subgroups
+of the rule that pass the size filter, at the dataset's delta and epsilon).
 
-    python scripts/make_appendix_tables.py > calibration_results/appendix_tables_german_acs.tex
+    python scripts/make_appendix_tables.py > calibration_results/appendix_tables.tex
 
-Stack Overflow (Table 11) is left out: its prevalence needs the exact run on the other machine, and
-which of its two rule sets is the article's is still open.
+Each cell is wrapped in \\shira{...}, as in the article. Only the rows are printed (the table header and caption are
+in the article's appendix.tex).
 """
 import csv
 import json
 import re
-import subprocess
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 config = json.load(open(REPO / "configs" / "config.json", encoding="utf-8"))
-PREV = {(r["dataset"], int(r["rule"])): float(r["prevalence_pct"]) for r in csv.DictReader(open(REPO / "calibration_results" / "prevalence_german_acs.csv"))}
-BASE = "8eb4358"  # commit with the rules files before the six replacements
+PREV = {(r["dataset"], int(r["rule"])): float(r["prevalence_pct"])
+        for r in csv.DictReader(open(REPO / "calibration_results" / "prevalence_current.csv"))}
 
 
 def tex(s):
     return re.sub(r"([&%$#_{}])", r"\\\1", str(s))
 
 
-def original_rules(path):
-    txt = subprocess.run(["git", "-C", str(REPO), "show", f"{BASE}:{path}"], capture_output=True, text=True).stdout
-    return [json.loads(l) for l in txt.splitlines() if l.strip()]
+def pct(p):
+    """Prevalence in % as in the article: 0%, <0.001%, 0.006%, 0.01%, 2.39%."""
+    if p == 0:
+        return "0\\%"
+    if p < 0.001:
+        return "$<$0.001\\%"
+    return f"{p:.3f}\\%" if p < 0.01 else f"{p:.2f}\\%"
 
 
-for name, ds_key, table in [("GERMAN", "german", 10), ("ACS", "acs", 12)]:
+def s(x):
+    return f"\\shira{{{x}}}"
+
+
+for name, ds_key in [("German Credit", "german"), ("Stack Overflow", "so"), ("ACS", "acs")]:
     ds = config["DATASETS"][ds_key]
-    rules = [json.loads(l) for l in open(REPO / ds["RULES_FILE"], encoding="utf-8") if l.strip()]
-    old = original_rules(ds["RULES_FILE"])
-    print(f"% Table {table}: Rules for {name} dataset (current rules, effects with the DoWhy CATE; delta={ds['DELTAS'][0]}, epsilon={ds['EPSILONS'][0]})")
-    print("% Rule & Condition & Treatment & Coverage & Utility & Prevalence \\\\")
+    rules = [json.loads(line) for line in open(REPO / ds["RULES_FILE"], encoding="utf-8") if line.strip()]
+    print(f"% {name}: {ds['RULES_FILE']}, delta={ds['DELTAS'][0]}, epsilon={ds['EPSILONS'][0]}")
     for i, r in enumerate(rules, 1):
         (ca, cv), = r["condition"].items()
         (ta, tv), = r["treatment"].items()
-        flag = "   % REPLACED (negative effect with the new CATE)" if (r["condition"], r["treatment"]) != (old[i - 1]["condition"], old[i - 1]["treatment"]) else ""
-        print(f"{i} & {tex(ca)} = {tex(cv)} & {tex(ta)} $\\rightarrow$ {tex(tv)} & {r['coverage']:.2f}\\% & {r['utility']:.4f} & {PREV[(ds_key, i)]:.2f}\\% \\\\{flag}")
+        util = f"{r['utility']:.4f}" if abs(r["utility"]) < 10 else f"{r['utility']:,.0f}"
+        cells = [f"{tex(ca)} = {tex(cv)}", f"{tex(ta)} $\\rightarrow$ {tex(tv)}", f"{r['coverage']:.2f}\\%", util,
+                 pct(PREV[(ds_key, i)])]
+        print(f"{i} & " + " & ".join(s(c) for c in cells) + " \\\\\n\\hline")
     print()

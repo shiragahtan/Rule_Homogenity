@@ -18,8 +18,8 @@ all subgroups. Datasets: German Credit, Stack Overflow (SO), ACS.
 - Each dataset's list of 10 rules: **5 homogeneous and 5 non-homogeneous**, chosen by a procedure we can explain
   (coverage at least X%, highest effect).
 
-## Parameters: use Table 3 of the article (the text of the article differs; Table 3 is what `configs/config.json` uses)
-German δ=50, ε=0.5 | SO δ=100, ε=520,000 | ACS δ=100, ε=17,500. RW default k=2000 walks; walk extension "weighted8" (8 predicates drawn by weight, then largest deviation; was "top8").
+## Parameters: `configs/config.json` and the article's dataset table (Dec 2026)
+German δ=50, ε=0.77 | SO δ=100, ε=473,000 | ACS δ=100, ε=66,000 (originally 0.5 / 520,000 / 17,500). RW default k=2000 walks; walk extension "weighted8" (8 predicates drawn by weight, then largest deviation; was "top8").
 
 ## Datasets
 `datasets/german.csv`, `datasets/stackoverflow.csv`, `datasets/acs.csv`: the only datasets, already filtered by
@@ -135,3 +135,11 @@ stays binary at 4,000 DM). Details in
   and SO effect changes (German rule 1: 0.268 -> 0.225; SO rule 3 becomes negative), so the rule lists, the exact
   verdicts and all German/SO experiments must be redone. ACS is numeric and unchanged. Figures: bigger fonts,
   y axis "Precision", no T/O in Fig. 2 (timed-out bars are left out, 0% shown as a short stub).
+
+- 17 Dec 2026, text-values rerun done (lab `~/rerun_text`, 1,218 jobs, 0 failed; all decisions in
+  `calibration_results/rerun_decisions.txt`). Every rule meets: coverage >= 50%, effect > 0, >= 10% treated (SO rules
+  2, 4, 5, 7 replaced). German ε 0.5 -> 0.77 (5 H / 5 N); SO ε stays 473,000 (5 H / 5 N). Ablation ε: German 1-20,
+  SO 26k-71k (δ experiment 190,000). Results: German RW 30/30 correct, 9x faster than brute force; SO RW 22/30
+  (precision 65%, specificity 47%; misses rules 5 and 6); SO ablation agreement 93-100%, 80% at δ = 1%; SO k sweep
+  63% (k=500) -> 90% (k=6,500). Figures: `article_figures/updated_results.ipynb` (run on the lab by exporting its code
+  cells, no Jupyter there); appendix rule rows: `scripts/make_appendix_tables.py`. Paper updated to match (pending push).

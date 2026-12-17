@@ -1,0 +1,10 @@
+{"condition": {"SexualOrientation": "Straight or heterosexual"}, "treatment": {"FormalEducation": "Bachelor’s degree (BA, BS, B.Eng., etc.)"}, "utility": 4838.0784483711905, "coverage": 92.8890994262856, "utility_previous": 4998.529528806329}
+{"condition": {"Dependents": "No"}, "treatment": {"Exercise": "3 - 4 times per week"}, "utility": 10711.096852827452, "coverage": 69.8}
+{"condition": {"Age": "25 - 34 years old"}, "treatment": {"Exercise": "3 - 4 times per week"}, "utility": 11470.450306915052, "coverage": 52.14484972893311}
+{"condition": {"Student": "No"}, "treatment": {"Exercise": "3 - 4 times per week"}, "utility": 8897.388339740806, "coverage": 83.5}
+{"condition": {"Gender": "Male"}, "treatment": {"Exercise": "3 - 4 times per week"}, "utility": 8224.930999824763, "coverage": 92.4}
+{"condition": {"RaceEthnicity": "White or of European descent"}, "treatment": {"FormalEducation": "Master’s degree (MA, MS, M.Eng., MBA, etc.)"}, "utility": 3791.926482638286, "coverage": 77.62513816516659, "utility_previous": 7131.957621001564}
+{"condition": {"Gender": "Male"}, "treatment": {"FormalEducation": "Master’s degree (MA, MS, M.Eng., MBA, etc.)"}, "utility": 8044.968145612976, "coverage": 92.4}
+{"condition": {"RaceEthnicity": "White or of European descent"}, "treatment": {"DevType": "Back-end developer"}, "utility": 4130.574322562679, "coverage": 77.62513816516659, "utility_previous": 4342.765943598912}
+{"condition": {"RaceEthnicity": "White or of European descent"}, "treatment": {"Exercise": "3 - 4 times per week"}, "utility": 14628.148764917321, "coverage": 77.62513816516659, "utility_previous": 14628.148764917161}
+{"condition": {"Gender": "Male"}, "treatment": {"DevType": "Back-end developer"}, "utility": 3838.580199099437, "coverage": 92.4048634138639, "utility_previous": 2165.2870610197488}

@@ -1,0 +1,9 @@
+2026-12-14 16:36 german: epsilon 0.77 (forced 0.77); 5 homogeneous / 5 not; smallest epsilon per rule 1:0.6407, 2:0.6683, 3:0.7629, 4:0.739, 5:0.758, 6:1.115, 7:1.108, 8:0.97, 9:0.9584, 10:0.9741
+2026-12-14 16:36 german: wrote configs/GermanChosen10Treatments.json, EPSILONS in configs/config.json and calibration_results/exact_summary_german.csv
+2026-12-14 16:37 so: epsilon 473000 (kept: 6 of 10 homogeneous at 473000); 6 homogeneous / 4 not; smallest epsilon per rule 1:4.503e+05, 2:4.663e+05, 3:4.328e+05, 4:4.864e+05, 5:5.305e+05, 6:6.386e+05, 7:6.063e+05, 8:3.841e+05, 9:4.051e+05, 10:3.841e+05
+2026-12-14 16:37 so ablation: epsilon values [22000, 38000, 42000, 55000, 71000] (homogeneous at delta 5%: [0, 3, 5, 7, 10]); delta experiment epsilon 170000 (homogeneous at delta 1/2/5/10%: [5, 9, 10, 9])
+2026-12-14 16:40 so: wrote configs/Chosen10Treatments.json, EPSILONS in configs/config.json and calibration_results/exact_summary_so.csv
+2026-12-15 20:59 german ablation: epsilon values [1, 1.7, 5.6, 16, 20] (homogeneous at delta 5%: [0, 2, 5, 7, 10]); delta experiment epsilon 0.77 (main epsilon; homogeneous at {'5%': 0, '10%': 10})
+2026-12-15 21:00 so: epsilon 473000 (kept: 5 of 10 homogeneous at 473000); 5 homogeneous / 5 not; smallest epsilon per rule 1:4.503e+05, 2:6.476e+05, 3:4.328e+05, 4:6.657e+05, 5:6.664e+05, 6:6.386e+05, 7:8.637e+05, 8:3.841e+05, 9:4.051e+05, 10:3.841e+05
+2026-12-15 21:00 so ablation: epsilon values [26000, 49000, 52000, 57000, 71000] (homogeneous at delta 5%: [0, 2, 5, 6, 10]); delta experiment epsilon 190000 (homogeneous at delta 1/2/5/10%: [6, 10, 10, 10])
+2026-12-15 21:03 so: wrote configs/Chosen10Treatments.json, EPSILONS in configs/config.json and calibration_results/exact_summary_so.csv

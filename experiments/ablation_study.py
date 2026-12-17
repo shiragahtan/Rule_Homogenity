@@ -43,22 +43,24 @@ RW_KWARGS = rw_settings(CHOSEN_DS, ds_config, config)  # weights + options of RW
 
 # Ablation parameters (per-dataset), chosen so that the plots go from about no rule homogeneous to all homogeneous
 # (Nov 2026; the old ACS values, 50-1,000, were below every ACS rule's smallest epsilon, so the ACS plots were flat).
-# ACS: the chosen epsilon (66,000) and values around it. SO: from the rules' exact smallest epsilon at the ablation's
-# delta (calibration_results/exact_so): at delta = 5% of the rule's rows they are 26k-73k, so the epsilon values are
-# 20k-75k (0, 1, 4, 8, 10 rules homogeneous); at the chosen 473,000 every rule is homogeneous for every delta >= 1%
-# (the SO violations need delta = 100 rows, about 0.3%), so the delta experiment uses 150,000 (6, 9, 10, 10).
+# ACS: the chosen epsilon (66,000) and values around it. SO and German (Dec 2026, text values kept): set from the
+# rules' exact smallest epsilon at delta = 5% of the rule's rows (SO: experiments/finalize_rule_lists.py --ablation;
+# German: experiments/ablation_epsilons.py; decisions in calibration_results/rerun_decisions.txt):
+# SO 26k-71k (0, 2, 5, 6, 10 rules homogeneous at delta 5%); the SO delta experiment uses 190,000 (6, 10, 10, 10
+# rules homogeneous at delta 1, 2, 5, 10%), not the main 473,000.
+# German 1-20 (0, 2, 5, 7, 10); its delta experiment uses the main epsilon 0.77.
 _ABLATION_PARAMS = {
     "so": {
-        "EPSILON_VALUES": [20000.0, 30000.0, 40000.0, 50000.0, 75000.0],
-        "FIXED_EPSILON": 150000.0,
+        "EPSILON_VALUES": [26000.0, 49000.0, 52000.0, 57000.0, 71000.0],
+        "FIXED_EPSILON": 190000.0,
     },
     "acs": {
         "EPSILON_VALUES": [20000.0, 40000.0, 66000.0, 90000.0, 120000.0],
         "FIXED_EPSILON": 66000.0,
     },
     "german": {
-        "EPSILON_VALUES": [0.1, 0.3, 0.5, 0.7, 0.9],
-        "FIXED_EPSILON": 0.5,
+        "EPSILON_VALUES": [1.0, 1.7, 5.6, 16.0, 20.0],
+        "FIXED_EPSILON": 0.77,
     },
 }
 _ds_ablation = _ABLATION_PARAMS.get(CHOSEN_DS, {"EPSILON_VALUES": [250000.0, 300000.0, 350000.0, 400000.0, 450000.0], "FIXED_EPSILON": 350000.0})
